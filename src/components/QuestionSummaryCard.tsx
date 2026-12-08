@@ -19,7 +19,7 @@ export function QuestionSummaryCard({
   question,
   fontSize = 'md',
 }: QuestionSummaryCardProps) {
-  const comment = comments[question.id];
+  const comment = question.comment || comments[question.id];
   if (!comment) return null;
 
   return (

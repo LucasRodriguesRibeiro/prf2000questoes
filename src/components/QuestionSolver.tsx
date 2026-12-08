@@ -17,6 +17,7 @@ import {
   X,
   Search,
   Hash,
+  ArrowLeft,
 } from 'lucide-react';
 import type {
   Question,
@@ -42,6 +43,9 @@ interface QuestionSolverProps {
   onToggleBookmark: (questionId: string) => void;
   onSaveNote: (questionId: string, text: string) => void;
   onZoomImage: (src: string) => void;
+  deckTitle?: string;
+  deckSubtitle?: string;
+  onBackFromDeck?: () => void;
 }
 
 const FONT_SIZE_CLASSES: Record<FontSize, string> = {
@@ -97,6 +101,9 @@ export function QuestionSolver({
   onToggleBookmark,
   onSaveNote,
   onZoomImage,
+  deckTitle,
+  deckSubtitle,
+  onBackFromDeck,
 }: QuestionSolverProps) {
   const [shuffleSeed, setShuffleSeed] = useState(42);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -110,7 +117,7 @@ export function QuestionSolver({
   const [jumpInput, setJumpInput] = useState('');
 
   const [statusSnapshot, setStatusSnapshot] = useState<Record<string, AnswerRecord>>(answers);
-  const filterKey = `${filters.bloco}|${filters.disciplineId}|${filters.topic}|${filters.type}|${filters.status}|${filters.year}|${filters.search}|${filters.shuffled}|${shuffleSeed}`;
+  const filterKey = `${deckTitle || 'prf'}|${filters.bloco}|${filters.disciplineId}|${filters.topic}|${filters.type}|${filters.status}|${filters.year}|${filters.search}|${filters.shuffled}|${shuffleSeed}`;
 
   useEffect(() => {
     setStatusSnapshot(answers);
@@ -289,6 +296,37 @@ export function QuestionSolver({
 
   return (
     <div className="mx-auto w-full max-w-3xl pb-24 md:pb-10">
+      {/* Deck Context Header (for Matérias PDF decks) */}
+      {deckTitle && (
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-neutral-200 bg-white px-3.5 py-3 shadow-xs dark:border-neutral-800 dark:bg-neutral-950">
+          <div className="flex min-w-0 items-center gap-2.5">
+            {onBackFromDeck && (
+              <button
+                type="button"
+                onClick={onBackFromDeck}
+                className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-neutral-300 bg-white px-3 py-1.5 text-xs font-bold text-black transition hover:border-black active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-white dark:hover:border-white"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                Voltar
+              </button>
+            )}
+            <div className="min-w-0">
+              <h1 className="truncate text-sm font-extrabold text-black sm:text-base dark:text-white">
+                {deckTitle}
+              </h1>
+              {deckSubtitle && (
+                <p className="truncate text-[11px] font-medium text-neutral-500 dark:text-neutral-400">
+                  {deckSubtitle}
+                </p>
+              )}
+            </div>
+          </div>
+          <span className="rounded-lg bg-black px-2.5 py-1 text-[11px] font-bold text-white dark:bg-white dark:text-black">
+            {questions.length} questões
+          </span>
+        </div>
+      )}
+
       {/* Top Toolbar */}
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-neutral-200 bg-white px-3 py-2.5 shadow-xs dark:border-neutral-800 dark:bg-neutral-950">
         <div className="flex items-center gap-2">
@@ -530,7 +568,7 @@ export function QuestionSolver({
 
             <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-neutral-500 dark:text-neutral-400">
               <span className="font-semibold text-neutral-700 dark:text-neutral-300">
-                Edital ({currentQuestion.bloco}):
+                {deckTitle ? 'Tema:' : `Edital (${currentQuestion.bloco}):`}
               </span>
               <span className="font-semibold text-black dark:text-white">
                 {currentQuestion.topic}
@@ -913,73 +951,77 @@ export function QuestionSolver({
                 </div>
               </div>
 
-              <div>
-                <label className="mb-1 block text-xs font-bold text-neutral-600 dark:text-neutral-300">
-                  Bloco PRF
-                </label>
-                <select
-                  value={filters.bloco}
-                  onChange={(e) =>
-                    onChangeFilters({
-                      ...filters,
-                      bloco: e.target.value,
-                      disciplineId: 'all',
-                      topic: 'all',
-                    })
-                  }
-                  className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-black dark:border-neutral-800 dark:bg-neutral-900 dark:text-white"
-                >
-                  <option value="all">Todos os Blocos</option>
-                  <option value="Bloco I">Bloco 1 — Conhecimentos Básicos</option>
-                  <option value="Bloco II">Bloco 2 — Legislação de Trânsito</option>
-                  <option value="Bloco III">Bloco 3 — Conhecimentos Específicos (Direitos)</option>
-                </select>
-              </div>
+              {!deckTitle && (
+                <>
+                  <div>
+                    <label className="mb-1 block text-xs font-bold text-neutral-600 dark:text-neutral-300">
+                      Bloco PRF
+                    </label>
+                    <select
+                      value={filters.bloco}
+                      onChange={(e) =>
+                        onChangeFilters({
+                          ...filters,
+                          bloco: e.target.value,
+                          disciplineId: 'all',
+                          topic: 'all',
+                        })
+                      }
+                      className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-black dark:border-neutral-800 dark:bg-neutral-900 dark:text-white"
+                    >
+                      <option value="all">Todos os Blocos</option>
+                      <option value="Bloco I">Bloco 1 — Conhecimentos Básicos</option>
+                      <option value="Bloco II">Bloco 2 — Legislação de Trânsito</option>
+                      <option value="Bloco III">Bloco 3 — Conhecimentos Específicos (Direitos)</option>
+                    </select>
+                  </div>
 
-              <div>
-                <label className="mb-1 block text-xs font-bold text-neutral-600 dark:text-neutral-300">
-                  Disciplina
-                </label>
-                <select
-                  value={filters.disciplineId}
-                  onChange={(e) =>
-                    onChangeFilters({
-                      ...filters,
-                      disciplineId: e.target.value,
-                      topic: 'all',
-                    })
-                  }
-                  className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-black dark:border-neutral-800 dark:bg-neutral-900 dark:text-white"
-                >
-                  <option value="all">Todas as Disciplinas (15)</option>
-                  {disciplines
-                    .filter((d) => filters.bloco === 'all' || d.bloco === filters.bloco)
-                    .map((d) => (
-                      <option key={d.id} value={d.id}>
-                        {d.name} ({d.total})
-                      </option>
-                    ))}
-                </select>
-              </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-bold text-neutral-600 dark:text-neutral-300">
+                      Disciplina
+                    </label>
+                    <select
+                      value={filters.disciplineId}
+                      onChange={(e) =>
+                        onChangeFilters({
+                          ...filters,
+                          disciplineId: e.target.value,
+                          topic: 'all',
+                        })
+                      }
+                      className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-black dark:border-neutral-800 dark:bg-neutral-900 dark:text-white"
+                    >
+                      <option value="all">Todas as Disciplinas (15)</option>
+                      {disciplines
+                        .filter((d) => filters.bloco === 'all' || d.bloco === filters.bloco)
+                        .map((d) => (
+                          <option key={d.id} value={d.id}>
+                            {d.name} ({d.total})
+                          </option>
+                        ))}
+                    </select>
+                  </div>
 
-              {selectedDisciplineObj && (
-                <div>
-                  <label className="mb-1 block text-xs font-bold text-neutral-600 dark:text-neutral-300">
-                    Tópico do Edital ({selectedDisciplineObj.topics.length})
-                  </label>
-                  <select
-                    value={filters.topic}
-                    onChange={(e) => onChangeFilters({ ...filters, topic: e.target.value })}
-                    className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-black dark:border-neutral-800 dark:bg-neutral-900 dark:text-white"
-                  >
-                    <option value="all">Todos os tópicos de {selectedDisciplineObj.name}</option>
-                    {selectedDisciplineObj.topics.map((t) => (
-                      <option key={t.name} value={t.name}>
-                        {t.name} ({t.count})
-                      </option>
-                    ))}
-                  </select>
-                </div>
+                  {selectedDisciplineObj && (
+                    <div>
+                      <label className="mb-1 block text-xs font-bold text-neutral-600 dark:text-neutral-300">
+                        Tópico do Edital ({selectedDisciplineObj.topics.length})
+                      </label>
+                      <select
+                        value={filters.topic}
+                        onChange={(e) => onChangeFilters({ ...filters, topic: e.target.value })}
+                        className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-black dark:border-neutral-800 dark:bg-neutral-900 dark:text-white"
+                      >
+                        <option value="all">Todos os tópicos de {selectedDisciplineObj.name}</option>
+                        {selectedDisciplineObj.topics.map((t) => (
+                          <option key={t.name} value={t.name}>
+                            {t.name} ({t.count})
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  )}
+                </>
               )}
 
               <div className="grid grid-cols-2 gap-3">

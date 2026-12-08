@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import {
   BookOpen,
   ClipboardList,
@@ -10,9 +10,10 @@ import {
 } from 'lucide-react';
 import rawDisciplines from './data/disciplines.json';
 import rawQuestions from './data/questions.json';
-import type { DisciplineSummary, Question, ActiveTab, FilterState } from './types';
+import rawMaterias from './data/materias.json';
+import type { DisciplineSummary, Question, MateriaDeck, ActiveTab, FilterState } from './types';
 import { useStudyStore } from './hooks/useStudyStore';
-import { DisciplinesView } from './components/DisciplinesView';
+import { DisciplinesView, MATERIAS_VIEW_ID } from './components/DisciplinesView';
 import { QuestionSolver } from './components/QuestionSolver';
 import { SimuladoView } from './components/SimuladoView';
 import { StatsView } from './components/StatsView';
@@ -20,6 +21,7 @@ import { ImageModal } from './components/ImageModal';
 
 const disciplines = rawDisciplines as DisciplineSummary[];
 const questions = rawQuestions as Question[];
+const materias = rawMaterias as MateriaDeck[];
 
 const DEFAULT_FILTERS: FilterState = {
   bloco: 'all',
@@ -51,10 +53,28 @@ export function App() {
 
   const [activeTab, setActiveTab] = useState<ActiveTab>('disciplines');
   const [selectedBloco, setSelectedBloco] = useState<string | null>(null);
+  const [activeMateria, setActiveMateria] = useState<MateriaDeck | null>(null);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
   const [zoomedImg, setZoomedImg] = useState<string | null>(null);
 
+  // Progresso exclusivo do banco de 2.000 questões PRF (mantém a barra /2000 fiel)
+  const prfStats = useMemo(() => {
+    let answered = 0;
+    let correct = 0;
+    for (const q of questions) {
+      const rec = data.answers[q.id];
+      if (rec) {
+        answered++;
+        if (rec.isCorrect) correct++;
+      }
+    }
+    const wrong = answered - correct;
+    const accuracy = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+    return { answered, correct, wrong, accuracy };
+  }, [data.answers]);
+
   const openDisciplineInSolver = (disciplineId: string, topic?: string) => {
+    setActiveMateria(null);
     setFilters({
       ...DEFAULT_FILTERS,
       disciplineId,
@@ -64,7 +84,15 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const openMateriaInSolver = (deck: MateriaDeck) => {
+    setActiveMateria(deck);
+    setFilters(DEFAULT_FILTERS);
+    setActiveTab('solver');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const openStatusQueue = (status: FilterState['status']) => {
+    setActiveMateria(null);
     setFilters({
       ...DEFAULT_FILTERS,
       status,
@@ -110,6 +138,7 @@ export function App() {
           type="button"
           onClick={() => {
             setSelectedBloco(null);
+            setActiveMateria(null);
             setActiveTab('disciplines');
           }}
           className="flex items-center gap-3 border-b border-white/10 px-5 py-4 text-left transition hover:bg-white/5"
@@ -135,6 +164,7 @@ export function App() {
                 type="button"
                 onClick={() => {
                   if (item.id === 'disciplines') setSelectedBloco(null);
+                  setActiveMateria(null);
                   setActiveTab(item.id);
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
@@ -175,11 +205,11 @@ export function App() {
             <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/15">
               <div
                 className="h-full rounded-full bg-white transition-all"
-                style={{ width: `${Math.min(100, (stats.answered / questions.length) * 100)}%` }}
+                style={{ width: `${Math.min(100, (prfStats.answered / questions.length) * 100)}%` }}
               />
             </div>
             <p className="mt-1.5 text-[11px] text-neutral-400">
-              {stats.answered} de {questions.length} resolvidas
+              {prfStats.answered} de {questions.length} resolvidas
             </p>
           </div>
 
@@ -207,6 +237,7 @@ export function App() {
           type="button"
           onClick={() => {
             setSelectedBloco(null);
+            setActiveMateria(null);
             setActiveTab('disciplines');
           }}
           className="flex items-center gap-2.5"
@@ -224,7 +255,7 @@ export function App() {
 
         <div className="flex items-center gap-2">
           <span className="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-bold text-white">
-            {stats.answered}/{questions.length}
+            {prfStats.answered}/{questions.length}
           </span>
           <button
             type="button"
@@ -243,13 +274,15 @@ export function App() {
           <DisciplinesView
             disciplines={disciplines}
             questions={questions}
+            materias={materias}
             answers={data.answers}
-            totalAnswered={stats.answered}
-            totalWrong={stats.wrong}
-            accuracy={stats.accuracy}
+            totalAnswered={prfStats.answered}
+            totalWrong={prfStats.wrong}
+            accuracy={prfStats.accuracy}
             selectedBloco={selectedBloco}
             onSelectBloco={setSelectedBloco}
             onSelectDiscipline={openDisciplineInSolver}
+            onSelectMateria={openMateriaInSolver}
             onStartWrongReview={() => openStatusQueue('wrong')}
             onGoToSimulado={() => setActiveTab('simulado')}
           />
@@ -257,7 +290,7 @@ export function App() {
 
         {activeTab === 'solver' && (
           <QuestionSolver
-            questions={questions}
+            questions={activeMateria ? activeMateria.questions : questions}
             disciplines={disciplines}
             filters={filters}
             onChangeFilters={setFilters}
@@ -271,6 +304,18 @@ export function App() {
             onToggleBookmark={toggleBookmark}
             onSaveNote={saveNote}
             onZoomImage={setZoomedImg}
+            deckTitle={activeMateria?.title}
+            deckSubtitle={activeMateria?.subtitle}
+            onBackFromDeck={
+              activeMateria
+                ? () => {
+                    setActiveMateria(null);
+                    setSelectedBloco(MATERIAS_VIEW_ID);
+                    setActiveTab('disciplines');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }
+                : undefined
+            }
           />
         )}
 
@@ -317,6 +362,7 @@ export function App() {
                 type="button"
                 onClick={() => {
                   if (item.id === 'disciplines') setSelectedBloco(null);
+                  setActiveMateria(null);
                   setActiveTab(item.id);
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}

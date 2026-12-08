@@ -11,12 +11,17 @@ import {
   AlertCircle,
   Trophy,
   X,
+  Layers,
+  FileText,
 } from 'lucide-react';
-import type { DisciplineSummary, Question, AnswerRecord } from '../types';
+import type { DisciplineSummary, Question, AnswerRecord, MateriaDeck } from '../types';
+
+export const MATERIAS_VIEW_ID = '__MATERIAS__';
 
 interface DisciplinesViewProps {
   disciplines: DisciplineSummary[];
   questions: Question[];
+  materias: MateriaDeck[];
   answers: Record<string, AnswerRecord>;
   totalAnswered: number;
   totalWrong: number;
@@ -24,6 +29,7 @@ interface DisciplinesViewProps {
   selectedBloco: string | null;
   onSelectBloco: (bloco: string | null) => void;
   onSelectDiscipline: (disciplineId: string, topic?: string) => void;
+  onSelectMateria: (deck: MateriaDeck) => void;
   onStartWrongReview: () => void;
   onGoToSimulado: () => void;
 }
@@ -55,6 +61,7 @@ const BLOCOS = [
 export function DisciplinesView({
   disciplines,
   questions,
+  materias,
   answers,
   totalAnswered,
   totalWrong,
@@ -62,6 +69,7 @@ export function DisciplinesView({
   selectedBloco,
   onSelectBloco,
   onSelectDiscipline,
+  onSelectMateria,
   onStartWrongReview,
   onGoToSimulado,
 }: DisciplinesViewProps) {
@@ -208,6 +216,36 @@ export function DisciplinesView({
           </div>
         </section>
 
+        {/* Botão Matérias */}
+        <section aria-label="Matérias Extras">
+          <button
+            type="button"
+            onClick={() => {
+              setSearchTerm('');
+              onSelectBloco(MATERIAS_VIEW_ID);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className="group flex w-full items-center justify-between gap-3 rounded-2xl border-2 border-black bg-white px-4 py-3.5 text-left shadow-xs transition hover:bg-neutral-50 hover:shadow-md active:scale-[0.99] dark:border-white dark:bg-neutral-950 dark:hover:bg-neutral-900"
+          >
+            <div className="flex min-w-0 items-center gap-3.5">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-black text-white transition group-hover:scale-105 dark:bg-white dark:text-black">
+                <Layers className="h-5 w-5" />
+              </div>
+              <div className="min-w-0">
+                <h2 className="text-base font-extrabold tracking-tight text-black dark:text-white">
+                  Matérias
+                </h2>
+                <p className="truncate text-xs font-medium text-neutral-500 dark:text-neutral-400">
+                  {materias.length === 1
+                    ? '1 caderno de questões disponível'
+                    : `${materias.length} cadernos de questões disponíveis`}
+                </p>
+              </div>
+            </div>
+            <ChevronRight className="h-5 w-5 shrink-0 text-neutral-400 transition group-hover:translate-x-0.5 group-hover:text-black dark:group-hover:text-white" />
+          </button>
+        </section>
+
         {/* Clean Quick Actions */}
         <section className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
           <button
@@ -230,6 +268,109 @@ export function DisciplinesView({
             </button>
           )}
         </section>
+      </div>
+    );
+  }
+
+  // ================= TELA DE MATÉRIAS (CADERNOS POR PDF) =================
+  if (selectedBloco === MATERIAS_VIEW_ID) {
+    const totalMateriaQuestions = materias.reduce((acc, m) => acc + m.questions.length, 0);
+
+    return (
+      <div className="mx-auto w-full max-w-3xl space-y-4 pb-8">
+        {/* Back Header */}
+        <div className="flex items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={handleBack}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-neutral-300 bg-white px-3.5 py-2 text-xs font-bold text-black shadow-xs transition hover:border-black active:scale-95 dark:border-neutral-700 dark:bg-neutral-950 dark:text-white dark:hover:border-white"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Voltar
+          </button>
+
+          <span className="text-xs font-semibold text-neutral-500 dark:text-neutral-400">
+            {totalMateriaQuestions} questões
+          </span>
+        </div>
+
+        {/* Matérias Header */}
+        <div className="flex items-center gap-3 rounded-2xl border border-neutral-200 bg-white p-4 shadow-xs dark:border-neutral-800 dark:bg-neutral-950">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-black text-white dark:bg-white dark:text-black">
+            <Layers className="h-5 w-5" />
+          </div>
+          <div className="min-w-0">
+            <h1 className="truncate text-base font-extrabold text-black sm:text-lg dark:text-white">
+              Matérias
+            </h1>
+            <p className="text-xs text-neutral-500 dark:text-neutral-400">
+              Selecione o caderno para resolver as questões comentadas
+            </p>
+          </div>
+        </div>
+
+        {/* Deck List */}
+        <div className="space-y-3">
+          {materias.map((deck) => {
+            const total = deck.questions.length;
+            let answered = 0;
+            let correct = 0;
+            for (const q of deck.questions) {
+              const rec = answers[q.id];
+              if (rec) {
+                answered++;
+                if (rec.isCorrect) correct++;
+              }
+            }
+            const pct = total > 0 ? Math.round((answered / total) * 100) : 0;
+            const acc = answered > 0 ? Math.round((correct / answered) * 100) : null;
+
+            return (
+              <button
+                key={deck.id}
+                type="button"
+                onClick={() => onSelectMateria(deck)}
+                className="group flex w-full items-center gap-3.5 rounded-2xl border-2 border-neutral-200 bg-white p-4 text-left shadow-xs transition hover:border-black hover:shadow-md active:scale-[0.99] sm:p-5 dark:border-neutral-800 dark:bg-neutral-950 dark:hover:border-white"
+              >
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-black text-white transition group-hover:scale-105 dark:bg-white dark:text-black">
+                  <FileText className="h-5 w-5" />
+                </div>
+
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h2 className="text-sm font-extrabold text-black sm:text-base dark:text-white">
+                      {deck.title}
+                    </h2>
+                    <span className="rounded-md bg-neutral-100 px-2 py-0.5 text-[11px] font-bold text-neutral-700 dark:bg-neutral-900 dark:text-neutral-300">
+                      {total} q.
+                    </span>
+                  </div>
+                  <p className="mt-0.5 text-xs font-medium text-neutral-500 dark:text-neutral-400">
+                    {deck.subtitle}
+                  </p>
+
+                  <div className="mt-2.5 flex items-center gap-2.5">
+                    <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-neutral-100 dark:bg-neutral-800">
+                      <div
+                        className="h-full rounded-full bg-black transition-all dark:bg-white"
+                        style={{ width: `${pct}%` }}
+                      />
+                    </div>
+                    <span className="shrink-0 text-[11px] font-semibold text-neutral-500 dark:text-neutral-400">
+                      {answered}/{total}
+                      {acc !== null ? ` • ${acc}%` : ''}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-black px-3 py-2 text-xs font-bold text-white transition group-hover:bg-neutral-800 dark:bg-white dark:text-black dark:group-hover:bg-neutral-200">
+                  <Play className="h-3.5 w-3.5 fill-current" />
+                  <span className="hidden sm:inline">Estudar</span>
+                </div>
+              </button>
+            );
+          })}
+        </div>
       </div>
     );
   }

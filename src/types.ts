@@ -19,9 +19,18 @@ export interface Question {
   statement: string;
   options?: QuestionOption[];
   answer: string; // 'CERTO' | 'ERRADO' | 'A' | 'B' | 'C' | 'D' | 'E'
+  comment?: string;
   images?: string[];
   page: number;
   sharedFrom?: string;
+}
+
+export interface MateriaDeck {
+  id: string;
+  title: string;
+  subtitle: string;
+  description?: string;
+  questions: Question[];
 }
 
 export interface TopicSummary {
