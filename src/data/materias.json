@@ -3447,5 +3447,737 @@
         "comment": "a) Certa. Na medida em que a autarquia AB foi criada por lei específica, a instituição da empresa pública BC foi autorizada por lei específica, conforme previsão da Constituição Federal.\n\nArt. 37, XIX – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação;\n\nb) Errada. A autarquia possui personalidade jurídica de direito público. A empresa pública, por sua vez, possui personalidade jurídica de direito privado.\n\nc) Errada. Ambas as entidades (autarquia e empresa pública) integram a Administração Indireta.\n\nd) Errada. A autarquia é constituída, sempre, como pessoa jurídica de direito público. A empresa pública, por sua vez, ainda que tenha personalidade jurídica de direito privado, pode se organizar sob qualquer forma admitida no direito.\n\ne) Errada. A autarquia não possui um capital social, sendo que o seu patrimônio é constituído de recursos oriundos do ente federativo que a instituiu. Já a empresa pública possui o capital integralmente público."
       }
     ]
+  },
+  {
+    "id": "legislacao-1",
+    "title": "Questões Legislação 1",
+    "subtitle": "Código de Trânsito Brasileiro — Parte Introdutória",
+    "description": "Questões comentadas de concursos sobre conceitos e definições do Anexo I do CTB: veículos, elementos da via, classificação das vias e sinalização.",
+    "questions": [
+      {
+        "id": "mat-leg1-001",
+        "number": 1,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "O Prefeito do Município de Viva Feliz pretende adotar medidas estruturais nas vias públicas e nas estradas da cidade a fim de oferecer melhores condições para os motoristas em situações de emergência, como em casos de pneus furados. Para atender a essas situações, ele demarcará uma parte das vias para a parada e estacionamento de veículos. Essas áreas são previstas pelo Código de Trânsito Brasileiro (CTB), sendo chamadas de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Calçada pública."
+          },
+          {
+            "letter": "B",
+            "text": "Parada alternativa."
+          },
+          {
+            "letter": "C",
+            "text": "Área de domínio."
+          },
+          {
+            "letter": "D",
+            "text": "Ponto de estacionamento."
+          },
+          {
+            "letter": "E",
+            "text": "Acostamento."
+          }
+        ],
+        "answer": "E",
+        "page": 24,
+        "comment": "ACOSTAMENTO: parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim (Anexo I do CTB). Portanto, a alternativa correta é a letra E."
+      },
+      {
+        "id": "mat-leg1-002",
+        "number": 2,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "UNO CHAPECÓ",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "O Código de Trânsito Brasileiro (CTB) classifica as vias abertas à circulação de acordo com sua utilização e características, estabelecendo critérios para o trânsito de veículos. Analise as afirmativas a seguir:\n\nI – Uma via arterial é caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade.\n\nII – Uma via de trânsito rápido se distingue por não possuir interseções em nível nem travessia de pedestres em nível, mas permite acessibilidade direta aos lotes lindeiros para agilizar o fluxo.\n\nIII – Uma via coletora tem como principal função conectar o trânsito das vias locais às vias arteriais ou de trânsito rápido, não sendo destinada ao acesso direto a áreas restritas.\n\nEstá correto o que se afirma em:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I e II, apenas."
+          },
+          {
+            "letter": "B",
+            "text": "II e III, apenas."
+          },
+          {
+            "letter": "C",
+            "text": "I, II e III."
+          },
+          {
+            "letter": "D",
+            "text": "I, apenas."
+          }
+        ],
+        "answer": "D",
+        "page": 24,
+        "comment": "VIA ARTERIAL: aquela caracterizada por interseções em nível, geralmente controladas por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade.\n\nVIA DE TRÂNSITO RÁPIDO: aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível.\n\nVIA COLETORA: aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade."
+      },
+      {
+        "id": "mat-leg1-003",
+        "number": 3,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "INSTITUTO FÊNIX",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "Nos termos do Código de Trânsito Brasileiro, como se denomina a via destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Via arterial."
+          },
+          {
+            "letter": "B",
+            "text": "Via coletora."
+          },
+          {
+            "letter": "C",
+            "text": "Via local."
+          },
+          {
+            "letter": "D",
+            "text": "Via rural."
+          }
+        ],
+        "answer": "B",
+        "page": 24,
+        "comment": "VIA COLETORA: aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade."
+      },
+      {
+        "id": "mat-leg1-004",
+        "number": 4,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "Aquela margem da pista, podendo ser demarcada por linhas longitudinais de bordo que delineiam a parte da via destinada à circulação de veículos, recebe a definição de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Canteiro central."
+          },
+          {
+            "letter": "B",
+            "text": "Calçada."
+          },
+          {
+            "letter": "C",
+            "text": "Bordo da pista."
+          },
+          {
+            "letter": "D",
+            "text": "Bicicletário."
+          },
+          {
+            "letter": "E",
+            "text": "Acostamento."
+          }
+        ],
+        "answer": "C",
+        "page": 25,
+        "comment": "BORDO DA PISTA: margem da pista, podendo ser demarcada por linhas longitudinais de bordo que delineiam a parte da via destinada à circulação de veículos."
+      },
+      {
+        "id": "mat-leg1-005",
+        "number": 5,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, aquele veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio recebe a definição de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo conjugado."
+          },
+          {
+            "letter": "B",
+            "text": "Veículo de coleção."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo de carga."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo automotor."
+          },
+          {
+            "letter": "E",
+            "text": "Veículo articulado."
+          }
+        ],
+        "answer": "B",
+        "page": 25,
+        "comment": "VEÍCULO DE COLEÇÃO: veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio."
+      },
+      {
+        "id": "mat-leg1-006",
+        "number": 6,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, qual a definição de acostamento?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim."
+          },
+          {
+            "letter": "B",
+            "text": "Local, na via ou fora dela, destinado ao estacionamento de bicicletas."
+          },
+          {
+            "letter": "C",
+            "text": "Margem da pista, podendo ser demarcada por linhas longitudinais de bordo que delineiam a parte da via destinada à circulação de veículos."
+          },
+          {
+            "letter": "D",
+            "text": "Parte da via, normalmente segregada e em nível diferente, não destinada à circulação de veículos, reservada ao trânsito de pedestres e, quando possível, à implantação de mobiliário urbano, sinalização, vegetação e outros fins."
+          },
+          {
+            "letter": "E",
+            "text": "Obstáculo físico construído como separador de duas pistas de rolamento, eventualmente substituído por marcas viárias (canteiro fictício)."
+          }
+        ],
+        "answer": "A",
+        "page": 25,
+        "comment": "ACOSTAMENTO: parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim."
+      },
+      {
+        "id": "mat-leg1-007",
+        "number": 7,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "VUNESP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "Assinale a alternativa que apresenta a definição correta de acostamento, segundo o anexo I do Código de Trânsito Brasileiro (CTB).",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Parte da via destinada exclusivamente ao tráfego de veículos pesados."
+          },
+          {
+            "letter": "B",
+            "text": "Parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos em caso de emergência."
+          },
+          {
+            "letter": "C",
+            "text": "Área reservada para estacionamento de veículos de emergência."
+          },
+          {
+            "letter": "D",
+            "text": "Faixa lateral da pista utilizada para ultrapassagens."
+          },
+          {
+            "letter": "E",
+            "text": "Área exclusiva para o tráfego de bicicletas, separada fisicamente da pista de rolagem."
+          }
+        ],
+        "answer": "B",
+        "page": 26,
+        "comment": "ACOSTAMENTO: parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim."
+      },
+      {
+        "id": "mat-leg1-008",
+        "number": 8,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, aquele veículo destinado ao transporte de pessoas e suas bagagens recebe a definição de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo de grande porte."
+          },
+          {
+            "letter": "B",
+            "text": "Veículo conjugado."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo automotor."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo articulado."
+          },
+          {
+            "letter": "E",
+            "text": "Veículo de passageiros."
+          }
+        ],
+        "answer": "E",
+        "page": 26,
+        "comment": "VEÍCULO DE PASSAGEIROS: veículo destinado ao transporte de pessoas e suas bagagens."
+      },
+      {
+        "id": "mat-leg1-009",
+        "number": 9,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "CPCON",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "Conforme o Anexo I do Código de Trânsito Brasileiro (CTB), que trata dos conceitos e definições aplicados no código, assinale a alternativa que descreve CORRETAMENTE um “elemento que tem a função específica de proporcionar maior segurança aos usuários da via, alertando-os sobre situações de perigo que possam colocar em risco sua integridade física e dos demais usuários da via, ou danificar seriamente o veículo”?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Freio de estacionamento."
+          },
+          {
+            "letter": "B",
+            "text": "Dispositivo de segurança."
+          },
+          {
+            "letter": "C",
+            "text": "Freio de segurança ou motor."
+          },
+          {
+            "letter": "D",
+            "text": "Interrupção de marcha."
+          },
+          {
+            "letter": "E",
+            "text": "Sinais de trânsito."
+          }
+        ],
+        "answer": "B",
+        "page": 26,
+        "comment": "DISPOSITIVO DE SEGURANÇA: qualquer elemento que tenha a função específica de proporcionar maior segurança ao usuário da via, alertando-o sobre situações de perigo que possam colocar em risco sua integridade física e a dos demais usuários da via, ou danificar seriamente o veículo."
+      },
+      {
+        "id": "mat-leg1-010",
+        "number": 10,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "ISET",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "O “Cruzamento” possui a seguinte definição com base no Código de Trânsito Brasileiro:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Movimento em ângulo, à esquerda ou à direita, de mudança da direção original do veículo."
+          },
+          {
+            "letter": "B",
+            "text": "Todo cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria."
+          },
+          {
+            "letter": "C",
+            "text": "Interseção de duas vias em nível."
+          },
+          {
+            "letter": "D",
+            "text": "Todo cruzamento em nível, entroncamento ou bifurcação, incluindo as áreas formadas por tais cruzamentos, entroncamentos ou bifurcações."
+          },
+          {
+            "letter": "E",
+            "text": "Passagem de um veículo de uma faixa demarcada para outra."
+          }
+        ],
+        "answer": "C",
+        "page": 26,
+        "comment": "CRUZAMENTO: interseção de duas vias em nível."
+      },
+      {
+        "id": "mat-leg1-011",
+        "number": 11,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, aquele veículo de passageiro, de carga, de tração, de coleção ou misto que possui características diferenciadas para realização de função especial para a qual são necessários arranjos específicos da carroceria e/ou equipamento recebe a definição de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo especial."
+          },
+          {
+            "letter": "B",
+            "text": "Veículo em estado de abandono."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo misto."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo de passageiros."
+          },
+          {
+            "letter": "E",
+            "text": "Veículo de grande porte."
+          }
+        ],
+        "answer": "A",
+        "page": 27,
+        "comment": "VEÍCULO ESPECIAL: veículo de passageiro, de carga, de tração, de coleção ou misto que possui características diferenciadas para a realização de função especial, para a qual são necessários arranjos específicos da carroceria e/ou equipamento."
+      },
+      {
+        "id": "mat-leg1-012",
+        "number": 12,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, qual a definição de VEÍCULO DE COLEÇÃO?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo misto caracterizado pela versatilidade do seu uso, inclusive fora de estrada."
+          },
+          {
+            "letter": "B",
+            "text": "Combinação de veículos acoplados, sendo um deles automotor."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendidos na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico)."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio."
+          },
+          {
+            "letter": "E",
+            "text": "Veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor."
+          }
+        ],
+        "answer": "D",
+        "page": 27,
+        "comment": "VEÍCULO DE COLEÇÃO: veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio."
+      },
+      {
+        "id": "mat-leg1-013",
+        "number": 13,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, qual a definição de VEÍCULO DE GRANDE PORTE?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a dez mil quilogramas e de passageiros, superior a vinte passageiros."
+          },
+          {
+            "letter": "B",
+            "text": "Combinação de veículos acoplados, sendo um deles automotor."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendidos na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico)."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor."
+          },
+          {
+            "letter": "E",
+            "text": "Veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio."
+          }
+        ],
+        "answer": "A",
+        "page": 27,
+        "comment": "VEÍCULO DE GRANDE PORTE: veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a dez mil quilogramas e de passageiros, superior a vinte."
+      },
+      {
+        "id": "mat-leg1-014",
+        "number": 14,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, qual a definição de VEÍCULO AUTOMOTOR?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo misto caracterizado pela versatilidade do seu uso, inclusive fora de estrada."
+          },
+          {
+            "letter": "B",
+            "text": "Combinação de veículos acoplados, sendo um deles automotor."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendidos na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico)."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor."
+          },
+          {
+            "letter": "E",
+            "text": "Veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio."
+          }
+        ],
+        "answer": "C",
+        "page": 28,
+        "comment": "VEÍCULO AUTOMOTOR: veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas, ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendendo na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico)."
+      },
+      {
+        "id": "mat-leg1-015",
+        "number": 15,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "FAU",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o CTB, qual a definição de VEÍCULO MISTO?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo automotor destinado ao transporte simultâneo de carga e passageiro."
+          },
+          {
+            "letter": "B",
+            "text": "Combinação de veículos acoplados, sendo um deles automotor."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendidos na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico)."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor."
+          },
+          {
+            "letter": "E",
+            "text": "Veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio."
+          }
+        ],
+        "answer": "A",
+        "page": 28,
+        "comment": "VEÍCULO MISTO: veículo automotor destinado ao transporte simultâneo de carga e de passageiros."
+      },
+      {
+        "id": "mat-leg1-016",
+        "number": 16,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "CETREDE",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "O cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria, é chamado",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Ponte."
+          },
+          {
+            "letter": "B",
+            "text": "Parada."
+          },
+          {
+            "letter": "C",
+            "text": "Passagem de Nível."
+          },
+          {
+            "letter": "D",
+            "text": "Passarela."
+          },
+          {
+            "letter": "E",
+            "text": "Passeio."
+          }
+        ],
+        "answer": "C",
+        "page": 28,
+        "comment": "PASSAGEM DE NÍVEL: todo cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria."
+      },
+      {
+        "id": "mat-leg1-017",
+        "number": 17,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "CETREDE",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "Em consonância com o CTB, as faixas de domínio consistem:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "no movimento em ângulo, à esquerda ou à direita, de mudança da direção original do veículo."
+          },
+          {
+            "letter": "B",
+            "text": "nas superfícies lindeiras às vias rurais, delimitadas por lei específica e sob responsabilidade do órgão ou entidade de trânsito competente com circunscrição sobre a via."
+          },
+          {
+            "letter": "C",
+            "text": "em qualquer uma das áreas longitudinais em que a pista pode ser subdividida, sinalizada ou não por marcas viárias longitudinais, que tenham uma largura suficiente para permitir a circulação de veículos automotores."
+          },
+          {
+            "letter": "D",
+            "text": "na pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum."
+          },
+          {
+            "letter": "E",
+            "text": "no deslocamento em fila na via de veículos automotores em sinal de regozijo, reivindicação, protesto cívico ou de uma classe."
+          }
+        ],
+        "answer": "B",
+        "page": 29,
+        "comment": "FAIXAS DE DOMÍNIO: superfície lindeira às vias rurais, delimitada por lei específica e sob responsabilidade do órgão ou entidade de trânsito competente com circunscrição sobre a via."
+      },
+      {
+        "id": "mat-leg1-018",
+        "number": 18,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "CETREDE",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "De acordo com o Código de Trânsito Brasileiro (CTB), o espaço livre, destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres, tais como calçada, parques, áreas de lazer e calçadões, é chamado",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Logradouro Público."
+          },
+          {
+            "letter": "B",
+            "text": "Lote Lindeiro."
+          },
+          {
+            "letter": "C",
+            "text": "Lotação."
+          },
+          {
+            "letter": "D",
+            "text": "Ilha."
+          },
+          {
+            "letter": "E",
+            "text": "Ciclovia."
+          }
+        ],
+        "answer": "A",
+        "page": 29,
+        "comment": "LOGRADOURO PÚBLICO: espaço livre destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres, tais como calçadas, parques, áreas de lazer e calçadões."
+      },
+      {
+        "id": "mat-leg1-019",
+        "number": 19,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "INSTITUTO FÊNIX",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "O Código de Trânsito Brasileiro define catadióptrico como o:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Aparelho destinado à medição do teor alcoólico no ar alveolar."
+          },
+          {
+            "letter": "B",
+            "text": "Veículo de propulsão elétrica que se move sobre trilhos."
+          },
+          {
+            "letter": "C",
+            "text": "Dispositivo de reflexão e refração da luz utilizado na sinalização de vias e veículos (olho-de-gato)."
+          },
+          {
+            "letter": "D",
+            "text": "Dispositivo destinado a manter o veículo imóvel na ausência do condutor ou, no caso de um reboque, se este se encontra desengatado."
+          }
+        ],
+        "answer": "C",
+        "page": 29,
+        "comment": "CATADIÓPTRICO: dispositivo de reflexão e refração da luz utilizado na sinalização de vias e veículos (olho de gato)."
+      },
+      {
+        "id": "mat-leg1-020",
+        "number": 20,
+        "disciplineId": "mat-legislacao-1",
+        "discipline": "Legislação 1",
+        "bloco": "Bloco II",
+        "topic": "CTB — Parte Introdutória (Conceitos e Definições)",
+        "banca": "MARANATHA ASSESSORIA",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "A combinação de veículos acoplados, sendo um deles automotor. Recebe a definição de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veículo de coleção."
+          },
+          {
+            "letter": "B",
+            "text": "Veículo de carga."
+          },
+          {
+            "letter": "C",
+            "text": "Veículo automotor."
+          },
+          {
+            "letter": "D",
+            "text": "Veículo articulado."
+          }
+        ],
+        "answer": "D",
+        "page": 29,
+        "comment": "VEÍCULO ARTICULADO: combinação de veículos acoplados, sendo um deles automotor."
+      }
+    ]
   }
 ]
