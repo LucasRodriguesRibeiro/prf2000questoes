@@ -1,0 +1,548 @@
+[
+  {
+    "id": "lingua-portuguesa",
+    "name": "Língua Portuguesa",
+    "bloco": "Bloco I",
+    "total": 300,
+    "certoErrado": 197,
+    "multiplaEscolha": 103,
+    "topics": [
+      {
+        "name": "Compreensão e Interpretação de Textos",
+        "count": 137
+      },
+      {
+        "name": "Significação das Palavras e Reescritura",
+        "count": 44
+      },
+      {
+        "name": "Pontuação",
+        "count": 34
+      },
+      {
+        "name": "Coesão e Coerência Textual",
+        "count": 21
+      },
+      {
+        "name": "Sintaxe da Oração e do Período",
+        "count": 18
+      },
+      {
+        "name": "Regência Verbal, Nominal e Crase",
+        "count": 15
+      },
+      {
+        "name": "Tipologia Textual e Gêneros",
+        "count": 11
+      },
+      {
+        "name": "Classes de Palavras e Morfologia",
+        "count": 9
+      },
+      {
+        "name": "Concordância Verbal e Nominal",
+        "count": 6
+      },
+      {
+        "name": "Ortografia Oficial e Acentuação Gráfica",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": "matematica",
+    "name": "Matemática",
+    "bloco": "Bloco I",
+    "total": 136,
+    "certoErrado": 81,
+    "multiplaEscolha": 55,
+    "topics": [
+      {
+        "name": "Conjuntos e Operações Numéricas",
+        "count": 52
+      },
+      {
+        "name": "Probabilidade e Estatística",
+        "count": 27
+      },
+      {
+        "name": "Análise Combinatória e Contagem",
+        "count": 19
+      },
+      {
+        "name": "Porcentagem, Razão, Proporção e Regra de Três",
+        "count": 13
+      },
+      {
+        "name": "Funções (Afim, Quadrática, Exponencial e Logarítmica)",
+        "count": 11
+      },
+      {
+        "name": "Geometria Plana, Espacial e Trigonometria",
+        "count": 9
+      },
+      {
+        "name": "Sequências, PA e PG",
+        "count": 4
+      },
+      {
+        "name": "Equações, Inequações e Sistemas Lineares",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "raciocinio-logico",
+    "name": "Raciocínio Lógico",
+    "bloco": "Bloco I",
+    "total": 81,
+    "certoErrado": 54,
+    "multiplaEscolha": 27,
+    "topics": [
+      {
+        "name": "Equivalências e Negações Lógicas",
+        "count": 22
+      },
+      {
+        "name": "Estruturas Lógicas e Proposições",
+        "count": 20
+      },
+      {
+        "name": "Tabelas-Verdade, Tautologia e Contradição",
+        "count": 14
+      },
+      {
+        "name": "Lógica de Argumentação e Dedução",
+        "count": 10
+      },
+      {
+        "name": "Lógica de Primeira Ordem e Quantificadores",
+        "count": 9
+      },
+      {
+        "name": "Associação Lógica, Verdades/Mentiras e Sequências",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "id": "informatica",
+    "name": "Informática",
+    "bloco": "Bloco I",
+    "total": 274,
+    "certoErrado": 222,
+    "multiplaEscolha": 52,
+    "topics": [
+      {
+        "name": "Segurança da Informação e Ameaças (Malware)",
+        "count": 87
+      },
+      {
+        "name": "Computação em Nuvem (Cloud Computing)",
+        "count": 55
+      },
+      {
+        "name": "Navegadores (Browsers) e Buscas na Web",
+        "count": 31
+      },
+      {
+        "name": "Big Data, Mineração de Dados e Metadados",
+        "count": 28
+      },
+      {
+        "name": "Sistemas Operacionais (Windows)",
+        "count": 19
+      },
+      {
+        "name": "Internet, Intranet e Protocolos de Rede",
+        "count": 17
+      },
+      {
+        "name": "Backup (Cópia de Segurança) e Armazenamento",
+        "count": 16
+      },
+      {
+        "name": "Correio Eletrônico e Ferramentas Colaborativas",
+        "count": 14
+      },
+      {
+        "name": "Suítes de Escritório (Office / LibreOffice)",
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": "fisica",
+    "name": "Física",
+    "bloco": "Bloco I",
+    "total": 89,
+    "certoErrado": 78,
+    "multiplaEscolha": 11,
+    "topics": [
+      {
+        "name": "Cinemática Escalar e Vetorial",
+        "count": 30
+      },
+      {
+        "name": "Trabalho, Potência e Energia",
+        "count": 17
+      },
+      {
+        "name": "Dinâmica e Leis de Newton",
+        "count": 16
+      },
+      {
+        "name": "Impulso, Quantidade de Movimento e Colisões",
+        "count": 13
+      },
+      {
+        "name": "Estática, Gravitação e Hidrostática",
+        "count": 8
+      },
+      {
+        "name": "Termologia, Ondulatória, Óptica e Eletromagnetismo",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": "etica-e-cidadania",
+    "name": "Ética e Cidadania",
+    "bloco": "Bloco I",
+    "total": 194,
+    "certoErrado": 150,
+    "multiplaEscolha": 44,
+    "topics": [
+      {
+        "name": "Ética na Gestão Pública e Conduta Policial",
+        "count": 49
+      },
+      {
+        "name": "Lei de Acesso à Informação e Conflito de Interesses",
+        "count": 48
+      },
+      {
+        "name": "Código de Ética Profissional do Servidor Público (Decreto nº 1.171/1994)",
+        "count": 44
+      },
+      {
+        "name": "Ética, Moral, Princípios e Valores",
+        "count": 28
+      },
+      {
+        "name": "Ética e Democracia / Exercício da Cidadania",
+        "count": 14
+      },
+      {
+        "name": "Sistema de Gestão da Ética (Decreto nº 6.029/2007)",
+        "count": 11
+      }
+    ]
+  },
+  {
+    "id": "geopolitica",
+    "name": "Geopolítica Brasileira",
+    "bloco": "Bloco I",
+    "total": 50,
+    "certoErrado": 50,
+    "multiplaEscolha": 0,
+    "topics": [
+      {
+        "name": "Urbanização, População e Questões Sociais",
+        "count": 11
+      },
+      {
+        "name": "Economia Brasileira: Indústria, Agropecuária e Serviços",
+        "count": 10
+      },
+      {
+        "name": "Brasil Político: Nação, Território e Fronteiras",
+        "count": 9
+      },
+      {
+        "name": "Meio Ambiente, Biomas e Desenvolvimento Sustentável",
+        "count": 9
+      },
+      {
+        "name": "Globalização e Divisão Internacional do Trabalho",
+        "count": 6
+      },
+      {
+        "name": "Infraestrutura, Transportes e Matriz Energética",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": "lingua-estrangeira",
+    "name": "Língua Estrangeira (Inglês e Espanhol)",
+    "bloco": "Bloco I",
+    "total": 27,
+    "certoErrado": 17,
+    "multiplaEscolha": 10,
+    "topics": [
+      {
+        "name": "Língua Inglesa — Compreensão de Textos",
+        "count": 14
+      },
+      {
+        "name": "Língua Espanhola — Compreensão de Textos",
+        "count": 13
+      }
+    ]
+  },
+  {
+    "id": "legislacao-de-transito",
+    "name": "Legislação de Trânsito",
+    "bloco": "Bloco II",
+    "total": 379,
+    "certoErrado": 308,
+    "multiplaEscolha": 71,
+    "topics": [
+      {
+        "name": "Sinalização de Trânsito",
+        "count": 86
+      },
+      {
+        "name": "Crimes de Trânsito",
+        "count": 52
+      },
+      {
+        "name": "Normas Gerais de Circulação e Conduta",
+        "count": 47
+      },
+      {
+        "name": "Infrações, Penalidades e Medidas Administrativas",
+        "count": 40
+      },
+      {
+        "name": "Habilitação (CNH, Categorias e Processo)",
+        "count": 37
+      },
+      {
+        "name": "Disposições Preliminares e Sistema Nacional de Trânsito (SNT)",
+        "count": 29
+      },
+      {
+        "name": "Veículos, Registro, Licenciamento e Equipamentos",
+        "count": 29
+      },
+      {
+        "name": "Pedestres, Ciclistas e Educação para o Trânsito",
+        "count": 26
+      },
+      {
+        "name": "Resoluções do CONTRAN",
+        "count": 21
+      },
+      {
+        "name": "Processo Administrativo de Trânsito",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "id": "direito-administrativo",
+    "name": "Direito Administrativo",
+    "bloco": "Bloco III",
+    "total": 100,
+    "certoErrado": 43,
+    "multiplaEscolha": 57,
+    "topics": [
+      {
+        "name": "Licitações, Contratos e Serviços Públicos",
+        "count": 33
+      },
+      {
+        "name": "Agentes Públicos e Regime Jurídico (Lei nº 8.112/1990)",
+        "count": 23
+      },
+      {
+        "name": "Estado, Governo, Administração Pública e Princípios",
+        "count": 12
+      },
+      {
+        "name": "Atos Administrativos",
+        "count": 10
+      },
+      {
+        "name": "Controle da Administração Pública e Improbidade",
+        "count": 8
+      },
+      {
+        "name": "Organização da Administração Pública",
+        "count": 7
+      },
+      {
+        "name": "Poderes Administrativos",
+        "count": 4
+      },
+      {
+        "name": "Responsabilidade Civil do Estado",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "direito-constitucional",
+    "name": "Direito Constitucional",
+    "bloco": "Bloco III",
+    "total": 100,
+    "certoErrado": 67,
+    "multiplaEscolha": 33,
+    "topics": [
+      {
+        "name": "Direitos e Garantias Fundamentais",
+        "count": 46
+      },
+      {
+        "name": "Organização dos Poderes (Executivo, Legislativo e Judiciário)",
+        "count": 24
+      },
+      {
+        "name": "Defesa do Estado e Segurança Pública (Art. 144 CF)",
+        "count": 16
+      },
+      {
+        "name": "Princípios Fundamentais e Teoria da Constituição",
+        "count": 12
+      },
+      {
+        "name": "Organização do Estado e Repartição de Competências",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "direito-penal",
+    "name": "Direito Penal",
+    "bloco": "Bloco III",
+    "total": 100,
+    "certoErrado": 41,
+    "multiplaEscolha": 59,
+    "topics": [
+      {
+        "name": "Crimes contra a Administração Pública",
+        "count": 33
+      },
+      {
+        "name": "Teoria Geral do Crime (Fato Típico, Ilicitude e Culpabilidade)",
+        "count": 25
+      },
+      {
+        "name": "Princípios Penais e Aplicação da Lei Penal",
+        "count": 12
+      },
+      {
+        "name": "Crimes contra a Pessoa",
+        "count": 10
+      },
+      {
+        "name": "Crimes contra a Dignidade Sexual e Fé Pública",
+        "count": 9
+      },
+      {
+        "name": "Crimes contra o Patrimônio",
+        "count": 8
+      },
+      {
+        "name": "Concurso de Pessoas, Penas e Extinção da Punibilidade",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "direito-processual-penal",
+    "name": "Direito Processual Penal",
+    "bloco": "Bloco III",
+    "total": 80,
+    "certoErrado": 42,
+    "multiplaEscolha": 38,
+    "topics": [
+      {
+        "name": "Juizados Especiais Criminais (Lei nº 9.099/1995)",
+        "count": 21
+      },
+      {
+        "name": "Provas no Processo Penal",
+        "count": 18
+      },
+      {
+        "name": "Prisão em Flagrante, Preventiva e Temporária",
+        "count": 14
+      },
+      {
+        "name": "Ação Penal",
+        "count": 14
+      },
+      {
+        "name": "Inquérito Policial e Investigação Criminal",
+        "count": 7
+      },
+      {
+        "name": "Jurisdição, Competência e Procedimentos Policiais",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "id": "legislacao-especial",
+    "name": "Legislação Especial",
+    "bloco": "Bloco III",
+    "total": 40,
+    "certoErrado": 21,
+    "multiplaEscolha": 19,
+    "topics": [
+      {
+        "name": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+        "count": 27
+      },
+      {
+        "name": "Juizados Especiais Criminais (Lei nº 9.099/1995)",
+        "count": 5
+      },
+      {
+        "name": "Estatuto do Desarmamento, Tortura, Abuso de Autoridade e Outras Leis",
+        "count": 4
+      },
+      {
+        "name": "Lei de Drogas (Lei nº 11.343/2006)",
+        "count": 3
+      },
+      {
+        "name": "Crimes Ambientais (Lei nº 9.605/1998)",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "direitos-humanos",
+    "name": "Direitos Humanos",
+    "bloco": "Bloco III",
+    "total": 50,
+    "certoErrado": 38,
+    "multiplaEscolha": 12,
+    "topics": [
+      {
+        "name": "Declaração Universal dos Direitos Humanos (DUDH — 1948)",
+        "count": 20
+      },
+      {
+        "name": "Sistema Interamericano e Pacto de São José da Costa Rica",
+        "count": 11
+      },
+      {
+        "name": "Direitos Humanos na Constituição Federal e Tratados Internacionais",
+        "count": 7
+      },
+      {
+        "name": "Grupos Vulneráveis, Regras de Brasília e Atuação Policial",
+        "count": 6
+      },
+      {
+        "name": "Teoria Geral e Afirmação Histórica dos Direitos Humanos",
+        "count": 6
+      }
+    ]
+  }
+]
