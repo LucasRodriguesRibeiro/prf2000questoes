@@ -4179,5 +4179,1454 @@
         "comment": "VEÍCULO ARTICULADO: combinação de veículos acoplados, sendo um deles automotor."
       }
     ]
+  },
+  {
+    "id": "poder-constituinte",
+    "title": "Poder Constituinte",
+    "subtitle": "Direito Constitucional",
+    "description": "Questões comentadas de concursos sobre Poder Constituinte: conceito, titularidade, exercício, originário, derivado (reformador, decorrente e revisor), difuso (mutação constitucional) e supranacional.",
+    "questions": [
+      {
+        "id": "mat-pc-001",
+        "number": 1,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "MP-GO",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Após a promulgação de uma nova Constituição Federal, a Assembleia Legislativa de determinado Estado da Federação iniciou processo destinado à elaboração de sua Constituição Estadual, observados os princípios estabelecidos no texto constitucional federal. Os objetivos eram organizar os Poderes estaduais, disciplinar a estrutura político-administrativa do Estado e adequar sua ordem jurídica interna à nova ordem constitucional. Dessa forma, é correto afirmar que esse caso reflete hipótese de poder constituinte",
+        "options": [
+          {
+            "letter": "A",
+            "text": "decorrente."
+          },
+          {
+            "letter": "B",
+            "text": "reformador."
+          },
+          {
+            "letter": "C",
+            "text": "difuso."
+          },
+          {
+            "letter": "D",
+            "text": "supranacional."
+          },
+          {
+            "letter": "E",
+            "text": "originário."
+          }
+        ],
+        "answer": "A",
+        "page": 29,
+        "comment": "O Poder Constituinte Derivado Decorrente é a prerrogativa conferida pelo Poder Constituinte Originário aos Estados-membros da Federação (art. 11 do ADCT e art. 25 da CF/88) para estruturar sua própria ordem jurídica local mediante a elaboração de suas Constituições Estaduais."
+      },
+      {
+        "id": "mat-pc-002",
+        "number": 2,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "CRBM-6",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Segundo José Afonso da Silva (2017), a Constituição conferiu ao Congresso Nacional, um órgão constituído, a competência para elaborar emendas a ela e, por isso, se lhe dá a denominação de poder constituinte instituído ou constituído. Por outro lado, como esse seu poder não lhe pertence por natureza primariamente, mas, ao contrário, deriva de outro (isto é, do poder constituinte originário), é que também se lhe reserva o nome de poder constituinte derivado, embora pareça mais acertado falar em competência constituinte derivada ou constituinte de segundo grau. À luz dessas informações, julgue o item a seguir.\n\nO poder constituinte derivado decorrente é o poder atribuído aos estados-membros da Federação para elaborar as suas próprias Constituições estaduais.",
+        "answer": "CERTO",
+        "page": 29,
+        "comment": "O poder que os Estados-membros têm de editar suas Constituições locais é denominado Poder Constituinte Derivado Decorrente (ou poder decorrente). Trata-se de uma prerrogativa típica do pacto federativo, que concede autonomia normativa de segundo grau às unidades federativas."
+      },
+      {
+        "id": "mat-pc-003",
+        "number": 3,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Santo Antônio de Posse-SP",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "O poder constituinte consiste na capacidade de, numa determinada situação concreta, criar, garantir, alterar ou eliminar uma Constituição. Possui como titular legítimo o povo e pode ser classificado em derivado, difuso, supranacional e originário. Acerca do poder constituinte, assinale a opção CORRETA:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Dentre as classificações do poder constituinte difuso estão o poder constituinte difuso reformador, o poder constituinte difuso decorrente e o poder constituinte difuso revisor."
+          },
+          {
+            "letter": "B",
+            "text": "O poder constituinte derivado é aquele que instaura uma nova ordem jurídica, rompendo por completo com a ordem jurídica precedente e busca a sua fonte de validade na cidadania universal, no pluralismo de ordenamentos jurídicos, na vontade de integração e em um conceito remodelado de soberania."
+          },
+          {
+            "letter": "C",
+            "text": "O poder constituinte originário (também denominado inicial, inaugural, genuíno ou de 1º grau) é aquele que instaura uma nova ordem jurídica, rompendo por completo com a ordem jurídica precedente."
+          },
+          {
+            "letter": "D",
+            "text": "O poder constituinte derivado pode ser caracterizado como um poder de fato e que serve de fundamento para os mecanismos de atuação da mutação constitucional, instrumentalizando-se de modo informal e espontâneo, como verdadeiro poder de fato, e que decorre de fatores sociais, políticos e econômicos, encontrando-se em estado de latência."
+          },
+          {
+            "letter": "E",
+            "text": "O poder constituinte difuso (também denominado inicial, inaugural, genuíno ou de 1º grau) é aquele que instaura uma nova ordem jurídica, rompendo por completo com a ordem jurídica precedente."
+          }
+        ],
+        "answer": "C",
+        "page": 29,
+        "comment": "a) Errada. Reformador, decorrente e revisor são modalidades do poder constituinte derivado, e não difuso.\n\nb) Errada. A assertiva mistura a definição do Poder Constituinte Originário com aspectos da tese do Poder Constituinte Supranacional.\n\nc) Certa. Traz o conceito perfeito de Poder Constituinte Originário (inicial, inaugural, ilimitado e incondicionado), cuja função central é romper com a ordem anterior e instituir um novo Estado.\n\nd) Errada. A descrição apresentada refere-se ao Poder Constituinte Difuso (responsável pela mutação constitucional), e não ao derivado.\n\ne) Errada. O poder que inaugura a nova ordem é o Poder Constituinte Originário."
+      },
+      {
+        "id": "mat-pc-004",
+        "number": 4,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Câmara dos Deputados",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte derivado não está previsto na CF, embora nela estejam previstos seus limites expressos e implícitos.",
+        "answer": "ERRADO",
+        "page": 30,
+        "comment": "O Poder Constituinte Derivado está, sim, previsto na Constituição Federal. A CF/88 prevê expressamente em seu texto tanto o seu exercício de reforma (art. 60 – Derivado Reformador), a sua revisão (art. 3º do ADCT – Derivado Revisor) quanto o seu exercício pelos Estados-membros (art. 25 da CF/88 e art. 11 do ADCT – Derivado Decorrente)."
+      },
+      {
+        "id": "mat-pc-005",
+        "number": 5,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "TCU",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte decorrente compreende, além do poder de reforma da constituição federal, o poder constituinte derivado, que consiste no poder atribuído pelo constituinte originário aos estados-membros de uma federação para a elaboração de suas constituições locais.",
+        "answer": "ERRADO",
+        "page": 30,
+        "comment": "A assertiva comete uma confusão conceitual. O Poder Constituinte Derivado é o gênero do qual o poder reformador (emendas), o revisor (revisão) e o decorrente (constituições estaduais) são espécies. Portanto, o poder decorrente não engloba o poder de reforma; ao contrário, ele é uma das facetas do poder derivado, ao lado do poder de reforma."
+      },
+      {
+        "id": "mat-pc-006",
+        "number": 6,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "TCU",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte originário caracteriza-se pela instauração de uma nova ordem jurídica estatal, em uma ruptura da ordem anterior.",
+        "answer": "CERTO",
+        "page": 30,
+        "comment": "O traço marcante e a própria razão de existir do Poder Constituinte Originário é a descontinuidade jurídica. Ele revoga o texto anterior e instaura uma nova ordem política e jurídica soberana no Estado."
+      },
+      {
+        "id": "mat-pc-007",
+        "number": 7,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "MP-SC",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Acerca do poder constituinte, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O poder constituinte derivado, justamente por sua natureza jurídica constituinte, é incondicionado. Tal característica é o que permite a estruturação das Constituições dos Estados-Membros."
+          },
+          {
+            "letter": "B",
+            "text": "O poder constituinte originário é aquele que institui uma nova ordem jurídica, operando uma ruptura integral com a ordem jurídica precedente. Seu objetivo fundamental é criar um Estado diverso daquele decorrente do poder constituinte anterior."
+          },
+          {
+            "letter": "C",
+            "text": "O poder constituinte originário dá início a uma nova ordem jurídica. Como consequência dessa premissa, todas as normas infraconstitucionais anteriores a ela perdem automaticamente vigor com a promulgação da novel Constituição."
+          },
+          {
+            "letter": "D",
+            "text": "Cláusulas pétreas são limitações normativas de natureza circunstancial, relativas a temas considerados imutáveis, e que nenhuma espécie de poder constituinte poderá abolir."
+          },
+          {
+            "letter": "E",
+            "text": "O poder constituinte originário é inicial, visto que instaura uma nova ordem; incondicionado, porquanto não tem de se submeter a qualquer forma prefixada de manifestação; e ilimitado, porque não encontra, em seu exercício, nenhum limite jurídico ou político."
+          }
+        ],
+        "answer": "B",
+        "page": 30,
+        "comment": "a) Errada. O Poder Constituinte Derivado é condicionado e limitado (subordinado à CF/88).\n\nb) Certa. Exprime a função primordial do Poder Constituinte Originário: substituir integralmente o ordenamento constitucional antecedente e erguer uma nova estrutura estatal.\n\nc) Errada. As normas infraconstitucionais compatíveis com a nova Constituição são recepcionadas (teoria da recepção), não perdendo o vigor automaticamente.\n\nd) Errada. As cláusulas pétreas são limitações materiais à atuação do poder derivado reformador; limitações circunstanciais são as restrições temporárias impostas por estados de sítio, defesa ou intervenção federal (art. 60, § 1º).\n\ne) Errada. Embora ilimitado juridicamente pela ordem posta, o poder constituinte originário encontra limitações políticas e sociológicas de fato na própria sociedade."
+      },
+      {
+        "id": "mat-pc-008",
+        "number": 8,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "ALERJ",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "A mutação constitucional consiste na alteração do sentido e do alcance de normas constitucionais sem a modificação formal do texto, por via interpretativa, jurisprudencial ou de práticas institucionais consolidadas. A respeito da mutação constitucional, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "É espécie de poder constituinte derivado reformador, sempre formalizada mediante emenda constitucional aprovada segundo o procedimento do Art. 60 da Constituição Federal."
+          },
+          {
+            "letter": "B",
+            "text": "Caracteriza-se por alterar o texto da Constituição por meio de atos infraconstitucionais normativos, como leis complementares e ordinárias, desde que respeitados os limites materiais de reforma."
+          },
+          {
+            "letter": "C",
+            "text": "Ocorre quando se modifica o sentido e o alcance de norma constitucional sem a alteração de seu texto, em geral por meio de nova interpretação consolidada pelos órgãos de aplicação da Constituição, notadamente pelo Supremo Tribunal Federal (STF)."
+          },
+          {
+            "letter": "D",
+            "text": "É incompatível com Constituições rígidas, razão pela qual somente pode ocorrer em ordenamentos dotados de Constituições flexíveis, cujo texto se altera pelo mesmo procedimento das leis ordinárias."
+          },
+          {
+            "letter": "E",
+            "text": "Corresponde ao exercício do poder constituinte originário, pois implica a substituição integral da ordem constitucional vigente por outra, ainda que o texto aparente permanecer formalmente o mesmo."
+          }
+        ],
+        "answer": "C",
+        "page": 31,
+        "comment": "a) Errada. A mutação constitucional é um processo informal e não escrito (efetivado via interpretação), derivado do Poder Constituinte Difuso. A reforma formal por emenda do art. 60 pertence ao Poder Constituinte Derivado Reformador.\n\nb) Errada. A mutação não altera o texto constitucional, modificando unicamente a sua interpretação e aplicação prática.\n\nc) Certa. Definição perfeita de mutação constitucional. O texto permanece idêntico, mas o seu significado e eficácia são readequados pela evolução interpretativa jurisprudencial (especialmente do STF).\n\nd) Errada. É plenamente compatível com as Constituições Rígidas, garantindo a sua adaptabilidade à realidade social sem a constante necessidade de reformas formais.\n\ne) Errada. Não substitui o texto nem equivale ao Poder Originário."
+      },
+      {
+        "id": "mat-pc-009",
+        "number": 9,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "PC-RS",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "O poder constituinte decorrente, previsto pela Constituição Federal, refere-se ao(à):",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Competência dos Estados de criarem suas próprias Constituições, desde que observados os princípios da Constituição Federal."
+          },
+          {
+            "letter": "B",
+            "text": "Poder de reformar a Constituição Federal mediante plebiscito."
+          },
+          {
+            "letter": "C",
+            "text": "Poder que permite aos municípios aprovarem leis sem observar a Constituição Federal."
+          },
+          {
+            "letter": "D",
+            "text": "Poder de os Poderes Judiciário e Legislativo anularem normas constitucionais estaduais."
+          },
+          {
+            "letter": "E",
+            "text": "Poder exclusivo da União de editar emendas à Constituição do Estado."
+          }
+        ],
+        "answer": "A",
+        "page": 31,
+        "comment": "O Poder Constituinte Decorrente traduz-se exatamente na prerrogativa e na capacidade que os Estados federados possuem de elaborar e promulgar suas próprias Constituições Estaduais, respeitando os parâmetros do pacto federativo traçados pelo Constituinte Originário na Constituição Federal de 1988."
+      },
+      {
+        "id": "mat-pc-010",
+        "number": 10,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "CRT-SP",
+        "year": 2023,
+        "type": "certo_errado",
+        "statement": "O poder constituinte derivado é condicionado e limitado, ao passo que o poder constituinte originário é soberano e autônomo.",
+        "answer": "CERTO",
+        "page": 31,
+        "comment": "O Poder Constituinte Originário é o poder de criar uma nova Constituição, sendo caracterizado por sua soberania e autonomia. Ele não está sujeito a limitações jurídicas previamente estabelecidas, pois opera em um momento em que ainda não existe uma ordem constitucional. O poder constituinte originário é responsável por estabelecer a estrutura fundamental do Estado, seus princípios e a organização dos poderes. Ele é exercido em momentos históricos específicos, como após uma revolução, a independência de um país, ou em outros contextos em que uma nova ordem constitucional é estabelecida.\n\nJá o Poder Constituinte Derivado é o poder de alterar a Constituição existente, também conhecido como poder de reforma ou poder constituinte instituído. O poder constituinte derivado opera dentro dos limites estabelecidos pela própria Constituição e está sujeito a regras específicas sobre como a Constituição pode ser emendada ou reformada. Este poder é, portanto, condicionado e limitado pelas normas constitucionais vigentes, incluindo, muitas vezes, limitações materiais (temas que não podem ser objeto de emenda), formais (procedimentos específicos para a aprovação de emendas) e circunstanciais (situações em que a Constituição não pode ser emendada, como em estados de defesa ou de sítio)."
+      },
+      {
+        "id": "mat-pc-011",
+        "number": 11,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "PGE",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "Acerca da formação e modificação da Constituição, assinale a opção correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O poder constituinte originário é um poder limitado pelos direitos naturais."
+          },
+          {
+            "letter": "B",
+            "text": "As Constituições super-rígidas não admitem modificação de seu texto."
+          },
+          {
+            "letter": "C",
+            "text": "O poder constituinte estadual ou distrital está limitado apenas pela observância dos direitos e das garantias fundamentais."
+          },
+          {
+            "letter": "D",
+            "text": "A revisão constitucional corresponde ao conjunto de regras e procedimentos a que se submetem as propostas de emenda ao texto constitucional."
+          },
+          {
+            "letter": "E",
+            "text": "Nos termos da Constituição Federal de 1988 (CF), o povo é o titular do poder constituinte."
+          }
+        ],
+        "answer": "E",
+        "page": 32,
+        "comment": "A Constituição de 1988, como muitas outras democráticas, é fundamentada na soberania popular, o que significa que o poder em última instância pertence ao povo. No entanto, na prática, o exercício do poder constituinte (seja originário ou derivado) é realizado por representantes eleitos ou por órgãos constituídos."
+      },
+      {
+        "id": "mat-pc-012",
+        "number": 12,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Piracicaba-SP",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "Com relação ao tema do poder constituinte, assinale a alternativa correta à luz da Constituição Federal de 1988:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Há distinção entre o poder constituinte derivado de revisão e reformador no tocante ao aspecto formal de votação e aprovação."
+          },
+          {
+            "letter": "B",
+            "text": "O poder constituinte derivado de revisão esteve sujeito a limite temporal, mas não a limite formal."
+          },
+          {
+            "letter": "C",
+            "text": "A vedação de alteração da Constituição com relação ao voto direto e secreto e durante o estado de sítio constituem exemplos de limitações materiais ao poder constituinte derivado."
+          },
+          {
+            "letter": "D",
+            "text": "Uma vez obedecidos os princípios estabelecidos expressos, que dizem respeito à estrutura e organização da federação, há ampla liberdade ao poder constituinte decorrente para elaboração de suas constituições."
+          },
+          {
+            "letter": "E",
+            "text": "Os municípios possuem poder constituinte decorrente de terceiro grau, havendo ampla liberdade na edição de suas leis orgânicas uma vez obedecidos os princípios sensíveis da Constituição Federal."
+          }
+        ],
+        "answer": "A",
+        "page": 32,
+        "comment": "De acordo com a Constituição Federal de 1988, há uma distinção entre o poder constituinte derivado de revisão (previsto para ocorrer uma única vez em 1993, com quórum mais simples para aprovação de emendas) e o poder constituinte derivado reformador (o processo legislativo especial de emendas constitucionais, com regras e quórum específicos)."
+      },
+      {
+        "id": "mat-pc-013",
+        "number": 13,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "TJ-RJ",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "Assinale a alternativa correta no que concerne ao poder constituinte.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O poder constituinte derivado reformador, chamado por alguns de competência reformadora, tem a capacidade de modificar a Constituição Federal, por meio de um procedimento específico, estabelecido pelo originário, sem que haja uma verdadeira revolução."
+          },
+          {
+            "letter": "B",
+            "text": "O objetivo fundamental do poder constituinte supranacional é criar um novo Estado, diverso do que vigorava em decorrência da manifestação do poder constituinte precedente."
+          },
+          {
+            "letter": "C",
+            "text": "O poder constituinte originário é inicial, autônomo, limitado juridicamente, incondicionado, soberano na tomada de suas decisões, um poder de fato e político, permanente. O objetivo fundamental é criar um novo Estado, diverso do que vigorava em decorrência da manifestação do poder constituinte anterior."
+          },
+          {
+            "letter": "D",
+            "text": "O poder constituinte derivado pode ser subdividido em histórico (ou fundacional) e revolucionário."
+          },
+          {
+            "letter": "E",
+            "text": "O poder constituinte derivado decorrente, assim como o revolucionário, por ser derivado do originário e por ele criado, é também jurídico e encontra os seus parâmetros de manifestação nas regras estabelecidas pelo originário. Pode ser dividido em histórico (fundacional) ou subsidiário."
+          }
+        ],
+        "answer": "A",
+        "page": 32,
+        "comment": "O poder constituinte derivado reformador, ou competência reformadora, refere-se à capacidade de modificar a Constituição dentro dos limites e procedimentos estabelecidos pelo poder constituinte originário. Este poder não implica em uma revolução ou ruptura com a ordem constitucional existente, mas sim em sua modificação conforme regras preestabelecidas."
+      },
+      {
+        "id": "mat-pc-014",
+        "number": 14,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "PC-AL",
+        "year": 2023,
+        "type": "certo_errado",
+        "statement": "O chamado poder constituinte derivado está, juridicamente, no mesmo nível do poder constituinte originário, pois ambos têm a capacidade de gerar e alterar a Constituição.",
+        "answer": "ERRADO",
+        "page": 33,
+        "comment": "O poder constituinte derivado não está juridicamente no mesmo nível do poder constituinte originário. Eles têm funções e características distintas:\n\n1) Poder Constituinte Originário: este é o poder de criar uma nova Constituição e é caracterizado por ser inicial, ilimitado juridicamente, autônomo e incondicionado. Ele estabelece a ordem constitucional e não está subordinado a qualquer outra norma jurídica preexistente. O poder constituinte originário é exercido em momentos históricos específicos, como após uma revolução, a independência de um país, ou quando uma nova ordem constitucional é estabelecida;\n\n2) Poder Constituinte Derivado: este é o poder de alterar a Constituição existente, também conhecido como poder de reforma ou poder constituinte instituído. Ele opera dentro dos limites e procedimentos estabelecidos pela própria Constituição e está juridicamente limitado pelas normas constitucionais vigentes. O poder constituinte derivado não pode alterar os princípios fundamentais estabelecidos pelo poder constituinte originário e está sujeito a restrições materiais, formais e circunstanciais impostas pela Constituição."
+      },
+      {
+        "id": "mat-pc-015",
+        "number": 15,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "PGE-RR",
+        "year": 2023,
+        "type": "certo_errado",
+        "statement": "Segundo a doutrina constitucional brasileira, as cláusulas pétreas, como limitações ao poder de reforma da Constituição, devem ser explícitas.",
+        "answer": "ERRADO",
+        "page": 33,
+        "comment": "Na doutrina constitucional brasileira, as cláusulas pétreas são entendidas como limitações expressas ao poder de reforma da Constituição. Estas limitações são estabelecidas de forma explícita na própria Constituição Federal. As cláusulas pétreas são previstas no artigo 60, § 4º, da Constituição Federal de 1988, e incluem as seguintes matérias que não podem ser objeto de deliberação para emenda constitucional: a forma federativa de Estado; o voto direto, secreto, universal e periódico; a separação dos Poderes; os direitos e garantias individuais.\n\nNo entanto, há a possibilidade de haver limitações materiais implícitas. A ideia de limitações materiais implícitas sugere que existem outros aspectos fundamentais do texto constitucional que, embora não explicitados como imutáveis, são considerados essenciais para a manutenção da ordem constitucional. Como exemplo, citamos o princípio democrático. A democracia é um princípio fundamental do Estado Brasileiro, estando implícito o seu caráter imutável. Alterações que comprometam o caráter democrático do Estado podem ser vistas como violações implícitas ao texto constitucional."
+      },
+      {
+        "id": "mat-pc-016",
+        "number": 16,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "AGU",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "O poder constituinte originário é",
+        "options": [
+          {
+            "letter": "A",
+            "text": "autônomo, limitado e incondicionado."
+          },
+          {
+            "letter": "B",
+            "text": "subordinado, limitado e incondicionado."
+          },
+          {
+            "letter": "C",
+            "text": "subordinado, ilimitado e condicionado."
+          },
+          {
+            "letter": "D",
+            "text": "autônomo, ilimitado e incondicionado."
+          },
+          {
+            "letter": "E",
+            "text": "autônomo, ilimitado e condicionado."
+          }
+        ],
+        "answer": "D",
+        "page": 33,
+        "comment": "O poder constituinte originário é caracterizado por ser: autônomo: não está subordinado a nenhuma outra norma ou poder preexistente; ilimitado: não está juridicamente limitado por normas constitucionais preexistentes, pois é o poder de criar uma nova Constituição; incondicionado: não está condicionado a procedimentos ou formas preestabelecidas."
+      },
+      {
+        "id": "mat-pc-017",
+        "number": 17,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "MP-SC",
+        "year": 2023,
+        "type": "certo_errado",
+        "statement": "As limitações admitidas em face do poder constituinte originário permitem que, para fins de controle de constitucionalidade, as normas por ele produzidas sejam apreciadas pelo Supremo Tribunal Federal (STF).",
+        "answer": "ERRADO",
+        "page": 33,
+        "comment": "O poder constituinte originário não está sujeito a limitações jurídicas preexistentes e as normas por ele produzidas, ou seja, as normas estabelecidas na Constituição originária, não podem ser objeto de controle de constitucionalidade pelo Supremo Tribunal Federal ou qualquer outro órgão. As normas constitucionais originárias definem o que é constitucional, e não há instância superior a elas no ordenamento jurídico de um país para determinar sua constitucionalidade. O controle de constitucionalidade aplica-se a normas infraconstitucionais e a emendas constitucionais, mas não à Constituição originária."
+      },
+      {
+        "id": "mat-pc-018",
+        "number": 18,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Areias-SP",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "O poder constituinte que inaugura a primeira constituição de um Estado ou uma nova constituição e que tem entre suas características ser soberano, autônomo, inicial, ilimitado e incondicional. Qual o nome dado ao poder constituinte mencionado:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Derivado Revisor."
+          },
+          {
+            "letter": "B",
+            "text": "Cláusulas pétreas."
+          },
+          {
+            "letter": "C",
+            "text": "Originário."
+          },
+          {
+            "letter": "D",
+            "text": "Derivado Reformador."
+          }
+        ],
+        "answer": "C",
+        "page": 33,
+        "comment": "O poder constituinte descrito na pergunta é o \"Poder Constituinte Originário\". Este é o poder responsável pela criação da primeira Constituição de um Estado ou de uma nova Constituição, após uma ruptura com a ordem constitucional anterior. As características mencionadas – soberania, autonomia, inicialidade, ausência de limites jurídicos preexistentes e incondicionalidade – são típicas do poder constituinte originário."
+      },
+      {
+        "id": "mat-pc-019",
+        "number": 19,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Alto Paraíso de Goiás-GO",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "Acerca da possibilidade de alteração do texto constitucional, assinale a alternativa incorreta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "No direito brasileiro, a doutrina majoritária rejeita a existência de limites materiais implícitos ao poder de reforma constitucional."
+          },
+          {
+            "letter": "B",
+            "text": "É plenamente possível a incidência do controle de constitucionalidade, difuso ou concentrado, sobre emendas constitucionais."
+          },
+          {
+            "letter": "C",
+            "text": "Não haverá participação do presidente da República na fase constitutiva do processo legislativo de uma emenda constitucional, uma vez que o titular do poder constituinte derivado reformador é o Poder Legislativo."
+          },
+          {
+            "letter": "D",
+            "text": "A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não poderá ser objeto de nova proposta na mesma sessão legislativa."
+          },
+          {
+            "letter": "E",
+            "text": "Não será objeto de deliberação a proposta de emenda tendente a abolir a forma federativa de Estado."
+          }
+        ],
+        "answer": "A",
+        "page": 34,
+        "comment": "Conforme dito, há a possibilidade de haver limitações materiais implícitas. Certos princípios fundamentais da Constituição, embora não expressamente categorizados como cláusulas pétreas, podem ser interpretados como limites implícitos ao poder de reforma constitucional. Essa interpretação decorre da compreensão de que o poder constituinte derivado não pode alterar aspectos essenciais da identidade constitucional."
+      },
+      {
+        "id": "mat-pc-020",
+        "number": 20,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Pode-se afirmar que o poder constituinte originário é aquele que instaura uma nova ordem jurídica, provocando uma ruptura com a ordem jurídica anterior.",
+        "answer": "CERTO",
+        "page": 34,
+        "comment": "O poder constituinte originário, também chamado de inicial, principal, genuíno, de primeiro grau ou inaugural, é aquele que instaura uma nova ordem jurídica, com a criação de uma nova Constituição Federal, provocando uma ruptura com a ordem jurídica anterior. Por isso, uma de suas características é ser inicial."
+      },
+      {
+        "id": "mat-pc-021",
+        "number": 21,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "A Constituição Federal pode ser modificada pela atuação de poder constituinte derivado, obedecidas as normas nela inseridas pelo poder constituinte originário.",
+        "answer": "CERTO",
+        "page": 34,
+        "comment": "A CF pode ser modificada pela atuação do poder constituinte derivado reformador e pelo poder constituinte derivado revisor. A reforma constitucional encontra limitações previstas no próprio texto da Constituição Federal, normas estas inseridas pelo poder constituinte originário."
+      },
+      {
+        "id": "mat-pc-022",
+        "number": 22,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O Poder Constituinte conferido pela Constituição Federal aos Estados-membros, para que elaborem as suas próprias Constituições, é denominado Derivado decorrente.",
+        "answer": "CERTO",
+        "page": 34,
+        "comment": "O Poder Constituinte derivado decorrente é a capacidade de Estados/Distrito Federal elaborarem as suas próprias Constituições/Lei Orgânica, no intuito de se auto-organizarem (exercido pelas Assembleias Legislativas dos Estados/Câmara Legislativa do Distrito Federal)."
+      },
+      {
+        "id": "mat-pc-023",
+        "number": 23,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder que consiste na possibilidade de alterar-se o texto constitucional, respeitando-se a regulamentação especial prevista na própria Constituição da República, exercitado por determinados órgãos com caráter representativo, é denominado de Poder Constituinte Derivado Reformador.",
+        "answer": "CERTO",
+        "page": 34,
+        "comment": "O Poder Constituinte derivado reformador é o poder de editar emendas à Constituição, exercido pelo Congresso Nacional."
+      },
+      {
+        "id": "mat-pc-024",
+        "number": 24,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Emmanuel Joseph Sieyès (1748-1836), um dos inspiradores da Revolução Francesa, foi autor de um texto que teve grande repercussão na teoria do Poder Constituinte. O referido texto é \"O que é o terceiro Estado?\".",
+        "answer": "CERTO",
+        "page": 34,
+        "comment": "Pode-se afirmar que a teoria do Poder Constituinte surgiu no final do século XVIII, no contexto da Revolução Francesa, a partir das ideias do pensador e abade francês Emmanuel Joseph Sieyès, em sua obra \"O que é o Terceiro Estado?\"."
+      },
+      {
+        "id": "mat-pc-025",
+        "number": 25,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte derivado não está vinculado ao poder constituinte originário, razão pela qual não é um poder condicionado.",
+        "answer": "ERRADO",
+        "page": 34,
+        "comment": "O poder constituinte derivado está sim vinculado ao poder constituinte originário, justamente por isso é um poder condicionado. Em outras palavras, o poder constituinte derivado (reformador ou revisor) deve obedecer às regras formais do devido processo legislativo constitucional."
+      },
+      {
+        "id": "mat-pc-026",
+        "number": 26,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "A Constituição Federal de 1988 atribui expressamente às assembleias legislativas e às câmaras municipais o exercício do poder constituinte derivado decorrente.",
+        "answer": "ERRADO",
+        "page": 35,
+        "comment": "As câmaras municipais não possuem o poder constituinte derivado decorrente."
+      },
+      {
+        "id": "mat-pc-027",
+        "number": 27,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Pode-se afirmar que o poder constituinte originário, responsável pela elaboração de uma nova Constituição Federal, extingue-se com a conclusão de sua obra.",
+        "answer": "ERRADO",
+        "page": 35,
+        "comment": "O poder constituinte originário, responsável pela elaboração de uma nova Constituição, não se extingue com a conclusão de sua obra – o seu exercício permanece em estado de latência, manifestando-se em caso de convocação de nova Assembleia Nacional Constituinte ou algum outro ato revolucionário."
+      },
+      {
+        "id": "mat-pc-028",
+        "number": 28,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte originário é inicial, autônomo e condicionado, exprimindo a ideia de direito prevalente no momento histórico e que moldará a estrutura jurídica do Estado.",
+        "answer": "ERRADO",
+        "page": 35,
+        "comment": "O poder constituinte é inicial, autônomo e incondicionado, exprimindo a ideia de direito prevalente no momento histórico e que moldará a estrutura jurídica do Estado."
+      },
+      {
+        "id": "mat-pc-029",
+        "number": 29,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Em determinado Estado, os revolucionários assumiram o poder e declararam revogada a Constituição então em vigor. Esse mesmo grupo estabeleceu uma nova Constituição elaborada por grupo de juristas escolhido pelo líder dos revolucionários. Essa nova Constituição não pode ser considerada uma legítima manifestação do poder constituinte originário, visto que sua outorga foi feita sem observância a nenhum procedimento de aprovação predeterminado.",
+        "answer": "ERRADO",
+        "page": 35,
+        "comment": "Trata-se do que a doutrina chama de Poder Constituinte Usurpado, em que o estabelecimento da Constituição se dá por um indivíduo, ou grupo líder do movimento revolucionário que o alçou ao poder, sem a participação popular. Cuida-se de ato unilateral do governante que autolimita o seu poder e impõe as normas constitucionais ao povo, com a criação de uma Constituição, nesse caso do tipo outorgada. A outorga constitui-se na criação autocrática da Constituição, um exercício do Poder Constituinte pela única vontade do detentor do poder político, sem a participação do povo, destinatário do poder."
+      },
+      {
+        "id": "mat-pc-030",
+        "number": 30,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "É correto afirmar que o poder constituinte originário cria e organiza os poderes do Estado, instaurando o próprio Estado constitucional.",
+        "answer": "CERTO",
+        "page": 35,
+        "comment": "O Poder Constituinte Originário, também chamado de inicial, principal, genuíno, de primeiro grau ou inaugural, é aquele que cria a Constituição de um novo Estado."
+      },
+      {
+        "id": "mat-pc-031",
+        "number": 31,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte compreende o poder responsável pela criação, modificação ou mesmo extinção de normas constitucionais. O poder constituinte se divide em duas espécies: o originário e o derivado. A respeito das espécies de poder constituinte, é possível afirmar que a ordem jurídica começa com o poder constituinte originário.",
+        "answer": "CERTO",
+        "page": 35,
+        "comment": "O Poder Constituinte Originário, também chamado de inicial, principal, genuíno, de primeiro grau ou inaugural, é aquele que cria a Constituição de um novo Estado. Uma das características do Poder Constituinte originário é ser inicial porque inaugura uma nova ordem jurídica."
+      },
+      {
+        "id": "mat-pc-032",
+        "number": 32,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Há possibilidade de se apontar duas formas básicas de expressão do Poder Constituinte originário: Assembleia Nacional Constituinte e Movimento Revolucionário (outorga).",
+        "answer": "CERTO",
+        "page": 35,
+        "comment": "A titularidade do Poder Constituinte originário sempre será do povo, porém o exercício pode se dar pela formação de uma Assembleia Nacional Constituinte ou por um ato de outorga."
+      },
+      {
+        "id": "mat-pc-033",
+        "number": 33,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte derivado revisor consiste na possibilidade que os Estados-membros têm, em virtude de sua autonomia político-administrativa, de se auto-organizarem através de suas respectivas constituições estaduais, sempre respeitando as limitações estabelecidas pela Constituição Federal.",
+        "answer": "ERRADO",
+        "page": 35,
+        "comment": "Este é poder constituinte derivado decorrente."
+      },
+      {
+        "id": "mat-pc-034",
+        "number": 34,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte difuso fundamenta o fenômeno denominado de mutação constitucional. Por meio dela, são dadas novas interpretações aos dispositivos da Constituição, mas sem alterações na literalidade de seus textos, que permanecem inalterados.",
+        "answer": "CERTO",
+        "page": 35,
+        "comment": "O Poder Constituinte Difuso, também conhecido como mutação constitucional, é o poder atribuído aos agentes políticos (especialmente ao STF) de alterar a Constituição de uma forma inespecífica para adaptá-la às evoluções sociais, atribuindo novos sentidos às normas constitucionais sem alteração do seu texto."
+      },
+      {
+        "id": "mat-pc-035",
+        "number": 35,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "A Constituição Federal não dispõe sobre o exercício do Poder Constituinte originário, uma vez que esse poder, cujo titular é o povo, caracteriza-se por ser inicial, ilimitado e soberano.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "O poder constituinte originário, que elaborou a CF, é essencialmente político, extrajurídico, sem limites formais. As características do Poder Constituinte originário são: a) inicial: inaugura uma nova ordem jurídica; b) autônomo: não se submete a nenhum outro poder; c) ilimitado (sob a ótica jurídica): não está limitado pelo Direito anterior; d) incondicionado: não está submisso a nenhum procedimento de ordem formal preestabelecido; e) permanente: não se esgota no momento do seu exercício, uma vez que não desaparece após a elaboração da Constituição. Na verdade, o seu exercício permanece em estado de latência, manifestando-se em caso de convocação de uma nova Assembleia Nacional Constituinte ou algum outro ato revolucionário."
+      },
+      {
+        "id": "mat-pc-036",
+        "number": 36,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Em relação ao poder constituinte, é correto afirmar que poderá se apresentar como originário (poder criador), como derivado (reformador) ou ainda como decorrente (dirigido aos estados-membros).",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "A afirmação está correta. Porém, numa visão mais ampla, o Poder Constituinte subdivide-se em originário, derivado, difuso ou supranacional. O Poder Constituinte originário pode ser histórico ou revolucionário. O Poder Constituinte derivado subdivide-se em: a) Poder Constituinte derivado reformador; b) Poder Constituinte derivado decorrente; c) Poder Constituinte derivado revisor."
+      },
+      {
+        "id": "mat-pc-037",
+        "number": 37,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Não existe Poder Constituinte Derivado Decorrente para elaboração e reforma das leis orgânicas municipais.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "Da leitura do parágrafo único do art. 11 do ADCT, percebemos que a atual Constituição atribuiu aos Municípios status de entidade federativa, com capacidade de auto-organização por meio de Leis Orgânicas. No entanto, não se trata de Poder Constituinte derivado decorrente, mas de mera possibilidade de auto-organização (doutrina majoritária)."
+      },
+      {
+        "id": "mat-pc-038",
+        "number": 38,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "É majoritário na doutrina que o Poder Constituinte Derivado Decorrente nos municípios tem o poder de criar a Lei Orgânica Municipal.",
+        "answer": "ERRADO",
+        "page": 36,
+        "comment": "Justamente o contrário. É majoritário na doutrina que o Poder Constituinte Derivado Decorrente NÃO se aplica aos Municípios."
+      },
+      {
+        "id": "mat-pc-039",
+        "number": 39,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte originário é caracterizado por ser permanente, pela possibilidade de se manifestar a qualquer tempo.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "O poder constituinte originário é permanente, uma vez que não se esgota no momento do seu exercício, pois não desaparece após a elaboração da Constituição. Na verdade, o seu exercício permanece em estado de latência, manifestando-se em caso de convocação de uma nova Assembleia Nacional Constituinte ou algum outro ato revolucionário."
+      },
+      {
+        "id": "mat-pc-040",
+        "number": 40,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O poder constituinte difuso manifesta-se quando uma decisão do STF altera o sentido de um dispositivo constitucional, sem, contudo, alterar seu texto.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "O Poder Constituinte Difuso, também conhecido como mutação constitucional, é o poder atribuído aos agentes políticos (especialmente ao STF) de alterar a Constituição de uma forma inespecífica para adaptá-la às evoluções sociais, atribuindo novos sentidos às normas constitucionais sem alteração do seu texto."
+      },
+      {
+        "id": "mat-pc-041",
+        "number": 41,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "O Poder Constituinte derivado tem como característica, dentre outras, ser limitado, pois sua obra é limitada por regras estabelecidas pelo Constituinte originário.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "São características do Poder Constituinte derivado: a) derivado: deriva do Poder Constituinte originário; b) subordinado: encontra limitações no texto constitucional (exemplo: cláusulas pétreas); c) condicionado (ou limitado): seu exercício deve obedecer às regras constitucionais (exemplo: art. 60)."
+      },
+      {
+        "id": "mat-pc-042",
+        "number": 42,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "As Constituições dos Estados-membros são expressões do poder constituinte derivado decorrente, cujo exercício foi atribuído pelo poder constituinte originário às assembleias legislativas.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "O Poder Constituinte derivado decorrente é a capacidade de Estados/Distrito Federal elaborarem as suas próprias Constituições/Lei Orgânica, no intuito de se auto-organizarem (exercido pelas Assembleias Legislativas dos Estados/Câmara Legislativa do Distrito Federal)."
+      },
+      {
+        "id": "mat-pc-043",
+        "number": 43,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Diferentemente do poder constituinte derivado, que tem natureza jurídica, o poder constituinte originário constitui-se como um poder de fato, inicial, que instaura uma nova ordem jurídica.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "A natureza jurídica do poder constituinte originário é de poder de fato, porque se origina da vontade popular, e não de uma lei prévia."
+      },
+      {
+        "id": "mat-pc-044",
+        "number": 44,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "A competência atribuída aos Estados-membros para a elaboração de suas constituições, segundo doutrina pacífica a esse respeito, é denominada de constituinte derivado decorrente.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "O Poder Constituinte derivado decorrente é a capacidade de Estados/Distrito Federal elaborarem as suas próprias Constituições/Lei Orgânica, no intuito de se auto-organizarem (exercido pelas Assembleias Legislativas dos Estados/Câmara Legislativa do Distrito Federal)."
+      },
+      {
+        "id": "mat-pc-045",
+        "number": 45,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "FUNPRESP-EXE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "Por meio da mutação constitucional, é possível, sem contrariar a Constituição, alterar ou modificar o sentido, significado ou alcance das suas normas, denominando-se como inconstitucionais os procedimentos que extrapolem os limites da interpretação e produzam resultados hermenêuticos que não sejam compatíveis com os princípios estruturais da lei fundamental.",
+        "answer": "CERTO",
+        "page": 36,
+        "comment": "Correto! A mutação constitucional é um fenômeno interpretativo que ocorre sem alteração formal do texto constitucional, modificando o significado ou alcance das normas conforme a evolução da sociedade e do contexto jurídico. Contudo, há limites para essa mutação. Se uma interpretação exceder os princípios estruturantes da Constituição ou contrariar seu conteúdo essencial, pode ser considerada inconstitucional. Isso ocorre quando a hermenêutica constitucional distorce o texto a ponto de criar normas ou efeitos que não encontram respaldo no ordenamento jurídico.\n\nExemplo prático: o STF, ao longo dos anos, reinterpretou o conceito de união estável, ampliando sua aplicação para casais homoafetivos, sem que fosse necessária uma alteração formal no texto da Constituição."
+      },
+      {
+        "id": "mat-pc-046",
+        "number": 46,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "PB Saúde",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Acerca das características do poder constituinte originário e derivado, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O poder constituinte originário e o poder constituinte derivado são ilimitados e incondicionados."
+          },
+          {
+            "letter": "B",
+            "text": "Assim como o poder constituinte originário, o poder constituinte derivado é ilimitado, porém este sendo condicionado por aquele."
+          },
+          {
+            "letter": "C",
+            "text": "O poder constituinte derivado encontra fundamento na Constituição, dela extraindo, sem qualquer tipo de subordinação, a sua existência e a sua validade."
+          },
+          {
+            "letter": "D",
+            "text": "O poder constituinte originário é permanente, pois ele não se esgota após a promulgação da Constituição."
+          }
+        ],
+        "answer": "D",
+        "page": 37,
+        "comment": "a) Errada. O poder constituinte originário é ilimitado, ou seja, pode criar uma nova ordem constitucional, sem subordinação a nenhuma Constituição anterior. Já o poder constituinte derivado não é ilimitado. Ele é condicionado pela Constituição vigente, ou seja, só pode agir dentro dos limites que a Constituição estabelece, respeitando as cláusulas pétreas (princípios que não podem ser alterados nem pelo poder constituinte derivado).\n\nb) Errada. Novamente, o poder constituinte derivado não é ilimitado. Ele é limitado pelas normas e princípios da Constituição vigente, especialmente pelas cláusulas pétreas (como os direitos fundamentais). O poder constituinte originário, sim, é ilimitado e pode criar uma nova ordem constitucional.\n\nc) Errada. O poder constituinte derivado depende da Constituição vigente para existir. Sua validade está atrelada à Constituição Federal que está em vigor, sendo limitado por ela. Isso significa que o poder constituinte derivado é subordinado à Constituição. Ele não pode modificar as cláusulas pétreas nem alterar o princípio da separação de poderes, por exemplo.\n\nd) Certa. O Poder Constituinte Originário é permanente, pois ele pode ser acionado novamente caso haja uma ruptura na ordem constitucional, como em uma revolução ou golpe de Estado que leve à criação de uma nova Constituição. O Poder Constituinte Originário não desaparece completamente — ele apenas fica latente até que surja a necessidade de instituir uma nova Constituição."
+      },
+      {
+        "id": "mat-pc-047",
+        "number": 47,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Itapissuma-PE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "João, estudante de Direito, está aprendendo sobre a capacidade de reformar e atualizar normas constitucionais. Ele descobre que a Constituição de 1988 pode ser modificada por emendas constitucionais, as quais são exercidas por qual poder?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Poder Constituinte Originário."
+          },
+          {
+            "letter": "B",
+            "text": "Poder Legislativo."
+          },
+          {
+            "letter": "C",
+            "text": "Poder Constituinte Decorrente."
+          },
+          {
+            "letter": "D",
+            "text": "Poder Constituinte Derivado Reformador."
+          }
+        ],
+        "answer": "D",
+        "page": 37,
+        "comment": "a) Errada. O Poder Constituinte Originário é aquele que cria uma nova Constituição do zero, rompendo com a anterior.\n\nb) Errada. Embora o Poder Legislativo (Congresso Nacional) exerça o poder constituinte derivado reformador ao aprovar emendas constitucionais, ele não é, por si só, o poder responsável pela reforma constitucional. O poder constituinte derivado reformador é um conceito mais amplo e inclui limites e regras específicas para a modificação da Constituição.\n\nc) Errada. O Poder Constituinte Decorrente é aquele exercido pelos Estados-membros (e o DF) para elaborar suas próprias Constituições Estaduais (art. 25 da CF/88). Ele não tem relação com a reforma da Constituição Federal.\n\nd) Certa. As emendas constitucionais são fruto do Poder Constituinte Derivado Reformador."
+      },
+      {
+        "id": "mat-pc-048",
+        "number": 48,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "A Constituição do Estado Alfa foi promulgada por sua Assembleia Legislativa. Pode-se afirmar que a edição da Constituição do Estado Alfa se deu pelo exercício do poder constituinte derivado decorrente.",
+        "answer": "CERTO",
+        "page": 37,
+        "comment": "A Constituição do Estado Alfa é fruto do Poder Constituinte Derivado Decorrente. Esse poder é concedido aos Estados-membros (e o Distrito Federal) pela Constituição Federal (art. 25 da CF/88), permitindo que eles elaborem suas próprias Constituições (no caso do DF, para elaborar a sua Lei Orgânica)."
+      },
+      {
+        "id": "mat-pc-049",
+        "number": 49,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Bragança-PA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Acerca do poder constituinte, assinale a alternativa correta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O poder constituinte derivado decorrente é o competente para a edição de emendas à Constituição."
+          },
+          {
+            "letter": "B",
+            "text": "A revisão constitucional, estabelecida para ocorrer cinco anos após a promulgação da Constituição Federal, foi uma manifestação residual do poder constituinte originário."
+          },
+          {
+            "letter": "C",
+            "text": "A exigência constitucional para o quórum qualificado de 2/3, em três turnos de votação, é válida para o exercício do poder constituinte derivado reformador, que busca alterar as disposições constitucionais através das emendas."
+          },
+          {
+            "letter": "D",
+            "text": "Os Municípios, ao elaborarem suas leis orgânicas, não o fazem exercendo poder constituinte derivado decorrente."
+          },
+          {
+            "letter": "E",
+            "text": "O poder constituinte originário só possui uma única manifestação em um Estado, que é na ocasião de sua independência e promulgação da primeira constituição. Todas as que se seguirem serão oriundas do poder constituinte derivado."
+          }
+        ],
+        "answer": "D",
+        "page": 37,
+        "comment": "a) Errada. O poder constituinte derivado reformador, e não o decorrente, é o responsável pela edição de emendas à Constituição Federal. O poder constituinte derivado decorrente refere-se à capacidade dos Estados de criarem suas próprias Constituições Estaduais, respeitando os princípios da Constituição Federal.\n\nb) Errada. A revisão constitucional de 1993 foi uma manifestação do poder constituinte derivado revisor, e não uma manifestação residual do poder constituinte originário.\n\nc) Errada. O quórum exigido para aprovação de emendas constitucionais pelo poder constituinte derivado reformador é de 3/5 dos votos, em dois turnos de votação, em cada Casa do Congresso Nacional (art. 60, § 2º, CF/1988), e não 2/3 em três turnos.\n\nd) Certa. Os Municípios, ao elaborarem suas leis orgânicas, não exercem poder constituinte derivado decorrente, mas sim uma autonomia organizatória conferida pela Constituição Federal. O poder constituinte derivado decorrente é exclusivo dos Estados e do Distrito Federal, que elaboram suas Constituições Estaduais (no caso do DF, sua Lei Orgânica) com base nos limites traçados pela Constituição Federal.\n\ne) Errada. O poder constituinte originário pode se manifestar não apenas na independência de um Estado, mas também na ruptura da ordem constitucional vigente, como em revoluções ou golpes de Estado. Portanto, não é correto dizer que ele só ocorre uma única vez na história de um país."
+      },
+      {
+        "id": "mat-pc-050",
+        "number": 50,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "MP-PR",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "O Poder Constituinte Derivado é aquele responsável por realizar alterações no texto constitucional, seguindo as regras instituídas pelo Poder Constituinte Originário. Quanto aos limites aplicáveis ao Poder Constituinte Derivado, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O Poder Constituinte Derivado deve obediência aos limites circunstanciais."
+          },
+          {
+            "letter": "B",
+            "text": "Os limites temporais não devem ser obedecidos pelo Poder Constituinte Derivado."
+          },
+          {
+            "letter": "C",
+            "text": "O Poder Constituinte Derivado deve obediência apenas aos limites formais, considerando que a Constituição deve ser frequentemente atualizada."
+          },
+          {
+            "letter": "D",
+            "text": "Considerando que existe para alterar o texto constitucional, o Poder Constituinte Derivado é autônomo."
+          },
+          {
+            "letter": "E",
+            "text": "O Poder Constituinte Derivado deve obediência aos limites materiais, porém não precisa respeitar os limites formais."
+          }
+        ],
+        "answer": "A",
+        "page": 38,
+        "comment": "a) Certa. De fato, o Poder Constituinte Derivado deve obediência aos limites circunstanciais, que são impedimentos de se emendar a Constituição Federal em momentos como intervenção federal, estado de sítio ou estado de defesa – art. 60, § 1º, da CF/1988.\n\nb) Errada. A Constituição de 1988 não prevê limites temporais expressos ao Poder Constituinte Derivado. No entanto, quando previstos em uma Constituição, os limites temporais devem ser obedecidos pelo Poder Constituinte Derivado.\n\nc) Errada. O Poder Constituinte Derivado deve respeitar não só os limites formais (procedimentais), mas também os limites materiais (cláusulas pétreas) e circunstanciais (momentos em que não se pode emendar a Constituição, como intervenção federal, estado de sítio ou estado de defesa – art. 60, § 1º, da CF/1988).\n\nd) Errada. O Poder Constituinte Derivado não é autônomo, pois está subordinado ao texto constitucional vigente, tendo que obedecer seus limites formais, materiais e circunstanciais.\n\ne) Errada. O Poder Constituinte Derivado deve obedecer tanto aos limites materiais (cláusulas pétreas) quanto aos limites formais (procedimentos estabelecidos no art. 60 da CF/1988 para o processo de emenda constitucional)."
+      },
+      {
+        "id": "mat-pc-051",
+        "number": 51,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Mantenópolis-ES",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Em relação ao Poder Constituinte, no âmbito do Direito Constitucional, pode-se afirmar que:\n\nI. O Poder Constituinte Originário é condicionado e limitado pela ordem jurídica anterior.\nII. O Poder Constituinte Derivado é ilimitado e não pode sofrer controle de constitucionalidade.\nIII. O Poder Constituinte Originário é responsável pela elaboração da Constituição e não está vinculado a normas preexistentes.\n\nEstá(ão) CORRETA(S):",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I, II e III."
+          },
+          {
+            "letter": "B",
+            "text": "Apenas I e II."
+          },
+          {
+            "letter": "C",
+            "text": "Apenas II."
+          },
+          {
+            "letter": "D",
+            "text": "Apenas III."
+          }
+        ],
+        "answer": "D",
+        "page": 38,
+        "comment": "Analisando cada item:\n\nI. Errado. O Poder Constituinte Originário não é condicionado nem limitado pela ordem jurídica anterior, pois ele rompe com a norma constitucional vigente e estabelece uma nova ordem jurídica.\n\nII. Errado. O Poder Constituinte Derivado é limitado, pois deve obedecer às regras estabelecidas pelo Poder Constituinte Originário, como as cláusulas pétreas (art. 60, § 4º, da CF/1988). Além disso, suas manifestações podem sofrer controle de constitucionalidade.\n\nIII. Certo. O Poder Constituinte Originário cria uma nova Constituição e não está vinculado a normas preexistentes, sendo um poder soberano, inicial e incondicionado."
+      },
+      {
+        "id": "mat-pc-052",
+        "number": 52,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "CBM-PE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "\"[...] processo informal de mudança da Constituição, por meio do qual são atribuídos novos sentidos, conteúdos até então não ressaltados à letra da Constituição, quer através da interpretação, em suas diversas modalidades e métodos, quer por intermédio da construção (construction), bem como dos usos e dos costumes constitucionais\".\n\nSegundo a doutrina, é correto afirmar que o fragmento apresentado descreve o fenômeno da",
+        "options": [
+          {
+            "letter": "A",
+            "text": "reforma constitucional."
+          },
+          {
+            "letter": "B",
+            "text": "revisão constitucional."
+          },
+          {
+            "letter": "C",
+            "text": "mutação constitucional."
+          },
+          {
+            "letter": "D",
+            "text": "recepção."
+          },
+          {
+            "letter": "E",
+            "text": "constitucionalidade superveniente."
+          }
+        ],
+        "answer": "C",
+        "page": 38,
+        "comment": "a) Errada. A reforma constitucional é o processo formal de alteração do texto da Constituição, realizado por meio de emendas constitucionais (art. 60 da CF/1988), exigindo um rito mais rigoroso do que o processo legislativo ordinário.\n\nb) Errada. A revisão constitucional é uma forma específica de alteração da Constituição, prevista no art. 3º do Ato das Disposições Constitucionais Transitórias (ADCT), que permitiu uma única revisão após cinco anos da promulgação da CF/1988.\n\nc) Certa. A mutação constitucional ocorre quando há uma mudança no significado ou interpretação de uma norma da Constituição sem que haja alteração formal no seu texto. Esse fenômeno acontece principalmente por meio da jurisprudência, da evolução dos costumes ou de novas interpretações doutrinárias.\n\nd) Errada. A recepção ocorre quando uma norma infraconstitucional anterior a uma nova Constituição continua em vigor porque é compatível com os princípios e regras do novo texto constitucional. Não se trata de mudança interpretativa, mas de continuidade normativa.\n\ne) Errada. No ordenamento jurídico brasileiro, não existe constitucionalidade superveniente. Se uma lei for inconstitucional no momento de sua edição, ela não pode se tornar constitucional posteriormente, mesmo que uma nova Constituição ou emenda a torne compatível. Isso viola o princípio da nulidade dos atos inconstitucionais."
+      },
+      {
+        "id": "mat-pc-053",
+        "number": 53,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "PM-ES",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "O poder constituinte é a capacidade de elaborar e modificar normas constitucionais, estabelecendo uma organização jurídica fundamental e dando forma ao Estado. Em outras palavras, é o poder de definir uma nova Constituição ou de alterar uma já existente. Assim, ele constitui poderes e cria normas de exercício de governo, bem como dos seus órgãos, os limites da sua ação e as bases do ordenamento econômico e social presentes. O titular do poder constituinte é o povo, representado por um órgão colegiado, como uma Assembleia Constituinte. A legitimação desse poder é a representação da democracia de um Estado soberano, por meio das eleições, recebendo a atribuição de elaborar a Constituição. Além disso, ele pode ser estabelecido de formas distintas, estando correto apenas o que se afirma em:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O poder constituinte originário tem a função de alterar a Constituição vigente, seguindo os protocolos estabelecidos pelo originário e, sem que para isso ocorra uma revolução. Esse tipo de poder possui natureza jurídica e é percebido pelas emendas constitucionais."
+          },
+          {
+            "letter": "B",
+            "text": "O poder constituinte originário é aquele que rompe com a ordem jurídica anterior e determina uma nova constituição, originando um novo Estado. Ele tem como características ter autonomia, pois será exercido de maneira soberana para a elaboração da nova Constituição, e ser ilimitado juridicamente, por não precisar se submeter aos princípios propostos na Constituição anterior."
+          },
+          {
+            "letter": "C",
+            "text": "O poder constituinte originário é incumbido de inspecionar a Constituição por processos simples, de acordo com o art. 3º dos ADCT, a revisão constitucional seria realizada após cinco anos, a partir da data da promulgação da Constituição, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral."
+          },
+          {
+            "letter": "D",
+            "text": "O poder constituinte originário tem a finalidade de construir ou alterar a Constituição dos Estados-Membros, uma vez que a esses foi estabelecido pelo próprio poder originário a capacidade de auto-organização, autogoverno e autoadministração, desde que respeitem as determinações do poder constituinte originário."
+          },
+          {
+            "letter": "E",
+            "text": "O poder constituinte originário nasce com a obrigação de atender às exigências impostas por ele para a produção das normas constitucionais, tornando-se limitado. Suas características são relacionadas ao fato dele ser condicionado, secundário e limitado."
+          }
+        ],
+        "answer": "B",
+        "page": 39,
+        "comment": "a) Errada. O poder constituinte originário não tem a função de alterar a Constituição vigente. Quem realiza essa função é o poder constituinte derivado reformador, por meio das emendas constitucionais. O poder constituinte originário é aquele que cria uma nova Constituição, rompendo com a ordem jurídica anterior.\n\nb) Certa. Descreve corretamente as características do poder constituinte originário.\n\nc) Errada. A afirmação sobre o art. 3º do ADCT (Ato das Disposições Constitucionais Transitórias) está correta ao prever a revisão constitucional após cinco anos, por maioria absoluta em sessão unicameral. No entanto, essa revisão constitucional não é uma função do poder constituinte originário, mas sim do poder constituinte derivado revisor.\n\nd) Errada. O poder de auto-organização dos Estados-membros decorre do poder constituinte derivado decorrente, e não do poder constituinte originário. O poder originário cria a Constituição Federal, enquanto o poder constituinte derivado decorrente permite que os Estados elaborem suas próprias Constituições, desde que respeitem os limites estabelecidos pelo texto constitucional federal.\n\ne) Errada. O poder constituinte originário não é condicionado, secundário ou limitado. Pelo contrário, ele é inicial, incondicionado e ilimitado, pois não está subordinado a nenhuma norma jurídica anterior. Essa definição dada na alternativa refere-se ao poder constituinte derivado."
+      },
+      {
+        "id": "mat-pc-054",
+        "number": 54,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "SEFAZ-AC",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "O poder constituinte originário",
+        "options": [
+          {
+            "letter": "A",
+            "text": "é exercido exclusivamente pelo Poder Judiciário, no controle de constitucionalidade das leis."
+          },
+          {
+            "letter": "B",
+            "text": "tem por finalidade a reforma da Constituição, por meio de emendas."
+          },
+          {
+            "letter": "C",
+            "text": "representa a capacidade de um Estado de submeter-se a uma ordem jurídica internacional."
+          },
+          {
+            "letter": "D",
+            "text": "refere-se ao poder dos municípios para legislar sobre questões locais, conforme permitido pela Constituição Federal de 1988."
+          },
+          {
+            "letter": "E",
+            "text": "é o responsável pela criação da Constituição de um país e estabelece a estrutura e o funcionamento do Estado."
+          }
+        ],
+        "answer": "E",
+        "page": 39,
+        "comment": "a) Errada. O Poder Judiciário não exerce o Poder Constituinte Originário, mas sim o controle de constitucionalidade das leis, que é uma função típica desse Poder.\n\nb) Errada. A reforma da Constituição por meio de emendas é função do Poder Constituinte Derivado Reformador, e não do Poder Constituinte Originário.\n\nc) Errada. A capacidade de um Estado submeter-se a uma ordem jurídica internacional está relacionada à sua soberania e ao direito internacional, não ao conceito de Poder Constituinte Originário.\n\nd) Errada. Os municípios não possuem Poder Constituinte, pois não criam Constituições, apenas Leis Orgânicas, conforme estabelecido pela Constituição Federal. O Poder Constituinte Derivado Decorrente pertence apenas aos Estados (e ao Distrito Federal), que elaboram suas próprias Constituições Estaduais.\n\ne) Certa. O Poder Constituinte Originário é aquele responsável pela criação de uma nova Constituição, estabelecendo a estrutura e o funcionamento do Estado. Ele é inicial, autônomo, incondicionado e ilimitado juridicamente."
+      },
+      {
+        "id": "mat-pc-055",
+        "number": 55,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "UFG",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "O poder constituinte originário tem as seguintes características:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "inicial e condicionado."
+          },
+          {
+            "letter": "B",
+            "text": "ilimitado e autônomo."
+          },
+          {
+            "letter": "C",
+            "text": "subordinado e decorrente."
+          },
+          {
+            "letter": "D",
+            "text": "permanente e secundário."
+          }
+        ],
+        "answer": "B",
+        "page": 40,
+        "comment": "a) Errada. O poder constituinte originário é inicial, pois inaugura uma nova ordem jurídica, rompendo com a anterior. No entanto, ele não é condicionado, pois não está subordinado a qualquer norma anterior.\n\nb) Certa. O Poder Constituinte Originário é considerado ilimitado e autônomo:\n• Ilimitado: não está vinculado a qualquer norma jurídica anterior. Ele surge em um momento de ruptura com a ordem jurídica anterior, criando um novo ordenamento jurídico desde sua base.\n• Autônomo: atua sem condicionamentos jurídicos formais, ou seja, tem liberdade para definir o conteúdo da nova Constituição sem precisar seguir regras ou limitações impostas por qualquer ordenamento anterior.\n\nc) Errada. O poder constituinte originário não é subordinado a nenhum outro poder e também não é decorrente, pois este é uma característica do poder constituinte derivado, que permite aos estados elaborarem suas Constituições.\n\nd) Errada. O poder constituinte originário não é secundário, pois é o poder máximo que cria a Constituição. Quanto à permanência, de fato, ele pode se manifestar novamente em situações revolucionárias."
+      },
+      {
+        "id": "mat-pc-056",
+        "number": 56,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "CRF-RJ",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Sabendo-se que o Poder Constituinte Originário é aquele que instaura uma nova ordem jurídica, rompendo por completo com a ordem jurídica precedente, assinale a alternativa que apresenta uma característica do Poder Constituinte Originário.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "condicionado"
+          },
+          {
+            "letter": "B",
+            "text": "ilimitado juridicamente"
+          },
+          {
+            "letter": "C",
+            "text": "limitado juridicamente"
+          },
+          {
+            "letter": "D",
+            "text": "subordinado"
+          },
+          {
+            "letter": "E",
+            "text": "vinculado"
+          }
+        ],
+        "answer": "B",
+        "page": 40,
+        "comment": "O Poder Constituinte Originário tem como característica a inexistência de limites jurídicos, pois ele rompe completamente com a ordem constitucional anterior e estabelece uma nova estrutura para o Estado."
+      },
+      {
+        "id": "mat-pc-057",
+        "number": 57,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "SES-MG",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "O Poder Constituinte Originário é aquele que inaugura uma nova ordem constitucional, seja no momento de formação de um novo Estado, seja no momento de ruptura com a ordem anterior. Possui características próprias, entre elas, a de ser:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "limitado;"
+          },
+          {
+            "letter": "B",
+            "text": "condicionado;"
+          },
+          {
+            "letter": "C",
+            "text": "final;"
+          },
+          {
+            "letter": "D",
+            "text": "derivado;"
+          },
+          {
+            "letter": "E",
+            "text": "inicial."
+          }
+        ],
+        "answer": "E",
+        "page": 40,
+        "comment": "a) Errada. O Poder Constituinte Originário é ilimitado, ou seja, ele não está vinculado a nenhuma norma anterior, podendo estruturar o ordenamento jurídico como desejar.\n\nb) Errada. Ele é incondicionado, ou seja, não precisa seguir regras ou limites impostos por uma Constituição anterior.\n\nc) Errada. Ele não é um poder \"final\", mas sim um poder inicial, que estabelece um novo ordenamento jurídico.\n\nd) Errada. O Poder Constituinte Derivado é aquele que modifica a Constituição existente (como ocorre nas emendas constitucionais), enquanto o Originário cria uma nova.\n\ne) Certa. O Poder Constituinte Originário é aquele que dá início a uma nova ordem jurídica, criando uma nova Constituição Federal a partir de uma ruptura com a anterior ou da formação de um novo Estado."
+      },
+      {
+        "id": "mat-pc-058",
+        "number": 58,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "SES-MG",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "O poder dos estados-membros da Federação brasileira de elaborarem suas próprias constituições, observados os princípios da Constituição Federal de 1988, é denominado de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "poder constituinte derivado reformador;"
+          },
+          {
+            "letter": "B",
+            "text": "poder constituinte originário;"
+          },
+          {
+            "letter": "C",
+            "text": "poder constituinte derivado decorrente;"
+          },
+          {
+            "letter": "D",
+            "text": "poder constituinte derivado revisor;"
+          },
+          {
+            "letter": "E",
+            "text": "poder constituinte difuso."
+          }
+        ],
+        "answer": "C",
+        "page": 40,
+        "comment": "Os Estados-membros possuem poder para criar suas próprias Constituições, desde que respeitem os princípios estabelecidos na Constituição Federal (art. 25 da CF/88). Esse poder é chamado de Poder Constituinte Derivado Decorrente, pois \"decorre\" (deriva) da Constituição Federal e deve estar em conformidade com ela."
+      },
+      {
+        "id": "mat-pc-059",
+        "number": 59,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "Pref. Tapiratiba-SP",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Considerando o poder constituinte originário, assinale a alternativa que apresenta características corretas, ainda que não exaustivas:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O poder constituinte é inicial por inaugurar nova ordem jurídica; é limitado juridicamente devendo observar regramento anterior e condicionado a procedimentos anteriores."
+          },
+          {
+            "letter": "B",
+            "text": "O poder constituinte é limitado juridicamente devendo observar regramento anterior; é incondicionado às regras anteriores e inicial por inaugurar nova ordem jurídica."
+          },
+          {
+            "letter": "C",
+            "text": "O poder constituinte é secundário por dar continuidade à ordem jurídica; é ilimitado juridicamente e incondicionado às regras anteriores."
+          },
+          {
+            "letter": "D",
+            "text": "O poder constituinte é inicial por inaugurar nova ordem jurídica; é ilimitado juridicamente e incondicionado às regras anteriores."
+          },
+          {
+            "letter": "E",
+            "text": "O poder constituinte é secundário por dar continuidade a ordem jurídica; é limitado juridicamente devendo observar regramento anterior e é incondicionado às regras anteriores."
+          }
+        ],
+        "answer": "D",
+        "page": 41,
+        "comment": "a) Errada. Porque afirma que o poder constituinte originário é \"limitado juridicamente\" e \"condicionado a procedimentos anteriores\", o que não é correto, pois ele rompe com a ordem jurídica anterior.\n\nb) Errada. Porque primeiro diz que é \"limitado juridicamente\", mas depois contradiz isso ao dizer que é \"incondicionado às regras anteriores\". O poder constituinte originário não é limitado por normas prévias.\n\nc) Errada. Porque o poder constituinte não é secundário, e sim inicial, pois cria uma nova ordem jurídica.\n\nd) Certa. A letra D é a correta, pois o poder constituinte originário é inicial, já que inaugura uma nova ordem jurídica; ilimitado juridicamente, pois não está subordinado a nenhuma norma anterior; e incondicionado, pois não precisa seguir um procedimento prévio para sua manifestação.\n\ne) Errada. Porque o poder constituinte originário não é secundário, nem limitado juridicamente. Ele não dá continuidade à ordem anterior, mas a rompe."
+      },
+      {
+        "id": "mat-pc-060",
+        "number": 60,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Acerca do Poder Constituinte é correto afirmar, EXCETO:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O Poder Constituinte Originário não sofre limitações na órbita jurídica e não se subordina a nenhuma condição."
+          },
+          {
+            "letter": "B",
+            "text": "O Poder Constituinte originário revolucionário é aquele posterior ao histórico, que rompe com a ordem constitucional até então vigente, instaurando um novo ordenamento jurídico-constitucional, a partir da criação de outra Constituição."
+          },
+          {
+            "letter": "C",
+            "text": "O Poder Constituinte Originário se esgota no momento do seu exercício, uma vez que desaparece após a elaboração da Constituição."
+          },
+          {
+            "letter": "D",
+            "text": "O Poder Constituinte Difuso é o poder atribuído aos agentes políticos de alterar a Constituição de uma forma inespecífica para adaptá-la às evoluções sociais, atribuindo novos sentidos às normas constitucionais sem alteração do seu texto."
+          }
+        ],
+        "answer": "C",
+        "page": 41,
+        "comment": "Na verdade, o Poder Constituinte Originário é permanente, uma vez que não se esgota no momento do seu exercício, portanto não desaparece após a elaboração da Constituição."
+      },
+      {
+        "id": "mat-pc-061",
+        "number": 61,
+        "disciplineId": "mat-poder-constituinte",
+        "discipline": "Poder Constituinte",
+        "bloco": "Bloco III",
+        "topic": "Poder Constituinte",
+        "banca": "SEEC-DF",
+        "year": 2023,
+        "type": "certo_errado",
+        "statement": "A mutação constitucional está associada à plasticidade das normas constitucionais e permite a transformação do sentido e do alcance de normas da Constituição, sem que se altere a redação do seu texto.",
+        "answer": "CERTO",
+        "page": 41,
+        "comment": "Exatamente isso. A mutação constitucional (Poder Constituinte Difuso) é o processo informal de mudança da Constituição que altera o sentido e o alcance das normas constitucionais sem modificar formalmente a redação do seu texto."
+      }
+    ]
   }
 ]
