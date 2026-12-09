@@ -22,6 +22,12 @@ import { ImageModal } from './components/ImageModal';
 const disciplines = rawDisciplines as DisciplineSummary[];
 const questions = rawQuestions as Question[];
 const materias = rawMaterias as MateriaDeck[];
+const allPlatformQuestions: Question[] = [
+  ...questions,
+  ...materias.flatMap((m) => m.questions),
+];
+const totalPlatformQuestions = allPlatformQuestions.length;
+const formattedTotalQuestions = totalPlatformQuestions.toLocaleString('pt-BR');
 
 const DEFAULT_FILTERS: FilterState = {
   bloco: 'all',
@@ -54,14 +60,15 @@ export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>('disciplines');
   const [selectedBloco, setSelectedBloco] = useState<string | null>(null);
   const [activeMateria, setActiveMateria] = useState<MateriaDeck | null>(null);
+  const [useAllPoolInSolver, setUseAllPoolInSolver] = useState(false);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
   const [zoomedImg, setZoomedImg] = useState<string | null>(null);
 
-  // Progresso exclusivo do banco de 2.000 questões PRF (mantém a barra /2000 fiel)
-  const prfStats = useMemo(() => {
+  // Progresso global de toda a plataforma (banco PRF + cadernos de Matérias)
+  const platformStats = useMemo(() => {
     let answered = 0;
     let correct = 0;
-    for (const q of questions) {
+    for (const q of allPlatformQuestions) {
       const rec = data.answers[q.id];
       if (rec) {
         answered++;
@@ -75,6 +82,7 @@ export function App() {
 
   const openDisciplineInSolver = (disciplineId: string, topic?: string) => {
     setActiveMateria(null);
+    setUseAllPoolInSolver(false);
     setFilters({
       ...DEFAULT_FILTERS,
       disciplineId,
@@ -86,6 +94,7 @@ export function App() {
 
   const openMateriaInSolver = (deck: MateriaDeck) => {
     setActiveMateria(deck);
+    setUseAllPoolInSolver(false);
     setFilters(DEFAULT_FILTERS);
     setActiveTab('solver');
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -93,6 +102,7 @@ export function App() {
 
   const openStatusQueue = (status: FilterState['status']) => {
     setActiveMateria(null);
+    setUseAllPoolInSolver(true);
     setFilters({
       ...DEFAULT_FILTERS,
       status,
@@ -149,7 +159,7 @@ export function App() {
             className="h-12 w-auto shrink-0 object-contain drop-shadow-sm"
           />
           <div>
-            <p className="text-sm font-extrabold tracking-tight text-white">PRF 2.000 Questões</p>
+            <p className="text-sm font-extrabold tracking-tight text-white">PRF {formattedTotalQuestions} Questões</p>
             <p className="text-[11px] font-medium text-neutral-400">Edital Verticalizado</p>
           </div>
         </button>
@@ -165,6 +175,7 @@ export function App() {
                 onClick={() => {
                   if (item.id === 'disciplines') setSelectedBloco(null);
                   setActiveMateria(null);
+                  setUseAllPoolInSolver(false);
                   setActiveTab(item.id);
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
@@ -205,11 +216,11 @@ export function App() {
             <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/15">
               <div
                 className="h-full rounded-full bg-white transition-all"
-                style={{ width: `${Math.min(100, (prfStats.answered / questions.length) * 100)}%` }}
+                style={{ width: `${Math.min(100, (platformStats.answered / totalPlatformQuestions) * 100)}%` }}
               />
             </div>
             <p className="mt-1.5 text-[11px] text-neutral-400">
-              {prfStats.answered} de {questions.length} resolvidas
+              {platformStats.answered} de {formattedTotalQuestions} resolvidas
             </p>
           </div>
 
@@ -248,14 +259,14 @@ export function App() {
             className="h-10 w-auto shrink-0 object-contain drop-shadow-sm"
           />
           <div className="text-left leading-tight">
-            <p className="text-sm font-extrabold tracking-tight">PRF 2.000</p>
+            <p className="text-sm font-extrabold tracking-tight">PRF {formattedTotalQuestions}</p>
             <p className="text-[10px] font-medium text-neutral-400">Polícia Rodoviária Federal</p>
           </div>
         </button>
 
         <div className="flex items-center gap-2">
           <span className="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-bold text-white">
-            {prfStats.answered}/{questions.length}
+            {platformStats.answered}/{totalPlatformQuestions}
           </span>
           <button
             type="button"
@@ -276,9 +287,10 @@ export function App() {
             questions={questions}
             materias={materias}
             answers={data.answers}
-            totalAnswered={prfStats.answered}
-            totalWrong={prfStats.wrong}
-            accuracy={prfStats.accuracy}
+            totalQuestions={totalPlatformQuestions}
+            totalAnswered={platformStats.answered}
+            totalWrong={platformStats.wrong}
+            accuracy={platformStats.accuracy}
             selectedBloco={selectedBloco}
             onSelectBloco={setSelectedBloco}
             onSelectDiscipline={openDisciplineInSolver}
@@ -290,7 +302,13 @@ export function App() {
 
         {activeTab === 'solver' && (
           <QuestionSolver
-            questions={activeMateria ? activeMateria.questions : questions}
+            questions={
+              activeMateria
+                ? activeMateria.questions
+                : useAllPoolInSolver
+                  ? allPlatformQuestions
+                  : questions
+            }
             disciplines={disciplines}
             filters={filters}
             onChangeFilters={setFilters}
@@ -334,6 +352,7 @@ export function App() {
           <StatsView
             disciplines={disciplines}
             questions={questions}
+            totalQuestions={totalPlatformQuestions}
             answers={data.answers}
             bookmarksCount={data.bookmarks.length}
             stats={stats}
@@ -363,6 +382,7 @@ export function App() {
                 onClick={() => {
                   if (item.id === 'disciplines') setSelectedBloco(null);
                   setActiveMateria(null);
+                  setUseAllPoolInSolver(false);
                   setActiveTab(item.id);
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}

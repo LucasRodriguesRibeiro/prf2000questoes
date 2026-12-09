@@ -5628,5 +5628,1307 @@
         "comment": "Exatamente isso. A mutação constitucional (Poder Constituinte Difuso) é o processo informal de mudança da Constituição que altera o sentido e o alcance das normas constitucionais sem modificar formalmente a redação do seu texto."
       }
     ]
+  },
+  {
+    "id": "direito-penal-1",
+    "title": "Direito Penal",
+    "subtitle": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+    "description": "Questões comentadas de concursos sobre Princípios do Direito Penal, Fontes, Conflito Aparente de Normas, Aplicação da Lei Penal, Interpretação, Analogia e Imunidades.",
+    "questions": [
+      {
+        "id": "mat-dp1-001",
+        "number": 1,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Acerca dos princípios do direito penal e a sua aplicação pela jurisprudência dos Tribunais Superiores, é correto afirmar que o princípio da:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "individualização das penas é informador da atividade legislativa e judicial, incluindo a fase de execução penal;"
+          },
+          {
+            "letter": "B",
+            "text": "insignificância não é compatível com crimes contra a Administração Pública, incluindo os crimes tributários;"
+          },
+          {
+            "letter": "C",
+            "text": "intranscendência da pena impede que a pena criminal seja transmitida aos herdeiros, excetuando-se as multas penais e a obrigação de reparar o dano, nos limites do patrimônio transferido;"
+          },
+          {
+            "letter": "D",
+            "text": "culpabilidade exige que a lei penal seja certa, escrita, anterior e estrita, sem o que não é possível impor uma condenação criminal;"
+          },
+          {
+            "letter": "E",
+            "text": "humanidade é relativizado no caso dos crimes ambientais, em que pessoas jurídicas podem ser responsabilizadas, diretamente, por suas ações."
+          }
+        ],
+        "answer": "A",
+        "page": 78,
+        "comment": "Gabarito: A. A individualização da pena (art. 5º, XLVI, CF) opera nas esferas legislativa (cominação abstrata), judicial (dosimetria) e executória (execução penal). Erros das demais: B) STF e STJ admitem a insignificância em crimes tributários federais e descaminho até R$ 20.000,00; C) a multa tem natureza de pena e não se transmite aos herdeiros (extingue-se com a morte, art. 107, I, CP); D) lei certa, escrita, anterior e estrita decorrem da legalidade; E) a responsabilização penal da pessoa jurídica em crimes ambientais não relativiza o princípio da humanidade."
+      },
+      {
+        "id": "mat-dp1-002",
+        "number": 2,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "INSTITUTO IACP",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Em investigação criminal, questiona-se se conduta não tipificada previamente pode ser tratada como crime diante de sua gravidade social. Identifique e assinale o enunciado constitucionalmente CORRETO.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A gravidade social autoriza punição criminal mesmo sem lei prévia."
+          },
+          {
+            "letter": "B",
+            "text": "A conduta pode ser considerada crime por interpretação do juiz."
+          },
+          {
+            "letter": "C",
+            "text": "O costume pode suprir a ausência de lei penal prévia."
+          },
+          {
+            "letter": "D",
+            "text": "Um fato somente será crime se houver lei anterior que o defina."
+          },
+          {
+            "letter": "E",
+            "text": "É possível punir criminalmente com base em decreto administrativo."
+          }
+        ],
+        "answer": "D",
+        "page": 78,
+        "comment": "Gabarito: D. Decorre diretamente do art. 5º, XXXIX, da CF e do art. 1º do CP (legalidade e anterioridade): não há crime sem lei anterior em sentido estrito que o defina. Gravidade social, interpretação judicial ampliativa in malam partem, costumes ou decretos administrativos não podem criar tipos penais."
+      },
+      {
+        "id": "mat-dp1-003",
+        "number": 3,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE/CEBRASPE",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Assinale a opção correta em relação aos princípios fundamentais do direito penal.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O princípio da intervenção mínima determina que o direito penal seja utilizado como primeira forma de controle social."
+          },
+          {
+            "letter": "B",
+            "text": "O princípio da culpabilidade autoriza a punição do agente com base apenas no resultado do fato, independentemente de dolo ou culpa."
+          },
+          {
+            "letter": "C",
+            "text": "O princípio da insignificância impõe a punição de todas as condutas típicas, ainda que causem mínima lesão ao bem jurídico."
+          },
+          {
+            "letter": "D",
+            "text": "O princípio da legalidade permite a criação de crimes baseada em costumes sociais, desde que estes sejam amplamente aceitos pela sociedade."
+          },
+          {
+            "letter": "E",
+            "text": "O princípio da anterioridade estabelece que ninguém pode ser punido por fato que não era considerado crime antes da prática do ato."
+          }
+        ],
+        "answer": "E",
+        "page": 78,
+        "comment": "Gabarito: E. Pela anterioridade (art. 5º, XXXIX, CF; art. 1º, CP), a lei penal incriminadora deve preceder o fato praticado. Erros: A) a intervenção mínima coloca o Direito Penal como última ratio; B) a culpabilidade veda responsabilidade penal objetiva; C) a insignificância exclui a tipicidade material; D) costumes não podem criar crimes."
+      },
+      {
+        "id": "mat-dp1-004",
+        "number": 4,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Caio praticou o crime de extorsão (art. 158 do Código Penal), em 10 de janeiro de 2024. No dia 15 de janeiro de 2024, entrou em vigor uma lei nova (Lei WXZ), que aumentou a pena mínima do referido delito. Ainda assim, Caio continuou a manter a vítima sob ameaça e restrição de liberdade com a finalidade de obtenção do pagamento, o que se estendeu até o dia 20 de janeiro de 2024, quando foi preso em flagrante. Durante a tramitação da respectiva ação penal, já no ano de 2025, entrou em vigor a Lei LKY, que reduziu a pena do crime para um patamar inferior, tanto em relação à lei vigente da data do início da conduta quanto em relação à Lei WXZ. Diante de tal situação hipotética, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A sentença deverá conjugar as leis, extraindo o preceito primário da lei vigente ao início da conduta e a pena da Lei LKY, a fim de observar o princípio da proporcionalidade da sanção penal."
+          },
+          {
+            "letter": "B",
+            "text": "Aplica-se a Lei WXZ, pois em se tratando de crime continuado ou permanente, a lei penal mais grave aplica-se, caso a sua vigência seja anterior à cessação da continuidade ou da permanência."
+          },
+          {
+            "letter": "C",
+            "text": "Aplica-se a Lei LKY, pois é a mais benéfica e deve retroagir para atingir os fatos não definitivamente julgados, em observância ao princípio da retroatividade da lei penal mais favorável ao réu."
+          },
+          {
+            "letter": "D",
+            "text": "A Lei WXZ deve ser aplicada de forma ultrativa se Caio for condenado antes da entrada em vigor da Lei LKY, em observância à teoria da atividade, que impede modificações na imputação após o oferecimento da denúncia."
+          },
+          {
+            "letter": "E",
+            "text": "Aplica-se a lei vigente ao tempo do início da conduta, pois a lei penal mais grave não pode retroagir para atingir fatos iniciados sob a égide da lei anterior, sob pena de violação ao princípio da irretroatividade da lei mais rigorosa."
+          }
+        ],
+        "answer": "C",
+        "page": 79,
+        "comment": "Gabarito: C. Embora a Lei WXZ fosse aplicável durante a permanência (Súmula 711/STF), sobreveio em 2025 a Lei LKY, mais favorável ao réu. Pelo art. 5º, XL, da CF e art. 2º, parágrafo único, do CP, a lei penal mais benéfica retroage integralmente (vedada a combinação de leis — Súmula 501/STJ e Tema 169/STF), alcançando inclusive fatos já julgados."
+      },
+      {
+        "id": "mat-dp1-005",
+        "number": 5,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Em janeiro de 2023, Marcelo, tabelião, utilizou dados pessoais e documentos de pessoa falecida para lavrar uma procuração falsa, beneficiando terceiro indivíduo que, por sua vez, vendeu um imóvel do falecido como se fosse procurador legítimo. Em maio de 2024, entrou em vigor uma lei que passou a considerar, como circunstância qualificadora da falsificação, o uso de identidade de pessoa falecida, com pena aumentada em metade. Em setembro de 2024, o Ministério Público denunciou Marcelo com base na nova redação legal, invocando o entendimento de que a nova lei não cria crime novo, apenas detalha o tipo penal anterior, não violando, portanto, os princípios da legalidade e da anterioridade. Diante de tal situação hipotética, é correto afirmar que:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a responsabilização penal de Marcelo com base na nova lei é legítima, pois a falsidade ideológica já era crime anteriormente, sendo a alteração legal meramente explicativa;"
+          },
+          {
+            "letter": "B",
+            "text": "Marcelo pode ser condenado com base na nova lei, pois o princípio da anterioridade não impede a retroatividade de normas interpretativas;"
+          },
+          {
+            "letter": "C",
+            "text": "a nova lei é irretroativa por ser mais gravosa, mas aplica-se ao caso concreto porque o crime praticado por Marcelo é permanente e seus efeitos se prolongam no tempo;"
+          },
+          {
+            "letter": "D",
+            "text": "a aplicação da nova lei ao fato anterior é inconstitucional, pois viola os princípios da legalidade e da anterioridade da lei penal;"
+          },
+          {
+            "letter": "E",
+            "text": "a nova lei é compatível com a legalidade, pois são consideradas válidas as leis penais retroativas, desde que visem a proteger bens jurídicos coletivos, como a fé pública."
+          }
+        ],
+        "answer": "D",
+        "page": 79,
+        "comment": "Gabarito: D. A criação de qualificadora com aumento de pena configura novatio legis in pejus, sendo constitucionalmente vedada sua retroatividade (art. 5º, XXXIX e XL, CF). Ademais, a falsificação documental é crime instantâneo, consumado em janeiro de 2023, não se aplicando a Súmula 711/STF."
+      },
+      {
+        "id": "mat-dp1-006",
+        "number": 6,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "INSTITUTO AOCP",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Assinale a alternativa correta quanto aos princípios do Direito Penal.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O princípio da insignificância é de aplicação irrestrita, quando relacionado a delitos cujo interesse tutelado possua valor irrelevante."
+          },
+          {
+            "letter": "B",
+            "text": "Os princípios da insignificância e da adequação social têm como fundamento a análise da lesão ou perigo de lesão a bem jurídico tutelado."
+          },
+          {
+            "letter": "C",
+            "text": "O princípio da ofensividade ou lesividade não se destina ao legislador, mas sim ao aplicador do direito."
+          },
+          {
+            "letter": "D",
+            "text": "O princípio da intervenção mínima possui caráter subsidiário."
+          }
+        ],
+        "answer": "D",
+        "page": 80,
+        "comment": "Gabarito: D. A intervenção mínima desdobra-se na subsidiariedade (ultima ratio: só se recorre ao Direito Penal quando outros ramos falham) e na fragmentariedade. Erros: A) a insignificância exige vetores do STF e tem vedações (violência/grave ameaça, Súmula 589/STJ etc.); B) a adequação social baseia-se na aceitação social da conduta; C) a ofensividade vincula tanto o legislador quanto o julgador."
+      },
+      {
+        "id": "mat-dp1-007",
+        "number": 7,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "VUNESP",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Em uma hipotética comunidade alegadamente religiosa, pais e mães passaram a manter relações sexuais consentidas com os próprios filhos, maiores de idade, seguindo orientação do pseudolíder religioso, o qual pregava que tal prática geraria descendentes supostamente puros e levaria à evolução da raça humana. Diante da evidente comoção social gerada, foi aprovada lei penal criminalizando tal conduta, a qual não apresenta qualquer vício de constitucionalidade. Com base no contexto hipotético e em consonância com os princípios do Direito Penal, é correto afirmar que, de acordo com o princípio da",
+        "options": [
+          {
+            "letter": "A",
+            "text": "dignidade da pessoa humana, tal lei ofende a liberdade individual e a liberdade de culto."
+          },
+          {
+            "letter": "B",
+            "text": "legalidade, tal lei não poderá sancionar as relações sexuais praticadas antes de sua vigência."
+          },
+          {
+            "letter": "C",
+            "text": "taxatividade em matéria penal, tal lei não há de ser aplicada, tendo em vista ter sido criada em momento de comoção social."
+          },
+          {
+            "letter": "D",
+            "text": "anterioridade, tal lei apenas poderá sancionar as relações sexuais praticadas após sua publicação, independentemente de sua vigência."
+          },
+          {
+            "letter": "E",
+            "text": "individualização da pena, a lei poderia estabelecer duas sanções penais diversas, diferenciando os fatos praticados antes e após sua vigência."
+          }
+        ],
+        "answer": "B",
+        "page": 80,
+        "comment": "Gabarito: B. Pelos princípios da legalidade e da anterioridade (art. 5º, XXXIX e XL, CF; art. 1º, CP), a nova lei incriminadora só pode punir condutas praticadas após sua efetiva entrada em vigor (não retroage nem incide durante a vacatio legis)."
+      },
+      {
+        "id": "mat-dp1-008",
+        "number": 8,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "ESDN",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Assinale a alternativa que apresenta incorretamente entendimento sumulado do Superior Tribunal de Justiça:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O princípio da insignificância é inaplicável aos crimes contra a administração pública."
+          },
+          {
+            "letter": "B",
+            "text": "O crime de fraude à licitação é formal, mas sua consumação imprescinde da comprovação do prejuízo ou da obtenção de vantagem."
+          },
+          {
+            "letter": "C",
+            "text": "A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens."
+          },
+          {
+            "letter": "D",
+            "text": "O crime de fraude à licitação é formal e sua consumação prescinde da comprovação do prejuízo ou da obtenção de vantagem."
+          }
+        ],
+        "answer": "B",
+        "page": 81,
+        "comment": "Gabarito: B (incorreta). Segundo a Súmula 645/STJ, o crime de fraude à licitação é formal e sua consumação prescinde (dispensa) a comprovação do prejuízo ou da obtenção de vantagem — logo, dizer que \"imprescinde\" (exige) está errado. As demais reproduzem as Súmulas 599/STJ (A), 151/STJ (C) e 645/STJ (D)."
+      },
+      {
+        "id": "mat-dp1-009",
+        "number": 9,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Tício, reincidente na prática de crimes contra o patrimônio, ingressou em um supermercado, tendo subtraído para si dois frascos de desinfetante, cujo valor total perfazia o montante de R$ 12,00 (doze reais). A conduta foi percebida pelo sistema de vigilância eletrônica, resultando na abordagem de Tício logo após a saída do local, com a imediata recuperação dos itens subtraídos. Diante de tal situação hipotética, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A conduta de Tício é formal e materialmente típica, uma vez que o princípio da reserva legal impede que o intérprete da lei crie causas de exclusão de ilicitude não previstas expressamente na legislação, sob pena de violação à separação dos poderes."
+          },
+          {
+            "letter": "B",
+            "text": "O princípio da insignificância atua como causa de exclusão da tipicidade material, possuindo aplicação automática baseada no valor dos itens subtraídos, sendo irrelevante a reincidência para consideração da atipicidade da conduta."
+          },
+          {
+            "letter": "C",
+            "text": "A aplicação do princípio da insignificância exige a presença concomitante da mínima ofensividade da conduta, da ausência de periculosidade social da ação, do reduzido grau de reprovabilidade do comportamento e da inexpressividade da lesão jurídica, sendo a reincidência um importante critério a ser sopesado na avaliação da tipicidade do comportamento."
+          },
+          {
+            "letter": "D",
+            "text": "A hipótese narrada demanda a aplicação do princípio da adequação social, pois o furto de bens de valor ínfimo em supermercado é conduta razoavelmente tolerada, o que exclui a ilicitude do comportamento por ausência de contrariedade ao senso coletivo."
+          },
+          {
+            "letter": "E",
+            "text": "O princípio da fragmentariedade determina que o Direito Penal deve tutelar todos os bens jurídicos com relevância econômica, independentemente da extensão da lesão, de modo que a intervenção estatal é obrigatória no caso de Tício para garantir a função retributiva da pena e a prevenção geral."
+          }
+        ],
+        "answer": "C",
+        "page": 81,
+        "comment": "Gabarito: C. Reproduz fielmente os quatro vetores objetivos do STF para a insignificância (HC 84.412) e a diretriz do Plenário (HC 123.108) de que a reincidência deve ser sopesada no caso concreto (não impede automaticamente, mas também não é irrelevante). Além disso, a restituição imediata não basta por si só (STJ, Tema 1.205)."
+      },
+      {
+        "id": "mat-dp1-010",
+        "number": 10,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "IDIB",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "A aplicação da lei penal brasileira é tema recorrente em provas e refere-se às regras que determinam quando e onde uma lei criminal é válida, focando nos princípios da irretroatividade (não prejudicar o réu, salvo exceções), retroatividade da lei mais benéfica, e ultratividade (lei revogada continua valendo), além da aplicação no espaço e no tempo, tudo conforme os arts. 1º a 12 do próprio Código Penal. Assim, podemos assinalar corretamente apenas o que se afirma em:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro os crimes contra a vida, a honra e a liberdade do Presidente do STF."
+          },
+          {
+            "letter": "B",
+            "text": "A lei penal posterior nunca retroage, pois o princípio da irretroatividade é absoluto."
+          },
+          {
+            "letter": "C",
+            "text": "Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado."
+          },
+          {
+            "letter": "D",
+            "text": "Incluem-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia, e, na pena de multa, as frações de cruzeiro."
+          }
+        ],
+        "answer": "C",
+        "page": 81,
+        "comment": "Gabarito: C. Reproduz o art. 6º do CP (teoria da ubiquidade quanto ao lugar do crime). Erros: A) o art. 7º, I, \"a\", refere-se à vida ou liberdade do Presidente da República (sem mencionar honra nem STF); B) a lei mais benéfica retroage (art. 5º, XL, CF); D) o art. 11 do CP determina que se desprezam (e não se incluem) as frações."
+      },
+      {
+        "id": "mat-dp1-011",
+        "number": 11,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FURB",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "Considere a seguinte situação hipotética: João praticou um ato que era previsto na lei como crime e, por tal razão, somada aos demais requisitos legais, foi condenado por sentença transitada em julgado. Ocorre que, enquanto João cumpria a pena, entrou em vigor uma lei posterior que deixou de considerar o ato praticado por João como um crime. Diante dessa narrativa e considerando os princípios básicos do Direito Penal brasileiro, julgue as seguintes assertivas:\n\nI – A lei posterior, justamente por ser posterior, não terá qualquer influência na situação, devendo João cumprir sua pena normalmente, conforme fixada na sentença condenatória.\nII – No Direito Penal, quando novas leis entram em vigor, devem envolver somente fatos concretizados sob a sua vigência. Na situação de João, a lei posterior somente poderia retroagir caso diminuísse a pena fixada, não podendo, dessa forma, abolir o crime cometido na vigência da lei anterior.\nIII – No Direito Penal, a regra é a irretroatividade da lei penal, de modo que a lei penal não poderá retroagir. Excepcionalmente, haverá a retroatividade da lei benéfica ao réu ou ao condenado, de modo que, na situação hipotética, a lei posterior retroagiria para beneficiar João.\n\nÉ correto o que se afirma em:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "II e III, apenas."
+          },
+          {
+            "letter": "B",
+            "text": "I, apenas."
+          },
+          {
+            "letter": "C",
+            "text": "I e II, apenas."
+          },
+          {
+            "letter": "D",
+            "text": "I, II e III."
+          },
+          {
+            "letter": "E",
+            "text": "III, apenas."
+          }
+        ],
+        "answer": "E",
+        "page": 82,
+        "comment": "Gabarito: E. Apenas o item III está correto. Trata-se de abolitio criminis (art. 2º, caput, CP; art. 5º, XL, CF): a lei posterior que descriminaliza a conduta retroage inclusive após o trânsito em julgado, fazendo cessar a execução e todos os efeitos penais da sentença condenatória."
+      },
+      {
+        "id": "mat-dp1-012",
+        "number": 12,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Denis cumpria pena em regime fechado, após ser definitivamente condenado, quando ocorreu um movimento de subversão da ordem e disciplina dentro do ambiente carcerário. No inquérito disciplinar consta que cerca de cem presos rebelados incendiaram colchões e tentaram fugir, permanecendo a situação de rebelião por cerca de cinco dias, até que eficaz ação da polícia penal cessou o movimento. Todos os cem presos da ala em que Denis cumpre pena foram indiciados no âmbito disciplinar, indistintamente e sem individualização de condutas. Considerando o caso narrado, assinale o princípio de Direito Penal a ser utilizado pela defesa a fim de evitar a condenação de Denis.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O princípio da isonomia, pelo qual deve ser garantida idêntica sanção penal a todos os presos envolvidos na rebelião."
+          },
+          {
+            "letter": "B",
+            "text": "O princípio da lesividade, que impede a punição pela falta grave quando esta não foi efetivamente consumada."
+          },
+          {
+            "letter": "C",
+            "text": "O princípio da culpabilidade, que demanda que haja identificação individualizada da responsabilidade penal de cada um dos envolvidos."
+          },
+          {
+            "letter": "D",
+            "text": "O princípio da legalidade, pelo qual se exige que haja prévia disposição legal, de forma estrita e escrita, da falta disciplinar de natureza grave."
+          }
+        ],
+        "answer": "C",
+        "page": 82,
+        "comment": "Gabarito: C. O princípio da culpabilidade exige responsabilidade penal subjetiva e individualizada, vedando punições coletivas (o que também é vedado expressamente pelo art. 45, § 3º, da Lei de Execução Penal)."
+      },
+      {
+        "id": "mat-dp1-013",
+        "number": 13,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2022,
+        "type": "multipla_escolha",
+        "statement": "O Superior Tribunal de Justiça entende que o princípio da consunção incide quando:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "apesar de desígnios autônomos, for um dos crimes conexo com o delito final visado pelo agente, ainda que ofendidos bens jurídicos distintos;"
+          },
+          {
+            "letter": "B",
+            "text": "for um dos crimes progressão para a preparação, execução ou mero exaurimento do delito final visado pelo agente, ainda que ofendidos bens jurídicos distintos;"
+          },
+          {
+            "letter": "C",
+            "text": "for um dos crimes progressão para a preparação, execução ou mero exaurimento do delito final visado pelo agente, desde que não ofendidos bens jurídicos distintos;"
+          },
+          {
+            "letter": "D",
+            "text": "for um dos crimes meio necessário ou usual para a preparação, execução ou mero exaurimento do delito final visado pelo agente, ainda que ofendidos bens jurídicos distintos;"
+          },
+          {
+            "letter": "E",
+            "text": "for um dos crimes meio necessário ou usual para a preparação, execução ou mero exaurimento do delito final visado pelo agente, desde que não ofendidos bens jurídicos distintos."
+          }
+        ],
+        "answer": "E",
+        "page": 83,
+        "comment": "Gabarito: E. Conforme jurisprudência do STJ (REsp 1.856.202 e Informativo 846/2025), em regra não há consunção quando os delitos tutelam bens jurídicos distintos (ressalvada a Súmula 17/STJ), e a consunção exige nexo de dependência em que um crime funcione como meio necessário ou fase normal de preparação, execução ou exaurimento do delito-fim."
+      },
+      {
+        "id": "mat-dp1-014",
+        "number": 14,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FAPEC",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "statement": "Dispõe o art. 1º do Código Penal: \"Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.\" Encontramos consagrados nesse artigo os princípios:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "da legalidade e da adequação social."
+          },
+          {
+            "letter": "B",
+            "text": "da isonomia e da estrita legalidade."
+          },
+          {
+            "letter": "C",
+            "text": "da intervenção mínima e da anterioridade."
+          },
+          {
+            "letter": "D",
+            "text": "da reserva legal e da anterioridade."
+          },
+          {
+            "letter": "E",
+            "text": "da anterioridade e da taxatividade."
+          }
+        ],
+        "answer": "D",
+        "page": 83,
+        "comment": "Gabarito: D. O art. 1º do CP (e o art. 5º, XXXIX, da CF) consagra a legalidade sob seu duplo aspecto: reserva legal (exigência de lei em sentido estrito para criar crimes e penas) e anterioridade (a lei deve ser prévia ao fato)."
+      },
+      {
+        "id": "mat-dp1-015",
+        "number": 15,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FEPESE",
+        "year": 2020,
+        "type": "multipla_escolha",
+        "statement": "Assinale a alternativa correta a respeito dos princípios do direito penal, conforme previsto na Constituição Federal de 1988.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A prática do racismo constitui crime afiançável."
+          },
+          {
+            "letter": "B",
+            "text": "Admite-se no direito brasileiro, excepcionalmente, juízo ou tribunal de exceção."
+          },
+          {
+            "letter": "C",
+            "text": "A lei penal jamais retroagirá, nem mesmo para beneficiar o réu."
+          },
+          {
+            "letter": "D",
+            "text": "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória."
+          },
+          {
+            "letter": "E",
+            "text": "São cabíveis, no processo, as provas obtidas por meios ilícitos."
+          }
+        ],
+        "answer": "D",
+        "page": 84,
+        "comment": "Gabarito: D. Reproduz o art. 5º, LVII, da CF (presunção de inocência / não culpabilidade). Erros: A) racismo é inafiançável e imprescritível (art. 5º, XLII); B) veda-se tribunal de exceção (art. 5º, XXXVII); C) a lei penal retroage para beneficiar o réu (art. 5º, XL); E) provas ilícitas são inadmissíveis (art. 5º, LVI)."
+      },
+      {
+        "id": "mat-dp1-016",
+        "number": 16,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "INSTITUTO AOCP",
+        "year": 2019,
+        "type": "multipla_escolha",
+        "statement": "O art. 1º do Código Penal afirma que não há crime sem lei anterior que o defina e que não há pena sem prévia cominação legal. O mencionado dispositivo corresponde a qual princípio de direito penal?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Princípio da legalidade."
+          },
+          {
+            "letter": "B",
+            "text": "Princípio da proibição de pena indigna."
+          },
+          {
+            "letter": "C",
+            "text": "Princípio da proporcionalidade"
+          },
+          {
+            "letter": "D",
+            "text": "Princípio da igualdade."
+          },
+          {
+            "letter": "E",
+            "text": "Princípio da austeridade."
+          }
+        ],
+        "answer": "A",
+        "page": 84,
+        "comment": "Gabarito: A. O art. 1º do CP expressa o princípio da legalidade penal (nullum crimen, nulla poena sine praevia lege), desdobrado em reserva legal e anterioridade."
+      },
+      {
+        "id": "mat-dp1-017",
+        "number": 17,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FCC",
+        "year": 2017,
+        "type": "multipla_escolha",
+        "statement": "O princípio da intervenção mínima no Direito Penal encontra reflexo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "no princípio da fragmentariedade e na teoria da imputação objetiva."
+          },
+          {
+            "letter": "B",
+            "text": "no princípio da subsidiariedade e na teoria da imputação objetiva."
+          },
+          {
+            "letter": "C",
+            "text": "nos princípios da subsidiariedade e da fragmentariedade."
+          },
+          {
+            "letter": "D",
+            "text": "no princípio da fragmentariedade e na proposta funcionalista sistêmica."
+          },
+          {
+            "letter": "E",
+            "text": "na teoria da imputação objetiva e na proposta funcionalista sistêmica."
+          }
+        ],
+        "answer": "C",
+        "page": 84,
+        "comment": "Gabarito: C. A intervenção mínima (ultima ratio) se concretiza por meio de dois subprincípios: a subsidiariedade (o Direito Penal só atua quando outros ramos são insuficientes) e a fragmentariedade (protege apenas os bens jurídicos mais relevantes contra ataques graves)."
+      },
+      {
+        "id": "mat-dp1-018",
+        "number": 18,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "IBADE",
+        "year": 2017,
+        "type": "multipla_escolha",
+        "statement": "É correto afirmar que responsabilização de terceiros pela conduta de alguém viola o princípio penal, denominado:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "individualização judicial da pena."
+          },
+          {
+            "letter": "B",
+            "text": "taxatividade"
+          },
+          {
+            "letter": "C",
+            "text": "intranscendência."
+          },
+          {
+            "letter": "D",
+            "text": "ofensividade."
+          },
+          {
+            "letter": "E",
+            "text": "inderrogabilidade."
+          }
+        ],
+        "answer": "C",
+        "page": 84,
+        "comment": "Gabarito: C. Pelo princípio da intranscendência (ou pessoalidade da pena, art. 5º, XLV, CF), nenhuma pena passará da pessoa do condenado, proibindo responsabilizar criminalmente terceiros."
+      },
+      {
+        "id": "mat-dp1-019",
+        "number": 19,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FUNCAB",
+        "year": 2016,
+        "type": "multipla_escolha",
+        "statement": "Expressiva parcela da doutrina sustenta a inadequação do crime de escrito ou objeto obsceno (art. 234 do CP) para com os princípios que instruem o direito penal democrático. Um dos focos dessa inadequação reside na indevida alocação do sentimento público de pudor como objeto da tutela jurídica. Isso representa, em tese, violação ao princípio da:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "intranscendência."
+          },
+          {
+            "letter": "B",
+            "text": "culpabilidade."
+          },
+          {
+            "letter": "C",
+            "text": "taxatividade."
+          },
+          {
+            "letter": "D",
+            "text": "ofensividade."
+          },
+          {
+            "letter": "E",
+            "text": "insignificância."
+          }
+        ],
+        "answer": "D",
+        "page": 84,
+        "comment": "Gabarito: D. O princípio da ofensividade (ou lesividade — nullum crimen sine iniuria) exige lesão ou perigo concreto de lesão a um bem jurídico determinado. Tutelar meramente um conceito moral abstrato (\"sentimento público de pudor\") sem ofensa real a bem jurídico viola a ofensividade."
+      },
+      {
+        "id": "mat-dp1-020",
+        "number": 20,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FCC",
+        "year": 2016,
+        "type": "multipla_escolha",
+        "statement": "O princípio do direito penal que possui claro sentido de garantia fundamental da pessoa, impedindo que alguém possa ser punido por fato que, ao tempo do seu cometimento, não constituía delito é",
+        "options": [
+          {
+            "letter": "A",
+            "text": "atipicidade."
+          },
+          {
+            "letter": "B",
+            "text": "reserva legal."
+          },
+          {
+            "letter": "C",
+            "text": "punibilidade."
+          },
+          {
+            "letter": "D",
+            "text": "analogia."
+          },
+          {
+            "letter": "E",
+            "text": "territorialidade."
+          }
+        ],
+        "answer": "B",
+        "page": 85,
+        "comment": "Gabarito: B. O princípio da reserva legal (legalidade penal, art. 5º, XXXIX, CF) impede a punição de condutas sem previsão em lei anterior vigente ao tempo do fato."
+      },
+      {
+        "id": "mat-dp1-021",
+        "number": 21,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2016,
+        "type": "multipla_escolha",
+        "statement": "Acerca dos princípios básicos do direito penal brasileiro, assinale a opção correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O princípio da fragmentariedade ou o caráter fragmentário do direito penal quer dizer que a pessoa cometerá o crime se sua conduta coincidir com qualquer verbo da descrição desse crime, ou seja, com qualquer fragmento de seu tipo penal."
+          },
+          {
+            "letter": "B",
+            "text": "O princípio da anterioridade, no direito penal, informa que ninguém será punido sem lei anterior que defina a conduta como crime e que a pena também deve ser prevista previamente, ou seja, a lei nunca poderá retroagir."
+          },
+          {
+            "letter": "C",
+            "text": "É possível que uma lei penal mais benigna alcance condutas anteriores à sua vigência, seja para possibilitar a aplicação de pena menos severa, seja para contemplar situação em que a conduta tipificada passe a não mais ser crime."
+          },
+          {
+            "letter": "D",
+            "text": "O princípio da insignificância no direito penal dispõe que nenhuma vida humana será considerada insignificante, sendo que todas deverão ser protegidas."
+          },
+          {
+            "letter": "E",
+            "text": "O princípio da ultima ratio ou da intervenção mínima do direito penal significa que a pessoa só cometerá um crime se a pessoa a ser prejudicada por esse crime o permitir."
+          }
+        ],
+        "answer": "C",
+        "page": 85,
+        "comment": "Gabarito: C. Reflete o art. 5º, XL, da CF e o art. 2º do CP: a lei penal mais benéfica retroage (novatio legis in mellius e abolitio criminis). As demais alternativas trazem definições distorcidas de fragmentariedade, anterioridade, insignificância e intervenção mínima."
+      },
+      {
+        "id": "mat-dp1-022",
+        "number": 22,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FUNCAB",
+        "year": 2016,
+        "type": "multipla_escolha",
+        "statement": "O direito penal não admite analogias incriminadoras.\n\nEssa afirmativa é uma decorrência do princípio da:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "adequação social."
+          },
+          {
+            "letter": "B",
+            "text": "responsabilidade penal pessoal."
+          },
+          {
+            "letter": "C",
+            "text": "individualização das penas."
+          },
+          {
+            "letter": "D",
+            "text": "legalidade."
+          },
+          {
+            "letter": "E",
+            "text": "responsabilidade penal subjetiva."
+          }
+        ],
+        "answer": "D",
+        "page": 85,
+        "comment": "Gabarito: D. A exigência de lei estrita (lex stricta), desdobramento do princípio da legalidade, proíbe o emprego da analogia in malam partem (para incriminar ou agravar a situação do réu)."
+      },
+      {
+        "id": "mat-dp1-023",
+        "number": 23,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2015,
+        "type": "certo_errado",
+        "statement": "Segundo o princípio da intervenção mínima, o direito penal somente deverá cuidar da proteção dos bens mais relevantes e imprescindíveis à vida social.",
+        "answer": "CERTO",
+        "page": 86,
+        "comment": "Certo. Pela intervenção mínima (que abrange fragmentariedade e subsidiariedade), o Direito Penal deve atuar como ultima ratio, tutelando apenas os bens jurídicos essenciais frente às ofensas mais graves."
+      },
+      {
+        "id": "mat-dp1-024",
+        "number": 24,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2015,
+        "type": "certo_errado",
+        "statement": "Em consequência da fragmentariedade do direito penal, ainda que haja outras formas de sanção ou outros meios de controle social para a tutela de determinado bem jurídico, a criminalização, pelo direito penal, de condutas que invistam contra esse bem será adequada e recomendável.",
+        "answer": "ERRADO",
+        "page": 86,
+        "comment": "Errado. O enunciado contraria a intervenção mínima e a subsidiariedade: se outros ramos do Direito ou meios de controle social bastarem para proteger o bem jurídico, o Direito Penal não deve ser acionado."
+      },
+      {
+        "id": "mat-dp1-025",
+        "number": 25,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FUNIVERSA",
+        "year": 2015,
+        "type": "certo_errado",
+        "statement": "O princípio da insignificância deve ser analisado em correlação com os postulados da fragmentariedade e da intervenção mínima do direito penal para excluir ou afastar a própria tipicidade da conduta.",
+        "answer": "CERTO",
+        "page": 86,
+        "comment": "Certo. O princípio da insignificância deriva diretamente da intervenção mínima e da fragmentariedade, atuando como causa supralegal de exclusão da tipicidade material."
+      },
+      {
+        "id": "mat-dp1-026",
+        "number": 26,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2015,
+        "type": "certo_errado",
+        "statement": "O direito penal brasileiro não admite a punição de atos meramente preparatórios anteriores à fase executória de um crime, uma vez que a criminalização de atos anteriores à execução de delito é uma violação ao princípio da lesividade.",
+        "answer": "ERRADO",
+        "page": 86,
+        "comment": "Errado. Como regra geral, atos preparatórios não são puníveis (art. 14, II, CP), mas excepcionalmente o legislador pode tipificar certos atos preparatórios como crimes autônomos (ex.: associação criminosa, petrechos para falsificação de moeda, porte ilegal de arma), sem violar a lesividade."
+      },
+      {
+        "id": "mat-dp1-027",
+        "number": 27,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "O Presidente da República, diante da nova onda de protestos, decide, por meio de medida provisória, criar um novo tipo penal para coibir os atos de vandalismo. A medida provisória foi convertida em lei, sem impugnações.\n\nCom base nos dados fornecidos, assinale a opção correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Não há ofensa ao princípio da reserva legal na criação de tipos penais por meio de medida provisória, quando convertida em lei."
+          },
+          {
+            "letter": "B",
+            "text": "Não há ofensa ao princípio da reserva legal na criação de tipos penais por meio de medida provisória, pois houve avaliação prévia do Congresso Nacional."
+          },
+          {
+            "letter": "C",
+            "text": "Há ofensa ao princípio da reserva legal, pois não é possível a criação de tipos penais por meio de medida provisória."
+          },
+          {
+            "letter": "D",
+            "text": "Há ofensa ao princípio da reserva legal, pois não cabe ao Presidente da República a iniciativa de lei em matéria penal."
+          }
+        ],
+        "answer": "C",
+        "page": 86,
+        "comment": "Gabarito: C. O art. 62, § 1º, I, \"b\", da CF proíbe expressamente a edição de medida provisória sobre Direito Penal (e apenas lei em sentido estrito — ordinária ou complementar — pode criar crimes e cominar penas). A iniciativa de projeto de lei penal pelo Presidente é admitida, mas nunca via MP incriminadora."
+      },
+      {
+        "id": "mat-dp1-028",
+        "number": 28,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE/CEBRASPE",
+        "year": 2014,
+        "type": "certo_errado",
+        "statement": "Conforme o STF, para que incida o princípio da insignificância e, consequentemente, seja afastada a recriminação penal, é indispensável que a conduta do agente seja marcada por ofensividade mínima ao bem jurídico tutelado, reduzido grau de reprovabilidade, inexpressividade da lesão, e nenhuma periculosidade social.",
+        "answer": "CERTO",
+        "page": 86,
+        "comment": "Certo. São exatamente os quatro requisitos objetivos cumulativos fixados pela jurisprudência do STF (HC 84.412) para o reconhecimento da bagatela: mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzido grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica."
+      },
+      {
+        "id": "mat-dp1-029",
+        "number": 29,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2014,
+        "type": "certo_errado",
+        "statement": "Um dos princípios basilares do direito penal diz respeito à não transcendência da pena, que significa que a pena deve estar expressamente prevista no tipo penal, não havendo possibilidade de aplicar pena cominada a outro crime.",
+        "answer": "ERRADO",
+        "page": 87,
+        "comment": "Errado. O princípio da não transcendência (intranscendência ou pessoalidade da pena, art. 5º, XLV, CF) significa que nenhuma pena pode passar da pessoa do condenado. A exigência de prévia cominação legal da pena decorre do princípio da legalidade."
+      },
+      {
+        "id": "mat-dp1-030",
+        "number": 30,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2014,
+        "type": "certo_errado",
+        "statement": "O direito penal subjetivo refere-se ao conjunto de princípios e regras que se ocupam da definição das infrações penais e da imposição de penas ou medidas de segurança.",
+        "answer": "ERRADO",
+        "page": 87,
+        "comment": "Errado. O conjunto de normas (princípios e regras) que define infrações penais e comina sanções é o Direito Penal objetivo. O Direito Penal subjetivo corresponde ao jus puniendi, isto é, ao direito de punir titularizado pelo Estado."
+      },
+      {
+        "id": "mat-dp1-031",
+        "number": 31,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2014,
+        "type": "certo_errado",
+        "statement": "Conforme jurisprudência assente do STF, o princípio da insignificância descaracteriza a tipicidade penal em seu caráter material.",
+        "answer": "CERTO",
+        "page": 87,
+        "comment": "Certo. A insignificância não afasta a tipicidade formal, mas exclui a tipicidade material (relevância da lesão ao bem jurídico), tornando o fato atípico."
+      },
+      {
+        "id": "mat-dp1-032",
+        "number": 32,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2013,
+        "type": "multipla_escolha",
+        "statement": "O princípio da insignificância ou da bagatela exclui a",
+        "options": [
+          {
+            "letter": "A",
+            "text": "punibilidade."
+          },
+          {
+            "letter": "B",
+            "text": "executividade."
+          },
+          {
+            "letter": "C",
+            "text": "tipicidade material."
+          },
+          {
+            "letter": "D",
+            "text": "ilicitude formal."
+          },
+          {
+            "letter": "E",
+            "text": "culpabilidade."
+          }
+        ],
+        "answer": "C",
+        "page": 87,
+        "comment": "Gabarito: C. Pela doutrina e jurisprudência dominantes (STF e STJ), o princípio da insignificância atua como causa supralegal de exclusão da tipicidade material, afastando o próprio fato típico."
+      },
+      {
+        "id": "mat-dp1-033",
+        "number": 33,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2013,
+        "type": "certo_errado",
+        "statement": "Uma vez que as medidas de segurança não são consideradas penas, possuindo caráter essencialmente preventivo, a elas não se aplicam os princípios da reserva legal e da anterioridade.",
+        "answer": "ERRADO",
+        "page": 87,
+        "comment": "Errado. As medidas de segurança são espécie de sanção penal que restringem direitos fundamentais (como a liberdade). Por isso, submetem-se integralmente aos princípios da reserva legal e da anterioridade."
+      },
+      {
+        "id": "mat-dp1-034",
+        "number": 34,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2013,
+        "type": "certo_errado",
+        "statement": "O princípio da legalidade é parâmetro fixador do conteúdo das normas penais incriminadoras, ou seja, os tipos penais de tal natureza somente podem ser criados por meio de lei em sentido estrito.",
+        "answer": "CERTO",
+        "page": 87,
+        "comment": "Certo. Pelo princípio da legalidade (reserva legal — art. 5º, XXXIX, CF; art. 1º, CP), somente lei em sentido estrito (ordinária ou complementar) pode instituir tipos penais incriminadores e cominar sanções."
+      },
+      {
+        "id": "mat-dp1-035",
+        "number": 35,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2013,
+        "type": "certo_errado",
+        "statement": "De acordo com o CP, com relação à sucessão das leis penais no tempo, não se aplicam as regras gerais da irretroatividade da lei mais severa, tampouco a retroatividade da norma mais benigna, bem como não se aplica o preceito da ultra-atividade à situação caracterizada pela chamada lei penal em branco.",
+        "answer": "ERRADO",
+        "page": 87,
+        "comment": "Errado. As garantias constitucionais e legais da sucessão de leis penais no tempo (irretroatividade da lei mais gravosa e retroatividade/ultratividade da norma mais benéfica — art. 5º, XL, CF e art. 2º, CP) aplicam-se normalmente, inclusive observando-se as peculiaridades do complemento das normas penais em branco."
+      },
+      {
+        "id": "mat-dp1-036",
+        "number": 36,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2012,
+        "type": "multipla_escolha",
+        "statement": "Em relação ao princípio da insignificância, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O princípio da insignificância funciona como causa de exclusão da culpabilidade. A conduta do agente, embora típica e ilícita, não é culpável."
+          },
+          {
+            "letter": "B",
+            "text": "A mínima ofensividade da conduta, a ausência de periculosidade social da ação, o reduzido grau de reprovabilidade do comportamento e a inexpressividade da lesão jurídica constituem, para o Supremo Tribunal Federal, requisitos de ordem objetiva autorizadores da aplicação do princípio da insignificância."
+          },
+          {
+            "letter": "C",
+            "text": "A jurisprudência predominante dos tribunais superiores é acorde em admitir a aplicação do princípio da insignificância em crimes praticados com emprego de violência ou grave ameaça à pessoa (a exemplo do roubo)."
+          },
+          {
+            "letter": "D",
+            "text": "O princípio da insignificância funciona como causa de diminuição de pena."
+          }
+        ],
+        "answer": "B",
+        "page": 88,
+        "comment": "Gabarito: B. Elenca exatamente os quatro vetores objetivos do STF (HC 84.412). Erros: A e D) a insignificância exclui a tipicidade material (não é excludente de culpabilidade nem minorante); C) STF e STJ vedam sua aplicação em crimes cometidos com violência ou grave ameaça à pessoa (como roubo)."
+      },
+      {
+        "id": "mat-dp1-037",
+        "number": 37,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "FGV",
+        "year": 2012,
+        "type": "multipla_escolha",
+        "statement": "Acerca dos princípios que limitam e informam o Direito Penal, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O princípio da insignificância diz respeito aos comportamentos aceitos no meio social."
+          },
+          {
+            "letter": "B",
+            "text": "A conduta da mãe que autoriza determinada enfermeira da maternidade a furar a orelha de sua filha recém-nascida não configura crime de lesão corporal por conta do princípio da adequação social."
+          },
+          {
+            "letter": "C",
+            "text": "O princípio da legalidade não se aplica às medidas de segurança, que não possuem natureza de pena, tanto que somente quanto a elas se refere o art. 1º do Código Penal."
+          },
+          {
+            "letter": "D",
+            "text": "O princípio da lesividade impõe que a responsabilidade penal seja exclusivamente subjetiva, ou seja, a conduta penalmente relevante deve ter sido praticada com consciência e vontade ou, ao menos, com a inobservância de um dever objetivo de cuidado."
+          }
+        ],
+        "answer": "B",
+        "page": 88,
+        "comment": "Gabarito: B. Pelo princípio da adequação social, condutas historicamente aceitas pela sociedade — como a perfuração da orelha de recém-nascida para colocação de brincos — não são materialmente típicas. Erros: A) trata da adequação social, não da insignificância; C) a legalidade aplica-se às medidas de segurança; D) a responsabilidade subjetiva decorre da culpabilidade, não da lesividade."
+      },
+      {
+        "id": "mat-dp1-038",
+        "number": 38,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "Dado o princípio da legalidade, o Poder Executivo não pode majorar as penas cominadas aos crimes cometidos contra a administração pública por meio de decreto.",
+        "answer": "CERTO",
+        "page": 88,
+        "comment": "Certo. Somente lei em sentido estrito (ordinária ou complementar), aprovada pelo Poder Legislativo, pode criar crimes ou agravar penas (art. 5º, XXXIX, CF). Decretos do Executivo não podem majorar sanções penais."
+      },
+      {
+        "id": "mat-dp1-039",
+        "number": 39,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "O fato de determinada conduta ser considerada crime somente se estiver como tal expressamente prevista em lei não impede, em decorrência do princípio da anterioridade, que sejam sancionadas condutas praticadas antes da vigência de norma excepcional ou temporária que as caracterize como crime.",
+        "answer": "ERRADO",
+        "page": 88,
+        "comment": "Errado. As leis excepcionais e temporárias possuem ultratividade (art. 3º, CP), alcançando fatos praticados durante sua vigência mesmo após revogadas, mas nunca retroatividade incriminadora: fatos anteriores à sua entrada em vigor não podem ser punidos (art. 5º, XXXIX e XL, CF)."
+      },
+      {
+        "id": "mat-dp1-040",
+        "number": 40,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE/CEBRASPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "Considere que Lúcio, mediante o uso de faca do tipo peixeira, tenha constrangido Maria a entregar-lhe o valor de R$ 2,50, sob a justificativa de estar desempregado e necessitar do dinheiro para pagar o transporte coletivo. Nesse caso, segundo entendimento do STF quanto ao princípio da insignificância, Lúcio, se processado, deverá ser absolvido por atipicidade da conduta.",
+        "answer": "ERRADO",
+        "page": 88,
+        "comment": "Errado. O delito narrado é roubo (art. 157, CP), praticado mediante grave ameaça com arma branca. A jurisprudência pacífica do STF e do STJ não admite a aplicação do princípio da insignificância em crimes cometidos com violência ou grave ameaça à pessoa, ainda que o valor subtraído seja ínfimo."
+      },
+      {
+        "id": "mat-dp1-041",
+        "number": 41,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "Em caso de urgência, a definição do que é crime pode ser realizada por meio de medida provisória.",
+        "answer": "ERRADO",
+        "page": 89,
+        "comment": "Errado. O art. 62, § 1º, I, \"b\", da CF proíbe expressamente a edição de medida provisória sobre Direito Penal, ainda que haja relevância e urgência. Apenas lei em sentido estrito pode tipificar crimes."
+      },
+      {
+        "id": "mat-dp1-042",
+        "number": 42,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "As leis penais devem ser interpretadas sem ampliações por analogia, salvo para beneficiar o réu.",
+        "answer": "CERTO",
+        "page": 89,
+        "comment": "Certo. Por força do princípio da legalidade (lex stricta), é vedada no Direito Penal a analogia in malam partem (em prejuízo do acusado), admitindo-se apenas a analogia in bonam partem (em benefício do réu)."
+      },
+      {
+        "id": "mat-dp1-043",
+        "number": 43,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "É inconstitucional lei que preveja a condenação à morte ou à execução de trabalhos forçados, dado que a Constituição Federal de 1988 (CF) proíbe, expressamente, essas modalidades de pena.",
+        "answer": "CERTO",
+        "page": 89,
+        "comment": "Certo. O art. 5º, XLVII, da CF (princípio da humanidade) proíbe expressamente as penas de morte (salvo em caso de guerra declarada), de caráter perpétuo, de trabalhos forçados, de banimento e cruéis. Como regra geral, lei que institua tais penas é inconstitucional."
+      },
+      {
+        "id": "mat-dp1-044",
+        "number": 44,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "Os sucessores daquele que falecer antes de cumprir a pena a que tiver sido condenado poderão ser obrigados a cumpri-la em seu lugar.",
+        "answer": "ERRADO",
+        "page": 89,
+        "comment": "Errado. Pelo princípio da intranscendência ou pessoalidade da pena (art. 5º, XLV, CF), nenhuma pena passará da pessoa do condenado. Aos sucessores só podem ser estendidas a obrigação de reparar o dano e a decretação de perdimento de bens, até o limite do patrimônio transferido."
+      },
+      {
+        "id": "mat-dp1-045",
+        "number": 45,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2012,
+        "type": "certo_errado",
+        "statement": "Segundo os princípios que regem a lei penal no tempo, a nova lei penal, independentemente de ser mais ou menos benéfica ao acusado, será aplicada aos fatos ocorridos a partir do momento de sua entrada em vigor, mas a lei revogada, desde que mais benéfica ao acusado, continua a ser aplicada a fato anterior, ou seja, a fato praticado durante o período de sua vigência.",
+        "answer": "CERTO",
+        "page": 89,
+        "comment": "Certo. Em regra, aplica-se a lei vigente ao tempo do fato (tempus regit actum): a lei nova rege os fatos ocorridos após sua vigência; já a lei revogada mais benéfica possui ultratividade, continuando a reger os fatos cometidos enquanto vigia."
+      },
+      {
+        "id": "mat-dp1-046",
+        "number": 46,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2011,
+        "type": "certo_errado",
+        "statement": "Uma das funções do princípio da legalidade refere-se à proibição de se realizar incriminações vagas e indeterminadas, visto que, no preceito primário do tipo penal incriminador, é obrigatória a existência de definição precisa da conduta proibida ou imposta, sendo vedada, com base em tal princípio, a criação de tipos que contenham conceitos vagos e imprecisos.",
+        "answer": "CERTO",
+        "page": 89,
+        "comment": "Certo. Trata-se do princípio da taxatividade ou determinação (lex certa), desdobramento da legalidade penal que exige clareza e precisão na descrição das condutas típicas, vedando tipos penais vagos ou indeterminados."
+      },
+      {
+        "id": "mat-dp1-047",
+        "number": 47,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2011,
+        "type": "certo_errado",
+        "statement": "O furto privilegiado não se confunde com a aplicação do princípio da bagatela, pois, ao contrário do que se dá nas hipóteses de aplicação deste último, não há exclusão da tipicidade, e mantêm-se presentes os elementos do crime, ainda que a pena ao final aplicada seja tão somente de multa.",
+        "answer": "CERTO",
+        "page": 89,
+        "comment": "Certo. Na bagatela (insignificância), exclui-se a tipicidade material e não há crime. No furto privilegiado (art. 155, § 2º, CP — réu primário e coisa de pequeno valor), o crime subsiste integralmente, mas o juiz pode substituir a reclusão por detenção, diminuir a pena ou aplicar somente multa."
+      },
+      {
+        "id": "mat-dp1-048",
+        "number": 48,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2011,
+        "type": "certo_errado",
+        "statement": "Por meio do princípio constitucional da irretroatividade da lei penal, veda-se que norma penal posterior incida sobre fatos anteriores, assegurando-se, assim, eficácia e vigor à estrita legalidade penal. Nesse sentido, na Constituição Federal de 1988 (CF), garante-se a ultratividade da lei penal mais benéfica.",
+        "answer": "ERRADO",
+        "page": 89,
+        "comment": "Errado. O princípio constitucional da irretroatividade da lei penal não impede toda e qualquer retroação, mas apenas a retroatividade em prejuízo do réu (in pejus). Quando a lei posterior for mais benéfica, ela retroage obrigatoriamente (art. 5º, XL, CF)."
+      },
+      {
+        "id": "mat-dp1-049",
+        "number": 49,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2010,
+        "type": "certo_errado",
+        "statement": "Em virtude da aplicação do princípio da insignificância, o Estado, vinculado pelo princípio de sua intervenção mínima em direito penal, somente deve ocupar-se das condutas que impliquem grave violação ao bem juridicamente tutelado.",
+        "answer": "CERTO",
+        "page": 90,
+        "comment": "Certo. O princípio da insignificância conecta-se diretamente à intervenção mínima e à fragmentariedade, reservando a tutela penal apenas às lesões juridicamente relevantes e graves aos bens protegidos."
+      },
+      {
+        "id": "mat-dp1-050",
+        "number": 50,
+        "disciplineId": "mat-direito-penal-1",
+        "discipline": "Direito Penal",
+        "bloco": "Bloco III",
+        "topic": "Princípios, Fontes e Conflito Aparente de Normas e Outros",
+        "banca": "CESPE",
+        "year": 2010,
+        "type": "certo_errado",
+        "statement": "Para a doutrina e jurisprudência majoritária, o princípio da insignificância, quando possível sua aplicação, exclui o crime, afastando a antijuridicidade.",
+        "answer": "ERRADO",
+        "page": 90,
+        "comment": "Errado. O princípio da insignificância exclui o crime por afastar a tipicidade material (primeiro elemento do crime — fato típico), e não a antijuridicidade (ilicitude)."
+      }
+    ]
   }
 ]

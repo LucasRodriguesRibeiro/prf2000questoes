@@ -17,6 +17,7 @@ import type { DisciplineSummary, Question, AnswerRecord } from '../types';
 interface StatsViewProps {
   disciplines: DisciplineSummary[];
   questions: Question[];
+  totalQuestions: number;
   answers: Record<string, AnswerRecord>;
   bookmarksCount: number;
   stats: {
@@ -38,6 +39,7 @@ interface StatsViewProps {
 export function StatsView({
   disciplines,
   questions,
+  totalQuestions,
   answers,
   bookmarksCount,
   stats,
@@ -129,7 +131,7 @@ export function StatsView({
               <p className="text-[11px] text-neutral-400">Resolvidas</p>
               <p className="mt-0.5 text-xl font-extrabold text-white">
                 {stats.answered}
-                <span className="text-xs font-normal text-neutral-400">/{questions.length}</span>
+                <span className="text-xs font-normal text-neutral-400">/{totalQuestions.toLocaleString('pt-BR')}</span>
               </p>
             </div>
             <div className="rounded-xl border border-white/15 bg-black/50 p-3">

@@ -23,6 +23,7 @@ interface DisciplinesViewProps {
   questions: Question[];
   materias: MateriaDeck[];
   answers: Record<string, AnswerRecord>;
+  totalQuestions: number;
   totalAnswered: number;
   totalWrong: number;
   accuracy: number;
@@ -63,6 +64,7 @@ export function DisciplinesView({
   questions,
   materias,
   answers,
+  totalQuestions,
   totalAnswered,
   totalWrong,
   accuracy,
@@ -117,7 +119,12 @@ export function DisciplinesView({
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const overallPct = Math.round((totalAnswered / questions.length) * 100);
+  const overallPct = Math.round((totalAnswered / totalQuestions) * 100);
+  const formattedTotalQuestions = totalQuestions.toLocaleString('pt-BR');
+  const totalMateriaQuestions = useMemo(
+    () => materias.reduce((acc, m) => acc + m.questions.length, 0),
+    [materias]
+  );
 
   // ================= HOME LIMPA P&B COM FOTO E LOGO PRF =================
   if (!selectedBloco) {
@@ -144,7 +151,7 @@ export function DisciplinesView({
                   Polícia Rodoviária Federal
                 </p>
                 <h1 className="mt-0.5 text-xl font-extrabold tracking-tight text-white sm:text-2xl">
-                  2.000 Questões PRF
+                  {formattedTotalQuestions} Questões PRF
                 </h1>
               </div>
             </div>
@@ -152,7 +159,7 @@ export function DisciplinesView({
             <div className="mt-5 rounded-xl border border-white/15 bg-black/50 p-3 backdrop-blur-xs">
               <div className="mb-1.5 flex items-center justify-between text-xs">
                 <span className="text-neutral-300">
-                  Progresso: <strong className="text-white">{totalAnswered}</strong> / {questions.length}
+                  Progresso: <strong className="text-white">{totalAnswered}</strong> / {formattedTotalQuestions}
                 </span>
                 <span className="font-bold text-white">
                   {totalAnswered > 0 ? `${accuracy}% acertos` : `${overallPct}%`}
@@ -237,8 +244,8 @@ export function DisciplinesView({
                 </h2>
                 <p className="truncate text-xs font-medium text-neutral-500 dark:text-neutral-400">
                   {materias.length === 1
-                    ? '1 caderno de questões disponível'
-                    : `${materias.length} cadernos de questões disponíveis`}
+                    ? `1 caderno • ${totalMateriaQuestions} questões`
+                    : `${materias.length} cadernos • ${totalMateriaQuestions} questões disponíveis`}
                 </p>
               </div>
             </div>
@@ -274,8 +281,6 @@ export function DisciplinesView({
 
   // ================= TELA DE MATÉRIAS (CADERNOS POR PDF) =================
   if (selectedBloco === MATERIAS_VIEW_ID) {
-    const totalMateriaQuestions = materias.reduce((acc, m) => acc + m.questions.length, 0);
-
     return (
       <div className="mx-auto w-full max-w-3xl space-y-4 pb-8">
         {/* Back Header */}
