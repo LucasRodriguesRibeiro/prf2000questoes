@@ -6930,5 +6930,1335 @@
         "comment": "Errado. O princípio da insignificância exclui o crime por afastar a tipicidade material (primeiro elemento do crime — fato típico), e não a antijuridicidade (ilicitude)."
       }
     ]
+  },
+  {
+    "id": "direito-processual-penal-1",
+    "title": "Questões Direito Processual Penal 1",
+    "subtitle": "Ação Penal",
+    "description": "Questões comentadas de concursos (incluindo atualizações de 2026) sobre Ação Penal Pública, Condicionada, Privada, Subsidiária, Prazos, Decadência, Renúncia, Perdão e Perempção.",
+    "questions": [
+      {
+        "id": "mat-dpp1-001",
+        "number": 1,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2014,
+        "type": "certo_errado",
+        "statement": "Conforme a teoria da asserção, majoritariamente adotada pela doutrina, na análise das condições da ação, deve-se considerar o que foi afirmado pela parte autora na inicial. Essa análise permite que o magistrado, ao ter contato com o processo, pronuncie-se a respeito das condições da ação.",
+        "answer": "CERTO",
+        "page": 62,
+        "comment": "Exatamente isso. De acordo com a teoria da asserção, o magistrado não deve ir além do que foi apresentado na petição inicial, de forma a não correr o risco de adentrar no mérito da questão."
+      },
+      {
+        "id": "mat-dpp1-002",
+        "number": 2,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2017,
+        "type": "certo_errado",
+        "statement": "Integram as condições da ação o interesse de agir e a legitimidade ad causam.",
+        "answer": "CERTO",
+        "page": 62,
+        "comment": "Questão correta. Conforme a doutrina majoritária atual, integram as condições genéricas da ação penal o interesse de agir (utilidade, adequação e necessidade) e a legitimidade ad causam, além da justa causa."
+      },
+      {
+        "id": "mat-dpp1-003",
+        "number": 3,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "A justa causa, prevista expressamente no art. 395, III, do CPP como hipótese de rejeição da denúncia ou queixa, corresponde ao lastro probatório mínimo de materialidade e de indícios de autoria. Conforme o entendimento do STF sobre o juiz das garantias, a análise da justa causa no recebimento da peça acusatória compete ao juiz da instrução e julgamento.",
+        "answer": "CERTO",
+        "page": 62,
+        "comment": "A justa causa tem previsão expressa no art. 395, III, do CPP e se traduz no suporte probatório mínimo (prova da materialidade e indícios suficientes de autoria). No julgamento das ADIs 6.298, 6.299, 6.300 e 6.305, o STF declarou a inconstitucionalidade do art. 3º-B, XIV, do CPP e fixou que a competência do juiz das garantias cessa com o oferecimento da denúncia. O recebimento da denúncia ou queixa, portanto, cabe ao juiz da instrução e julgamento."
+      },
+      {
+        "id": "mat-dpp1-004",
+        "number": 4,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2019,
+        "type": "multipla_escolha",
+        "statement": "Ação penal pública incondicionada é promovida mediante:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "queixa pela vítima."
+          },
+          {
+            "letter": "B",
+            "text": "queixa pelo Ministério Público."
+          },
+          {
+            "letter": "C",
+            "text": "denúncia pela vítima."
+          },
+          {
+            "letter": "D",
+            "text": "denúncia pelo Ministério Público."
+          },
+          {
+            "letter": "E",
+            "text": "queixa pelo Ministério Público após representação da vítima."
+          }
+        ],
+        "answer": "D",
+        "page": 62,
+        "comment": "O titular da ação penal pública é o Ministério Público, que promoverá a ação penal por meio da peça acusatória denominada denúncia (art. 24 do CPP e art. 100, § 1º, do CP)."
+      },
+      {
+        "id": "mat-dpp1-005",
+        "number": 5,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2021,
+        "type": "certo_errado",
+        "statement": "A ação penal privada subsidiária da pública é cabível quando o Ministério Público arquiva o inquérito sem realizar fundamentação adequada.",
+        "answer": "ERRADO",
+        "page": 62,
+        "comment": "Se o Ministério Público arquivou o feito, significa que ele se manifestou e, portanto, não houve inércia. Sem omissão do MP no prazo legal, não é cabível a ação penal privada subsidiária da pública (art. 29 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-006",
+        "number": 6,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2021,
+        "type": "certo_errado",
+        "statement": "As limitações ao direito de renúncia e ao perdão do ofendido são decorrentes da indivisibilidade da ação penal privada.",
+        "answer": "CERTO",
+        "page": 62,
+        "comment": "Esses institutos (renúncia e perdão do ofendido) são aplicáveis apenas às ações penais privadas e possuem relação estreita com o princípio da indivisibilidade da ação penal (arts. 48, 49 e 51 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-007",
+        "number": 7,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2021,
+        "type": "certo_errado",
+        "statement": "Ocorrerá perempção se o representante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a que deva estar presente.",
+        "answer": "ERRADO",
+        "page": 62,
+        "comment": "Essa questão trouxe uma pegadinha ao utilizar o termo \"representante\" e não \"querelante\". Nos termos do art. 60, III, do CPP, ocorrerá perempção quando o querelante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a que deva estar presente."
+      },
+      {
+        "id": "mat-dpp1-008",
+        "number": 8,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2021,
+        "type": "certo_errado",
+        "statement": "A representação da vítima é uma condição de procedibilidade para a ação penal que dispensa formalidade, bastando a intenção das vítimas em autorizar essa persecução penal.",
+        "answer": "CERTO",
+        "page": 63,
+        "comment": "A representação é condição de procedibilidade da ação penal pública condicionada e não exige forma rígida, podendo ser escrita ou oral.\n\nAtualização: o STJ admite que o boletim de ocorrência, inclusive eletrônico, registrado dentro do prazo decadencial e com manifestação inequívoca do interesse da vítima, valha como representação (AgRg no HC 1.005.298/SP, Info n. 862, 2025). Lembre-se de que o estelionato voltou a ser de ação pública incondicionada para fatos praticados a partir de 4/5/2026 (Lei n. 15.397/2026)."
+      },
+      {
+        "id": "mat-dpp1-009",
+        "number": 9,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2020,
+        "type": "certo_errado",
+        "statement": "Um homem que causar em sua companheira lesão corporal decorrente de violência praticada no âmbito doméstico e familiar deverá ser autuado em flagrante delito, sendo a ação penal pública incondicionada.",
+        "answer": "CERTO",
+        "page": 63,
+        "comment": "Súmula n. 542 do STJ: a ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada (no mesmo sentido, STF, ADI n. 4.424)."
+      },
+      {
+        "id": "mat-dpp1-010",
+        "number": 10,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2020,
+        "type": "multipla_escolha",
+        "statement": "João sofreu calúnia, mas veio a falecer dentro do prazo decadencial de seis meses, antes de ajuizar ação contra o ofensor. Ele não tinha filhos e mantinha um relacionamento homoafetivo com Márcio, em união estável reconhecida. João era filho único e tinha como parente próximo sua mãe.\n\nNessa situação hipotética, o ajuizamento de ação pelo crime de calúnia:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "somente poderá ser promovido pela mãe de João."
+          },
+          {
+            "letter": "B",
+            "text": "poderá ser realizado pelo Ministério Público."
+          },
+          {
+            "letter": "C",
+            "text": "poderá ser realizado por Márcio."
+          },
+          {
+            "letter": "D",
+            "text": "não é cabível, haja vista a morte de João."
+          },
+          {
+            "letter": "E",
+            "text": "deverá ser realizado por curador especial, a ser nomeado para essa finalidade."
+          }
+        ],
+        "answer": "C",
+        "page": 63,
+        "comment": "O companheiro, inclusive em união homoafetiva, equipara-se ao cônjuge para fins de sucessão processual na ação penal privada (arts. 24, § 1º, e 31 do CPP). Nesse sentido: STJ, APn 912/ RJ, Info n. 654. Márcio, como companheiro, tem preferência sobre a mãe (art. 36 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-011",
+        "number": 11,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2020,
+        "type": "multipla_escolha",
+        "statement": "Maria foi vítima de estupro praticado por um desconhecido em um parque. Ao comparecer à delegacia, ela comunicou formalmente o ocorrido e submeteu-se a exame de corpo de delito, que comprovou a violência sexual; em seguida, foi feito o retrato falado do estuprador. Apesar dos esforços da autoridade policial, o autor do crime somente foi identificado e reconhecido pela vítima sete meses após a ocorrência do fato. Nessa situação hipotética, concluídas as investigações, o Ministério Público deve:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "oferecer a denúncia, visto que estão presentes as condições da ação penal."
+          },
+          {
+            "letter": "B",
+            "text": "manifestar-se pelo arquivamento do inquérito policial por falta de interesse de agir."
+          },
+          {
+            "letter": "C",
+            "text": "manifestar-se pelo arquivamento do inquérito policial por falta de possibilidade jurídica do pedido."
+          },
+          {
+            "letter": "D",
+            "text": "manifestar-se pelo arquivamento do inquérito policial por falta de justa causa."
+          },
+          {
+            "letter": "E",
+            "text": "oficiar à vítima para que ela informe se ainda tem interesse na propositura da ação penal."
+          }
+        ],
+        "answer": "A",
+        "page": 63,
+        "comment": "Com a Lei n. 13.718/2018, os crimes contra a dignidade sexual passaram a ser de ação penal pública incondicionada (art. 225 do CP). Não há prazo decadencial a observar; presentes as condições da ação, o MP deve oferecer a denúncia."
+      },
+      {
+        "id": "mat-dpp1-012",
+        "number": 12,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2020,
+        "type": "multipla_escolha",
+        "statement": "Acerca de ação penal, julgue os itens a seguir.\n\nI – Havendo inércia do Ministério Público em oferecer denúncia, a titularidade da ação penal passa ao ofendido, que atuará no polo ativo.\n\nII – Em caso de pedido de arquivamento de inquérito policial pelo Ministério Público, o juízo poderá designar outro promotor para dar início à ação penal.\n\nIII – Em se tratando de ação penal privada, se houver pluralidade de agentes, o ofendido não poderá processar apenas um dos autores do delito.\n\nIV – Nas ações penais condicionadas à representação, a representação poderá ser realizada oralmente, desde que devidamente reduzida a termo por autoridade competente.\n\nEstão certos apenas os itens:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I e II."
+          },
+          {
+            "letter": "B",
+            "text": "I e III."
+          },
+          {
+            "letter": "C",
+            "text": "III e IV."
+          },
+          {
+            "letter": "D",
+            "text": "I, II e IV."
+          },
+          {
+            "letter": "E",
+            "text": "II, III e IV."
+          }
+        ],
+        "answer": "C",
+        "page": 64,
+        "comment": "I – Errada. O MP não perde a titularidade da ação penal; o ofendido apenas ganha legitimidade supletiva (art. 29 do CPP).\n\nII – Errada. Após o Pacote Anticrime, o juiz analisa, segundo o STF (ADI n. 6.298, Info n. 1.106), apenas a legalidade ou eventual teratologia do arquivamento, podendo provocar a revisão ministerial; não pode designar outro promotor por conta própria.\n\nIII – Certa. Característica da indivisibilidade da ação penal privada (art. 48 do CPP).\n\nIV – Certa. Art. 39, caput e § 1º, do CPP."
+      },
+      {
+        "id": "mat-dpp1-013",
+        "number": 13,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2020,
+        "type": "multipla_escolha",
+        "statement": "A ação penal pública pode ser incondicionada ou condicionada à representação. Em relação à ação penal pública condicionada à representação, há a exigência da manifestação do ofendido ou de quem tenha qualidade para representá-lo. Acerca da ação penal pública condicionada à representação, assinale a opção correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A representação é uma condição de procedibilidade da ação penal, e sua ausência impede o Ministério Público de oferecer a denúncia."
+          },
+          {
+            "letter": "B",
+            "text": "Opera-se a decadência da ação penal condicionada à representação se o direito de representar não for exercido no prazo de seis meses, a contar da data do fato criminoso."
+          },
+          {
+            "letter": "C",
+            "text": "O ofendido pode, a qualquer tempo, exercer o direito de se retratar da representação, sendo a extinção da punibilidade sem resolução de mérito o efeito da retratação."
+          },
+          {
+            "letter": "D",
+            "text": "A ação penal pública condicionada à representação é essencialmente de interesse privado e regida pelos princípios da conveniência e oportunidade."
+          },
+          {
+            "letter": "E",
+            "text": "A irretratabilidade da representação inicia-se com a instauração do inquérito policial."
+          }
+        ],
+        "answer": "A",
+        "page": 64,
+        "comment": "a) Certa. A representação é condição de procedibilidade.\n\nb) Errada. O prazo começa a correr do dia em que o ofendido vier a saber quem é o autor do crime (art. 38 do CPP).\n\nAtualização: nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, o prazo é de 12 meses (art. 38, § 2º, do CPP, incluído pela Lei n. 15.438/2026).\n\nc) Errada. Conforme o art. 25 do CPP, a representação será irretratável depois de oferecida a denúncia.\n\nd) Errada. É ação penal de natureza pública. Os princípios mencionados regem a ação penal privada.\n\ne) Errada. A irretratabilidade começa com o oferecimento da denúncia (art. 25 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-014",
+        "number": 14,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2019,
+        "type": "certo_errado",
+        "statement": "Acerca de ação penal de natureza privada, o perdão do ofendido somente opera os seus efeitos com a anuência do querelado.",
+        "answer": "CERTO",
+        "page": 64,
+        "comment": "O perdão é bilateral: só produz efeitos se aceito pelo querelado (art. 106, III, do CP; art. 58 do CPP). O silêncio no prazo de três dias importa aceitação."
+      },
+      {
+        "id": "mat-dpp1-015",
+        "number": 15,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2019,
+        "type": "certo_errado",
+        "statement": "Acerca de ação penal de natureza privada, a renúncia ao direito de queixa em relação a apenas um dos autores de um crime não se estenderá aos demais.",
+        "answer": "ERRADO",
+        "page": 64,
+        "comment": "Em decorrência da indivisibilidade da ação penal privada, a renúncia ao direito de queixa em relação a qualquer dos autores se estende aos demais (art. 49 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-016",
+        "number": 16,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2016,
+        "type": "certo_errado",
+        "statement": "Em se tratando de crimes em que somente se procede mediante queixa, o perdão do ofendido obsta ao prosseguimento da ação. Entretanto, não extingue a punibilidade se ofertado após o trânsito em julgado da sentença condenatória. Além disso, concedido por um dos ofendidos, o perdão não prejudica o direito dos outros.",
+        "answer": "CERTO",
+        "page": 65,
+        "comment": "Todas as afirmações estão corretas (art. 105 e art. 106, II e § 2º, do CP). Se houver mais de um ofendido e apenas um deles perdoar, a ação penal continuará para os demais."
+      },
+      {
+        "id": "mat-dpp1-017",
+        "number": 17,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2016,
+        "type": "certo_errado",
+        "statement": "João, aproveitando-se de distração de Marcos, juiz de direito, subtraiu para si uma sacola de roupas usadas a ele pertencentes. Marcos pretendia doá-las a instituição de caridade. João foi perseguido e preso em flagrante delito por policiais que presenciaram o ato. Instaurado e concluído o inquérito policial, o Ministério Público não ofereceu denúncia nem praticou qualquer ato no prazo legal.\n\nConsiderando a situação hipotética descrita, julgue o item a seguir.\n\nEm razão da omissão do Ministério Público, a vítima poderá oferecer ação privada subsidiária da pública.",
+        "answer": "CERTO",
+        "page": 65,
+        "comment": "O MP não agiu no prazo legal, o que faz surgir para o ofendido o direito de ajuizar ação penal privada subsidiária da pública (art. 5º, LIX, da CF; art. 29 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-018",
+        "number": 18,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2015,
+        "type": "certo_errado",
+        "statement": "Em se tratando de crime que se apura mediante ação penal pública incondicionada, havendo manifestação tempestiva do Ministério Público pelo arquivamento do inquérito policial, faculta-se ao ofendido ou ao seu representante legal a oportunidade para a ação penal privada subsidiária da pública.",
+        "answer": "ERRADO",
+        "page": 65,
+        "comment": "Se o MP pediu o arquivamento, não houve omissão e não cabe a ação penal privada subsidiária da pública.\n\nApós o Pacote Anticrime, o ofendido pode submeter o arquivamento à instância de revisão ministerial (art. 28, § 1º, do CPP). Esse pedido de revisão não se confunde com a ação penal privada subsidiária da pública."
+      },
+      {
+        "id": "mat-dpp1-019",
+        "number": 19,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2015,
+        "type": "certo_errado",
+        "statement": "A legitimação ativa para a ação penal e a definição de sua natureza decorre da lei, sendo, de regra, ação pública, salvo se a lei expressamente a declara privativa do ofendido.",
+        "answer": "CERTO",
+        "page": 65,
+        "comment": "Literalidade do art. 100, caput, do CP. A regra é a ação penal pública; a exceção deve constar expressamente da lei."
+      },
+      {
+        "id": "mat-dpp1-020",
+        "number": 20,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2015,
+        "type": "certo_errado",
+        "statement": "Segundo o entendimento jurisprudencial dos tribunais superiores, para a persecução penal relativa a crime de lesão corporal praticado no contexto de violência doméstica contra a mulher, é necessária a representação da ofendida.",
+        "answer": "ERRADO",
+        "page": 65,
+        "comment": "No caso de lesão corporal praticada contra a mulher no contexto de violência doméstica, a ação penal é pública incondicionada (Súmula n. 542 do STJ; STF, ADI n. 4.424)."
+      },
+      {
+        "id": "mat-dpp1-021",
+        "number": 21,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2014,
+        "type": "certo_errado",
+        "statement": "A justa causa, uma das condições para o exercício da ação penal, corresponde à existência de suporte probatório mínimo para que a acusação seja recebida e se dê prosseguimento ao processo.",
+        "answer": "CERTO",
+        "page": 65,
+        "comment": "Um dos conceitos de justa causa é a existência de suporte probatório mínimo, isto é, prova de materialidade e indícios suficientes de autoria."
+      },
+      {
+        "id": "mat-dpp1-022",
+        "number": 22,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2014,
+        "type": "certo_errado",
+        "statement": "Em ação penal privada que envolva vários agentes do ato delituoso, é permitido ao querelante, em razão do princípio da disponibilidade, escolher contra quem proporá a queixa-crime, sem que esse fato acarrete a extinção da punibilidade dos demais agentes conhecidos e nela não incluídos.",
+        "answer": "ERRADO",
+        "page": 65,
+        "comment": "A ação penal privada é indivisível: a omissão voluntária de coautor conhecido caracteriza renúncia tácita, que se estende a todos (arts. 48 e 49 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-023",
+        "number": 23,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2013,
+        "type": "certo_errado",
+        "statement": "Após regular instrução processual, mesmo que se convença da falta de prova de autoria do crime que inicialmente atribuíra ao acusado, não poderá o Ministério Público desistir da ação penal.",
+        "answer": "CERTO",
+        "page": 66,
+        "comment": "Princípio da indisponibilidade (art. 42 do CPP). Nada impede, no entanto, que o MP, convencido da inocência do acusado, requeira a absolvição."
+      },
+      {
+        "id": "mat-dpp1-024",
+        "number": 24,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2013,
+        "type": "certo_errado",
+        "statement": "O Ministério Público pode oferecer a denúncia ainda que não disponha do inquérito relatado pela autoridade policial.",
+        "answer": "CERTO",
+        "page": 66,
+        "comment": "O IP é dispensável. O requisito para o oferecimento da ação penal é a justa causa, que pode ser obtida por outros meios (art. 39, § 5º, e art. 46, § 1º, do CPP)."
+      },
+      {
+        "id": "mat-dpp1-025",
+        "number": 25,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2019,
+        "type": "multipla_escolha",
+        "statement": "Sobre a ação penal privada é correto afirmar que:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "será promovida por denúncia do Ministério Público ou por requisição do Ministro da Justiça."
+          },
+          {
+            "letter": "B",
+            "text": "seu exercício depende de representação do Ministério Público e aceitação da vítima."
+          },
+          {
+            "letter": "C",
+            "text": "pode ser intentada tanto pelo ofendido quanto por quem tenha qualidade para representá-lo."
+          },
+          {
+            "letter": "D",
+            "text": "deve ser proposta no prazo de trinta dias da descoberta do crime pelo ofendido."
+          },
+          {
+            "letter": "E",
+            "text": "pode ser exercida por qualquer pessoa que saiba do crime e independe da vontade do ofendido."
+          }
+        ],
+        "answer": "C",
+        "page": 66,
+        "comment": "a) Errada. Essa é a ação penal pública.\n\nb) Errada. A afirmação não corresponde a nenhuma espécie de ação penal.\n\nc) Certa. Art. 30 do CPP.\n\nd) Errada. O prazo, em regra, é de 6 meses a partir do conhecimento da autoria (art. 38 do CPP).\n\ne) Errada. A legitimidade é do ofendido ou de quem tenha qualidade para representá-lo."
+      },
+      {
+        "id": "mat-dpp1-026",
+        "number": 26,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2019,
+        "type": "multipla_escolha",
+        "statement": "Ao tratar da iniciativa da ação penal, o Código de Processo Penal, estabelece, como regra, que a iniciativa será do Ministério Público. Todavia, mesmo nos crimes de ação pública, por vezes, a lei exige a representação do ofendido. Declarado judicialmente ausente o ofendido, terão qualidade para representá-lo APENAS:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "os herdeiros necessários, o curador especial ou advogado constituído."
+          },
+          {
+            "letter": "B",
+            "text": "o cônjuge, ascendente ou descendente."
+          },
+          {
+            "letter": "C",
+            "text": "o cônjuge, ascendente, descendente ou irmão."
+          },
+          {
+            "letter": "D",
+            "text": "os sucessores ou curador."
+          },
+          {
+            "letter": "E",
+            "text": "os sucessores ou tutor."
+          }
+        ],
+        "answer": "C",
+        "page": 66,
+        "comment": "CPP — Art. 24, § 1º no caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de representação passará ao cônjuge, ascendente, descendente ou irmão."
+      },
+      {
+        "id": "mat-dpp1-027",
+        "number": 27,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2016,
+        "type": "multipla_escolha",
+        "statement": "Em tema de ação penal privada, correto afirmar que:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o perdão do ofendido independe de aceitação."
+          },
+          {
+            "letter": "B",
+            "text": "o requerimento de instauração de inquérito policial não interrompe o prazo de oferecimento da queixa."
+          },
+          {
+            "letter": "C",
+            "text": "importa em renúncia tácita ao direito de queixa o fato de o ofendido receber indenização do dano causado pelo crime."
+          },
+          {
+            "letter": "D",
+            "text": "admissível o perdão do ofendido mesmo depois que passa em julgado a sentença condenatória."
+          },
+          {
+            "letter": "E",
+            "text": "incabível extinção da punibilidade por perempção."
+          }
+        ],
+        "answer": "B",
+        "page": 66,
+        "comment": "a) Errada. O perdão depende de aceitação; a renúncia é que independe.\n\nb) Certa. O prazo decadencial não se suspende nem se interrompe; nem mesmo o inquérito em andamento impede a decadência.\n\nc) Errada. Não implica renúncia tácita o recebimento de indenização (art. 104, parágrafo único, do CP).\n\nRessalva: no JECRIM, a composição civil dos danos homologada acarreta a renúncia ao direito de queixa ou à representação (art. 74, parágrafo único, da Lei n. 9.099/1995).\n\nd) Errada. O perdão só é admissível até o trânsito em julgado (art. 106, § 2º, do CP).\n\ne) Errada. A perempção é causa de extinção da punibilidade (art. 107, IV, do CP)."
+      },
+      {
+        "id": "mat-dpp1-028",
+        "number": 28,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2015,
+        "type": "multipla_escolha",
+        "statement": "No tocante à ação penal de iniciativa pública condicionada:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O direito de representação somente pode ser exercido pessoalmente."
+          },
+          {
+            "letter": "B",
+            "text": "A representação é irretratável depois de relatado o inquérito policial."
+          },
+          {
+            "letter": "C",
+            "text": "O prazo de seis meses para o oferecimento da representação é contado, em regra, do dia em que se consumou o delito."
+          },
+          {
+            "letter": "D",
+            "text": "O direito de representação poderá ser exercido mediante declaração oral feita à autoridade policial."
+          },
+          {
+            "letter": "E",
+            "text": "Em caso de morte do querelado, o direito de prosseguir na ação passará ao cônjuge, ascendente, descendente ou irmão."
+          }
+        ],
+        "answer": "D",
+        "page": 67,
+        "comment": "a) Errada. A representação pode ser exercida pessoalmente ou por procurador com poderes especiais (art. 39 do CPP).\n\nb) Errada. A representação pode ser retratada até o oferecimento da denúncia (art. 25 do CPP).\n\nc) Errada. O prazo conta-se, em regra, da data do conhecimento da autoria.\n\nd) Certa. A representação pode ser feita por declaração escrita ou oral à autoridade policial (art. 39 do CPP).\n\ne) Errada. Pegadinha: a sucessão ocorre em caso de morte do ofendido (querelante), e não do querelado (acusado). Além disso, “querelado” é termo da ação privada."
+      },
+      {
+        "id": "mat-dpp1-029",
+        "number": 29,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2015,
+        "type": "multipla_escolha",
+        "statement": "Em relação à ação penal de iniciativa privada:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A renúncia ao exercício do direito de queixa se estende a todos os querelantes."
+          },
+          {
+            "letter": "B",
+            "text": "O perdão concedido a um dos querelados aproveitará a todos, sem que produza, todavia, efeito em relação ao que o recusar."
+          },
+          {
+            "letter": "C",
+            "text": "Não se admite renúncia tácita."
+          },
+          {
+            "letter": "D",
+            "text": "O Ministério Público não pode intervir na ação penal de iniciativa privada."
+          },
+          {
+            "letter": "E",
+            "text": "Admite-se a ocorrência de perempção na ação penal de iniciativa privada exclusiva ou subsidiária da pública."
+          }
+        ],
+        "answer": "B",
+        "page": 67,
+        "comment": "a) Errada. O examinador trocou “autores do crime” (art. 49) por “querelantes”.\n\nb) Certa. Literalidade do art. 51 do CPP.\n\nc) Errada. A renúncia tácita é admitida (art. 104, parágrafo único, do CP; art. 57 do CPP).\n\nd) Errada. O MP atua como custos legis e pode aditar a queixa (art. 45 do CPP).\n\ne) Errada. Não há perempção na subsidiária da pública: diante da negligência do querelante, o MP retoma a ação como parte principal (art. 29 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-030",
+        "number": 30,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2015,
+        "type": "multipla_escolha",
+        "statement": "Sobre a ação penal, considerando-se a classificação legal e o entendimento doutrinário e jurisprudencial,",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o direito de representação somente poderá ser exercido por procurador, mediante declaração, escrita ou oral, em casos de impossibilidade de execução do ato pelo próprio ofendido."
+          },
+          {
+            "letter": "B",
+            "text": "se o órgão do Ministério Público, ao invés de apresentar a denúncia, requerer o arquivamento do inquérito policial ou de quaisquer peças de informação, a vítima poderá, no prazo de seis meses, oferecer ação penal privada subsidiária."
+          },
+          {
+            "letter": "C",
+            "text": "após a Constituição Federal de 1988, a ação penal privada subsidiária da pública não respeitará mais o prazo de seis meses previsto para as ações penais privadas, por se tratar de um direito constitucional, conforme já decidiu o STF."
+          },
+          {
+            "letter": "D",
+            "text": "sendo a ação de natureza privada, no caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou prosseguir na ação passará ao cônjuge, ascendente, descendente ou irmão, salvo nos casos de ação penal privada personalíssima."
+          },
+          {
+            "letter": "E",
+            "text": "nos casos de ação penal privada, ocorrendo a morte do ofendido, se comparecer mais de uma pessoa com direito de queixa, a preferência será definida pela ordem de manifestação."
+          }
+        ],
+        "answer": "D",
+        "page": 67,
+        "comment": "a) Errada. Art. 39 do CPP: o direito de representação poderá ser exercido pessoalmente ou por procurador com poderes especiais.\n\nb) Errada. A subsidiária só cabe diante da inércia do MP. Se o MP requer o arquivamento, houve manifestação.\n\nc) Errada. A ação privada subsidiária tem previsão constitucional (art. 5º, LIX, da CF), mas continua sujeita ao prazo de 6 meses, contado do fim do prazo do MP (art. 38 do CPP). Esgotado esse prazo, não há extinção da punibilidade: o MP pode oferecer denúncia enquanto não houver prescrição (decadência imprópria).\n\nd) Certa. Arts. 31 do CPP e 100, § 4º, do CP; a sucessão não ocorre na ação personalíssima.\n\ne) Errada. A preferência segue a ordem do art. 31 (art. 36 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-031",
+        "number": 31,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2015,
+        "type": "multipla_escolha",
+        "statement": "Nos crimes de ação pública, quando a lei o exigir, esta será promovida pelo Ministério Público, mas dependerá de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "instrução preliminar."
+          },
+          {
+            "letter": "B",
+            "text": "representação do Ministro da Justiça, do ofendido ou de quem tiver qualidade para representá-lo."
+          },
+          {
+            "letter": "C",
+            "text": "autorização do Poder Judiciário."
+          },
+          {
+            "letter": "D",
+            "text": "recebimento da denúncia pelo Juiz Criminal."
+          },
+          {
+            "letter": "E",
+            "text": "requisição do Ministro da Justiça, ou de representação do ofendido ou de quem tiver qualidade para representá-lo."
+          }
+        ],
+        "answer": "E",
+        "page": 68,
+        "comment": "Literalidade do art. 24 do CPP. Cuidado: o Ministro da Justiça faz requisição, e o ofendido, representação."
+      },
+      {
+        "id": "mat-dpp1-032",
+        "number": 32,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2015,
+        "type": "multipla_escolha",
+        "statement": "Mario e José são jornalistas, colunistas de um determinado jornal brasileiro. Numa edição do jornal em um domingo os referidos jornalistas subscrevem uma matéria ofensiva a Richard, empresário conhecido. Considerando difamatória a matéria, Richard, através de seu advogado, propõe queixa-crime apenas contra o jornalista Mario, imputando-lhe crime de difamação. Neste caso, o Ministério Público, ao receber os autos,",
+        "options": [
+          {
+            "letter": "A",
+            "text": "declinará de atuar na ação penal privada."
+          },
+          {
+            "letter": "B",
+            "text": "promoverá o aditamento da queixa-crime para incluir o jornalista José, zelando pela indivisibilidade da ação penal."
+          },
+          {
+            "letter": "C",
+            "text": "postulará ao juiz a imediata extinção da ação penal, reconhecendo a renúncia tácita ao direito de queixa ao jornalista José, extensiva ao jornalista Mario."
+          },
+          {
+            "letter": "D",
+            "text": "postulará ao juiz a rejeição imediata da queixa-crime."
+          },
+          {
+            "letter": "E",
+            "text": "deverá zelar pela indivisibilidade da ação penal e proporá que o querelante faça o aditamento, sob pena de implicar renúncia ao direito de queixa a ambos os jornalistas."
+          }
+        ],
+        "answer": "E",
+        "page": 68,
+        "comment": "A ação penal privada é regida pela indivisibilidade (art. 48 do CPP). O MP, como fiscal da lei, zela por ela, mas não pode incluir coautor na queixa, por não ser titular da ação; deve provocar o querelante a aditar.\n\nO STJ entende que a omissão voluntária de coautor conhecido configura renúncia tácita, extensiva a todos (APn 971/DF). Se a omissão for involuntária, cabe a intimação do querelante para aditar."
+      },
+      {
+        "id": "mat-dpp1-033",
+        "number": 33,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "Nas ações penais de iniciativa privada,",
+        "options": [
+          {
+            "letter": "A",
+            "text": "salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de representação se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime."
+          },
+          {
+            "letter": "B",
+            "text": "o ofendido, ou seu representante legal, decairá no direito de queixa se não o exercer dentro do prazo de seis meses, contado do dia da prática do crime."
+          },
+          {
+            "letter": "C",
+            "text": "salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime."
+          },
+          {
+            "letter": "D",
+            "text": "o ofendido, ou seu representante legal, decairá no direito de representação se não o exercer dentro do prazo de seis meses, contado do dia da prática do crime."
+          },
+          {
+            "letter": "E",
+            "text": "a iniciativa será sempre do Ministério Público, pois é titular constitucional da ação penal."
+          }
+        ],
+        "answer": "C",
+        "page": 68,
+        "comment": "a) Errada. Trocou queixa (ação privada) por representação (ação pública condicionada).\n\nb) Errada. O prazo conta-se da data do conhecimento da autoria, e não da prática do delito.\n\nc) Certa. Art. 38 do CPP.\n\nAtualização: nos crimes de violência doméstica e familiar contra a mulher, o prazo é de 12 meses (art. 38, § 2º, CPP – Lei n. 15.438/2026). A ressalva “salvo disposição em contrário” abrange essa hipótese.\n\nd) Errada. Mesmo erro das alternativas “a” e “b”.\n\ne) Errada. A ação penal privada é de iniciativa do ofendido."
+      },
+      {
+        "id": "mat-dpp1-034",
+        "number": 34,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "Sobre a ação penal, é correto afirmar:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Nos crimes de ação penal privada, o juiz, a requerimento da parte que comprovar a sua pobreza ou do Ministério Público, nomeará Defensor Público para promover a ação penal."
+          },
+          {
+            "letter": "B",
+            "text": "Na ação penal pública condicionada à representação do ofendido, a retratação poderá ser realizada impreterivelmente até o recebimento da denúncia."
+          },
+          {
+            "letter": "C",
+            "text": "No caso de ação penal privada subsidiária da pública, o prazo decadencial para o ofendido exercer o seu direito de queixa será contado do dia em que se esgotar o prazo para oferecimento da denúncia."
+          },
+          {
+            "letter": "D",
+            "text": "Nos crimes de ação penal pública incondicionada, o prazo para o Ministério Público oferecer denúncia é de 10 (dez) dias, se o réu estiver preso, e de 30 (trinta) dias, se estiver solto."
+          },
+          {
+            "letter": "E",
+            "text": "Na ação penal privada, havendo mais de um autor do crime, caberá ao ofendido a escolha de exercer o direito de queixa contra aquele que melhor lhe aprouver."
+          }
+        ],
+        "answer": "C",
+        "page": 69,
+        "comment": "a) Errada. O art. 32 do CPP fala em requerimento da parte que comprovar sua pobreza e em nomeação de advogado.\n\nb) Errada. A regra é a retratação até o oferecimento da denúncia (art. 25 do CPP). A retratação até o recebimento é exceção da Lei Maria da Penha (art. 16).\n\nc) Certa. Art. 38, parte final, do CPP.\n\nd) Errada. 5 dias para réu preso e 15 dias se solto (art. 46 do CPP).\n\ne) Errada. A ação penal privada é indivisível."
+      },
+      {
+        "id": "mat-dpp1-035",
+        "number": 35,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "No tocante à ação penal, de acordo com o Código de Processo Penal,",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o direito de representação somente poderá ser exercido pessoalmente, mediante declaração escrita."
+          },
+          {
+            "letter": "B",
+            "text": "no caso de ação penal de iniciativa pública dependente de representação, esta será irretratável depois de oferecida a denúncia."
+          },
+          {
+            "letter": "C",
+            "text": "apenas a vítima poderá provocar a iniciativa do Ministério Público nos casos em que caiba ação penal pública incondicionada."
+          },
+          {
+            "letter": "D",
+            "text": "se o órgão do Ministério Público, ao invés de apresentar a denúncia, requerer o arquivamento do inquérito policial ou de quaisquer peças de informação, o ofendido poderá promover ação penal de iniciativa privada subsidiária da pública."
+          },
+          {
+            "letter": "E",
+            "text": "salvo disposição em contrário, o ofendido, ou seu representante legal, decairá do direito de queixa ou de representação, se não o exercer dentro do prazo de 30 dias, contado da data do crime."
+          }
+        ],
+        "answer": "B",
+        "page": 69,
+        "comment": "a) Errada. A representação pode ser feita pessoalmente ou por procurador, de forma escrita ou oral (art. 39 do CPP).\n\nb) Certa. Literalidade do art. 25 do CPP.\n\nc) Errada. Qualquer pessoa do povo pode provocar a iniciativa do MP (art. 27 do CPP).\n\nd) Errada. Se o MP requer o arquivamento, não há omissão.\n\ne) Errada. São 6 meses, contados do conhecimento da autoria (12 meses nos crimes de violência doméstica e familiar contra a mulher – Lei n. 15.438/2026)."
+      },
+      {
+        "id": "mat-dpp1-036",
+        "number": 36,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "Antônio, empresário do ramo de construção civil, foi difamado e injuriado por José, seu vizinho. Antônio faleceu quinze dias depois do ocorrido. Para que José seja processado criminalmente pelas ofensas,",
+        "options": [
+          {
+            "letter": "A",
+            "text": "extingue-se a punibilidade de José em razão do falecimento de Antônio."
+          },
+          {
+            "letter": "B",
+            "text": "a esposa de Antônio, ou seu filho, poderá oferecer queixa contra José."
+          },
+          {
+            "letter": "C",
+            "text": "o Ministério Público deverá oferecer denúncia contra José."
+          },
+          {
+            "letter": "D",
+            "text": "a esposa de Antônio deverá oferecer representação para que o Ministério Público possa oferecer denúncia contra José."
+          },
+          {
+            "letter": "E",
+            "text": "o filho de Antônio deverá oferecer representação para que o Ministério Público possa oferecer denúncia contra José."
+          }
+        ],
+        "answer": "B",
+        "page": 69,
+        "comment": "Não se trata de ação privada personalíssima. Com a morte do ofendido, a legitimidade passa ao cônjuge, ascendente, descendente ou irmão (art. 31 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-037",
+        "number": 37,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "Em relação à ação penal, o Código de Processo Penal estabelece que:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o Ministério Público não pode retomar, como parte principal, a ação penal de iniciativa privada subsidiária da pública em caso de negligência do querelante."
+          },
+          {
+            "letter": "B",
+            "text": "a representação será irretratável depois de oferecida a denúncia."
+          },
+          {
+            "letter": "C",
+            "text": "apenas a vítima, nos crimes de ação pública incondicionada, poderá provocar a iniciativa do Ministério Público."
+          },
+          {
+            "letter": "D",
+            "text": "a ação penal de iniciativa privada subsidiária da pública não se submete a prazo decadencial."
+          },
+          {
+            "letter": "E",
+            "text": "o Ministério Público não pode oferecer elementos de prova na ação penal de iniciativa privada subsidiária da pública."
+          }
+        ],
+        "answer": "B",
+        "page": 70,
+        "comment": "CPP — Art. 25. A representação é irretratável após o oferecimento da denúncia.\n\nAs alternativas “a” e “e” contrariam o art. 29; a “c”, o art. 27; a “d”, o art. 38."
+      },
+      {
+        "id": "mat-dpp1-038",
+        "number": 38,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FCC",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "Ante o pedido de arquivamento de inquérito policial formulado tempestivamente pelo Procurador da República, Paulo, vítima do delito previsto no art. 171, § 3º, do Código Penal, ingressa com queixa subsidiária, a qual deverá ser:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "rejeitada."
+          },
+          {
+            "letter": "B",
+            "text": "processada, dando-se oportunidade de o Ministério Público aditá-la."
+          },
+          {
+            "letter": "C",
+            "text": "processada como ação penal de iniciativa privada."
+          },
+          {
+            "letter": "D",
+            "text": "rejeitada e o magistrado deve aplicar a regra do art. 28 do Código de Processo Penal."
+          },
+          {
+            "letter": "E",
+            "text": "processada e o Ministério Público deve reassumi-la como ação penal de iniciativa pública."
+          }
+        ],
+        "answer": "A",
+        "page": 70,
+        "comment": "O MP se manifestou tempestivamente pelo arquivamento. Sem inércia, não há legitimidade para a queixa subsidiária, que deve ser rejeitada.\n\nAtualização: com a Lei n. 15.397/2026, o estelionato, em qualquer modalidade, voltou a ser de ação penal pública incondicionada (fatos a partir de 4/5/2026)."
+      },
+      {
+        "id": "mat-dpp1-039",
+        "number": 39,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Graziela criou um perfil de rede social falso e passou a proferir injúrias contra seus desafetos. Após regular investigação que identificou Graziela como autora das ofensas, Amanda e Vanessa, vítimas, ajuizaram queixa-crime em desfavor de Graziela. Contudo, após a sentença condenatória e na pendência de julgamento, Amanda perdoou Graziela. Sobre o caso hipotético narrado, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O perdão importa em perempção da queixa-crime."
+          },
+          {
+            "letter": "B",
+            "text": "Diante do princípio da indivisibilidade da ação penal privada, o perdão concedido por Amanda alcança Vanessa."
+          },
+          {
+            "letter": "C",
+            "text": "O perdão de Amanda só surte efeitos se concedido nos autos do processo."
+          },
+          {
+            "letter": "D",
+            "text": "Graziela deve ser intimada a aceitar o perdão, valendo o silêncio como aceitação tácita."
+          },
+          {
+            "letter": "E",
+            "text": "O perdão não enseja a extinção da punibilidade, pois concedido após a sentença condenatória."
+          }
+        ],
+        "answer": "D",
+        "page": 70,
+        "comment": "CPP — Art. 58. Concedido o perdão nos autos, o querelado será intimado a dizer, em três dias, se o aceita, e o silêncio importa aceitação.\n\nO perdão de Amanda não prejudica Vanessa (art. 106, II, do CP) e é admissível até o trânsito em julgado."
+      },
+      {
+        "id": "mat-dpp1-040",
+        "number": 40,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Instaurado inquérito policial, a requerimento do ofendido, para apurar a prática de crime de ação penal de iniciativa privada, a investigação é concluída e aponta como autores Júlio e Tavares. O querelante oferece queixa-crime em face de Júlio deixando de incluir Tavares na peça exordial. Em relação à situação-problema e à ação penal de iniciativa privada, analise as afirmativas a seguir:\n\nI – O oferecimento de queixa-crime contra somente um dos supostos autores do fato importa em renúncia tácita ao direito de querela, cuja eficácia se estende a todos, conforme disposição do Código de Processo Penal.\n\nII – Pelo princípio da indivisibilidade da ação penal de iniciativa privada, a renúncia tácita ou o perdão tácito será extensivo a todos os possíveis autores; todavia, não produzirá efeito para aquele que manifestar recusa.\n\nIII – O perdão do ofendido, concedido a um dos querelados, mesmo em sede policial, resultará em desistência ao exercício do direito de queixa e aproveitará a todos, nos termos do Código de Processo Penal.\n\nEstá correto o que se afirma em",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I, apenas."
+          },
+          {
+            "letter": "B",
+            "text": "I e II, apenas."
+          },
+          {
+            "letter": "C",
+            "text": "II e III, apenas."
+          },
+          {
+            "letter": "D",
+            "text": "II, apenas."
+          },
+          {
+            "letter": "E",
+            "text": "III, apenas."
+          }
+        ],
+        "answer": "A",
+        "page": 70,
+        "comment": "I – Certa. Segundo a banca está correta (art. 49 do CPP).\n\nRessalva: para o STJ, a renúncia tácita pressupõe omissão voluntária de coautor conhecido; se a omissão for involuntária, cabe o aditamento da queixa.\n\nII – Errada. A ressalva sobre a recusa aplica-se apenas ao perdão (art. 51 do CPP). A renúncia é unilateral e não depende de aceitação.\n\nIII – Errada. Não existe perdão em sede policial: o perdão pressupõe ação penal em curso (art. 105 do CP)."
+      },
+      {
+        "id": "mat-dpp1-041",
+        "number": 41,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "AVANÇA SP",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "Assinale a alternativa correta concernente às ações penais no processo penal brasileiro.\n\nI – A ação privada subsidiária da pública pode ser proposta nos casos em que o Ministério Público é omisso ou inerte.\n\nII – Na ação penal pública condicionada à representação, a ofensa é específica à vítima e, portanto, é ela quem deve tomar a iniciativa de propô-la.\n\nIII – Na ação penal privada, somente o ofendido poderá iniciar a persecução penal.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Somente o item I é verdadeiro."
+          },
+          {
+            "letter": "B",
+            "text": "Somente o item II é verdadeiro."
+          },
+          {
+            "letter": "C",
+            "text": "Somente o item III é verdadeiro."
+          },
+          {
+            "letter": "D",
+            "text": "Somente os itens II e III são verdadeiros."
+          },
+          {
+            "letter": "E",
+            "text": "Todos os itens são verdadeiros."
+          }
+        ],
+        "answer": "A",
+        "page": 71,
+        "comment": "I – Certa. Esgotado o prazo do MP (5 dias, réu preso; 15 dias, réu solto) sem manifestação, cabe a ação privada subsidiária no prazo de 6 meses.\n\nII – Errada. A ação é condicionada à representação do ofendido, mas quem a propõe é o MP.\n\nIII – Errada. Isso só vale para a ação privada personalíssima. Na ação privada exclusiva, também o representante legal e, em caso de morte, o cônjuge, ascendente, descendente ou irmão podem oferecer a queixa."
+      },
+      {
+        "id": "mat-dpp1-042",
+        "number": 42,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Em 2/3/2026, Carlos obteve vantagem ilícita de R$ 5.000,00 de Bruno, de 40 anos, mediante fraude. Em 10/6/2026, praticou novo estelionato contra Ana, de 35 anos. Nenhuma das vítimas tem deficiência ou se enquadra nas antigas hipóteses do § 5º do art. 171 do CP. Considerando a Lei n. 15.397/2026, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Ambos os crimes dependem de representação, pois o estelionato contra vítima maior e capaz é de ação pública condicionada."
+          },
+          {
+            "letter": "B",
+            "text": "Ambos os crimes são de ação penal pública incondicionada, pois a norma sobre a natureza da ação penal é puramente processual e tem aplicação imediata."
+          },
+          {
+            "letter": "C",
+            "text": "O crime contra Ana é de ação pública incondicionada; o crime contra Bruno continua a depender de representação, pois a Lei n. 15.397/2026 é mais gravosa e não retroage."
+          },
+          {
+            "letter": "D",
+            "text": "O crime contra Bruno será de ação pública incondicionada se a denúncia for oferecida após 4/5/2026."
+          },
+          {
+            "letter": "E",
+            "text": "Ambos os crimes passaram a ser de ação penal privada."
+          }
+        ],
+        "answer": "C",
+        "page": 71,
+        "comment": "A Lei n. 15.397/2026, em vigor desde 4/5/2026, revogou o § 5º do art. 171 do CP, e o estelionato voltou a ser de ação penal pública incondicionada.\n\nA natureza da ação penal tem reflexos na extinção da punibilidade (decadência), o que lhe dá caráter misto. Por isso, a norma mais gravosa não retroage (art. 5º, XL, da CF): o fato de março continua a exigir representação, e o de junho segue a nova regra. O marco é a data do fato, e não a do oferecimento da denúncia."
+      },
+      {
+        "id": "mat-dpp1-043",
+        "number": 43,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Nos crimes de perseguição (art. 147-A do CP) praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decai do direito de representação se não o exercer no prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime.",
+        "answer": "ERRADO",
+        "page": 72,
+        "comment": "A perseguição continua a depender de representação (art. 147-A, § 3º, do CP). Contudo, nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, o prazo decadencial passou a ser de 12 meses (art. 38, § 2º, do CPP; art. 103, parágrafo único, do CP; art. 16-A da Lei n. 11.340/2006, todos incluídos pela Lei n. 15.438/2026)."
+      },
+      {
+        "id": "mat-dpp1-044",
+        "number": 44,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Recebido o inquérito relativo a crime de ação pública condicionada praticado no âmbito de violência doméstica e familiar contra a mulher, o juiz deve designar, de ofício, a audiência do art. 16 da Lei Maria da Penha para que a vítima confirme a representação, e o não comparecimento da ofendida equivale à retratação tácita.",
+        "answer": "ERRADO",
+        "page": 72,
+        "comment": "A audiência do art. 16 tem por objetivo confirmar a retratação, e não a representação, e somente será designada se a vítima manifestar expressamente, por escrito ou oralmente e antes do recebimento da denúncia, o desejo de se retratar (art. 16, parágrafo único, incluído pela Lei n. 15.380/2026).\n\nO STF, na ADI n. 7.267, declarou inconstitucionais a designação de ofício da audiência e a interpretação de que a ausência da vítima implica retratação ou renúncia tácita. No mesmo sentido, o STJ fixou o Tema n. 1.167."
+      },
+      {
+        "id": "mat-dpp1-045",
+        "number": 45,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Pedro, inconformado com o fim do relacionamento, enviou mensagens à ex-namorada, Júlia, prometendo causar-lhe mal grave caso ela não reatasse o namoro. O crime foi praticado contra a mulher por razões da condição do sexo feminino. Quanto à ação penal, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "É pública condicionada à representação, no prazo de 6 meses."
+          },
+          {
+            "letter": "B",
+            "text": "É pública condicionada à representação, no prazo de 12 meses, por se tratar de violência doméstica."
+          },
+          {
+            "letter": "C",
+            "text": "É pública incondicionada, por expressa previsão do art. 147, § 2º, do CP."
+          },
+          {
+            "letter": "D",
+            "text": "É privada, mediante queixa da ofendida."
+          },
+          {
+            "letter": "E",
+            "text": "É pública condicionada à requisição do Ministro da Justiça."
+          }
+        ],
+        "answer": "C",
+        "page": 72,
+        "comment": "Após a Lei n. 14.994/2024, a ameaça praticada contra a mulher por razões da condição do sexo feminino (art. 121-A, § 1º, do CP) tem pena aplicada em dobro (art. 147, § 1º) e é de ação penal pública incondicionada (art. 147, § 2º). Nas demais hipóteses, a ameaça continua a depender de representação."
+      },
+      {
+        "id": "mat-dpp1-046",
+        "number": 46,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Promovido o arquivamento do inquérito policial pelo Ministério Público, a vítima que discordar da decisão poderá ajuizar ação penal privada subsidiária da pública no prazo de seis meses, contado da comunicação do arquivamento.",
+        "answer": "ERRADO",
+        "page": 72,
+        "comment": "O arquivamento é manifestação do MP; não há inércia e, portanto, não cabe ação privada subsidiária.\n\nA vítima pode, no prazo de 30 dias do recebimento da comunicação, submeter a matéria à instância de revisão ministerial (art. 28, § 1º, do CPP). Segundo o STF (ADI n. 6.298), o MP submete o arquivamento ao juiz, que pode provocar a revisão em caso de patente ilegalidade ou teratologia."
+      },
+      {
+        "id": "mat-dpp1-047",
+        "number": 47,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Segundo o STJ, a queixa-crime protocolada dentro do prazo decadencial, ainda que perante juízo incompetente, afasta a decadência. O prazo decadencial, contudo, é peremptório e não se suspende, interrompe ou prorroga, nem mesmo em razão da alteração da capitulação jurídica dos fatos.",
+        "answer": "CERTO",
+        "page": 72,
+        "comment": "O exercício tempestivo do direito de queixa, ainda que em juízo incompetente, impede a decadência (STJ, RHC 25.611/RJ).\n\nO prazo decadencial é peremptório, e a mudança na capitulação jurídica não reabre nem prorroga o prazo (STJ, 6ª Turma, AgRg no AREsp 3.080.643/SE, j. 14/4/2026, Info n. 887)."
+      },
+      {
+        "id": "mat-dpp1-048",
+        "number": 48,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Sobre a representação do ofendido nos crimes de ação penal pública condicionada, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Exige termo formal assinado pela vítima, sob pena de nulidade."
+          },
+          {
+            "letter": "B",
+            "text": "O boletim de ocorrência, inclusive eletrônico, registrado dentro do prazo decadencial e com manifestação inequívoca do interesse na apuração, pode valer como representação."
+          },
+          {
+            "letter": "C",
+            "text": "É retratável, em regra, até o recebimento da denúncia."
+          },
+          {
+            "letter": "D",
+            "text": "O prazo para seu exercício conta-se, em regra, da data do fato."
+          },
+          {
+            "letter": "E",
+            "text": "Somente pode ser dirigida à autoridade policial."
+          }
+        ],
+        "answer": "B",
+        "page": 72,
+        "comment": "a) Errada. A representação dispensa formalidades.\n\nb) Certa. STJ, AgRg no HC 1.005.298/SP, Info n. 862 (2025).\n\nc) Errada. Em regra, a retratação é possível até o oferecimento da denúncia (art. 25 do CPP).\n\nd) Errada. Conta-se do dia em que o ofendido vier a saber quem é o autor do crime (art. 38 do CPP).\n\ne) Errada. Pode ser dirigida ao juiz, ao MP ou à autoridade policial (art. 39 do CPP)."
+      },
+      {
+        "id": "mat-dpp1-049",
+        "number": 49,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "Nos crimes contra a honra de servidor público em razão do exercício de suas funções, a legitimidade para a ação penal é concorrente. Todavia, se o servidor optar por oferecer representação ao Ministério Público, ficará preclusa a possibilidade de ajuizar queixa-crime, ainda que discorde do enquadramento legal dado pelo órgão ministerial.",
+        "answer": "CERTO",
+        "page": 73,
+        "comment": "Súmula n. 714 do STF: é concorrente a legitimidade do ofendido, mediante queixa, e a do MP, condicionada à representação do ofendido, para a ação penal por crime contra a honra de servidor público em razão do exercício de suas funções.\n\nFeita a opção pela representação, preclui a via da ação privada, mesmo que o ofendido discorde da capitulação adotada pelo MP (STJ, Corte Especial, j. 4/12/2024, Informativo Edição Extraordinária 24)."
+      },
+      {
+        "id": "mat-dpp1-050",
+        "number": 50,
+        "disciplineId": "mat-direito-processual-penal-1",
+        "discipline": "Direito Processual Penal 1",
+        "bloco": "Bloco III",
+        "topic": "Ação Penal",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "Marcos foi ofendido em rede social por três pessoas, em publicações autônomas, feitas em contextos distintos e sem qualquer ajuste entre elas. Dentro do prazo legal, ajuizou queixa-crime por injúria apenas contra Pedro, um dos ofensores. Nessa situação:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "houve renúncia tácita, que se estende a Pedro, por violação à indivisibilidade da ação penal privada."
+          },
+          {
+            "letter": "B",
+            "text": "o Ministério Público deve aditar a queixa para incluir os demais ofensores."
+          },
+          {
+            "letter": "C",
+            "text": "não houve violação à indivisibilidade, pois não há coautoria ou participação entre os ofensores."
+          },
+          {
+            "letter": "D",
+            "text": "a queixa deve ser rejeitada por falta de justa causa."
+          },
+          {
+            "letter": "E",
+            "text": "o juiz deve declarar a perempção da ação penal."
+          }
+        ],
+        "answer": "C",
+        "page": 73,
+        "comment": "A indivisibilidade (art. 48 do CPP) pressupõe concurso de agentes no mesmo crime. Tratando-se de delitos autônomos, em contextos distintos, a ausência de queixa contra todos os que ofenderam a vítima não configura renúncia tácita (STJ, 5ª Turma, Info n. 826, 2024)."
+      }
+    ]
   }
 ]
