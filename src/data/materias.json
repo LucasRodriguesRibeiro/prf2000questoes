@@ -8260,5 +8260,442 @@
         "comment": "A indivisibilidade (art. 48 do CPP) pressupõe concurso de agentes no mesmo crime. Tratando-se de delitos autônomos, em contextos distintos, a ausência de queixa contra todos os que ofenderam a vítima não configura renúncia tácita (STJ, 5ª Turma, Info n. 826, 2024)."
       }
     ]
+  },
+  {
+    "id": "legislacao-especial-1",
+    "title": "Questões Legislação Especial 1",
+    "subtitle": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+    "description": "Questões comentadas de concursos sobre a Lei n. 5.553/1968: regra geral contra retenção, prazo de 5 dias, ordem judicial, controle de acesso e contravenção penal.",
+    "questions": [
+      {
+        "id": "mat-lesp1-001",
+        "number": 1,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "INSTITUTO AOCP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "Durante procedimento de controle de acesso ao prédio de um tribunal, a servidora Renata, policial judicial, percebe que agentes terceirizados da segurança patrimonial estão retendo documentos de identificação pessoal dos visitantes como forma de controle de entrada. Um cidadão, ao ter sua carteira de identidade retida, questionou Renata sobre a legalidade da conduta dos agentes. De acordo com a Lei n. 5.553/1968, Renata deve responder ao cidadão que",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a retenção temporária de documentos de identidade por agentes de segurança privada é permitida desde que os documentos sejam devolvidos ao final do expediente."
+          },
+          {
+            "letter": "B",
+            "text": "a retenção de documentos pessoais, ainda que para controle de acesso, é vedada por lei, sendo permitida apenas por ordem judicial ou nos casos expressamente regulamentados por decreto executivo."
+          },
+          {
+            "letter": "C",
+            "text": "não há vedação expressa para retenção de documentos, desde que o cidadão consinta livremente e por escrito, especialmente em ambiente controlado, por questões de segurança."
+          },
+          {
+            "letter": "D",
+            "text": "apenas órgãos públicos podem reter documentos de identificação, desde que por prazo inferior a cinco dias, sendo vedada tal prática por empresas privadas."
+          },
+          {
+            "letter": "E",
+            "text": "a legislação proíbe a retenção de documentos pessoais por particulares e entes públicos, exigindo que os dados necessários sejam anotados no ato e o documento devolvido imediatamente ao seu portador."
+          }
+        ],
+        "answer": "E",
+        "page": 20,
+        "comment": "Vamos analisar cada alternativa:\n\na) Errada. Para entrada em prédios, os dados são anotados no ato, e o documento é devolvido imediatamente (art. 2º, § 2º). Não existe retenção até o fim do expediente.\n\nb) Errada. A lei não admite retenção por decreto executivo. Fora do prazo de até 5 dias do art. 2º, caput, a retenção só é possível por ordem judicial (art. 2º, § 1º). No controle de acesso, a devolução é imediata.\n\nc) Errada. A vedação é expressa (art. 1º), e o consentimento do titular não a afasta.\n\nd) Errada. A vedação alcança pessoas físicas e jurídicas, de direito público ou privado (art. 1º). O prazo de até 5 dias não é privilégio de órgãos públicos e não se aplica ao controle de entrada.\n\ne) Certa. Combina o art. 1º (vedação a particulares e entes públicos) com o art. 2º, § 2º (dados anotados no ato e devolução imediata)."
+      },
+      {
+        "id": "mat-lesp1-002",
+        "number": 2,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "De acordo com a Lei n. 5.553/1968 e com o Decreto n. 70.274/1972, julgue o item seguinte.\n\nSuponha que um agente policial tenha retido o documento de identificação de uma pessoa que desejava entrar no local por cuja segurança ele era responsável. Nessa situação, o agente policial deve responder por contravenção penal, ainda que ele tenha agido em cumprimento a ordem de seu superior hierárquico.",
+        "answer": "ERRADO",
+        "page": 20,
+        "comment": "A retenção do documento para entrada no local é indevida, pois os dados devem ser anotados no ato e o documento, devolvido imediatamente (art. 2º, § 2º).\n\nO erro está na autoria. Pelo art. 3º, parágrafo único, quando a infração é praticada por preposto ou agente de pessoa jurídica (inclusive de direito público), responde quem ordenou a retenção. O executor só é o infrator se houver desobedecido ou deixado de observar ordens ou instruções expressas.\n\nComo o agente cumpriu a ordem do superior, quem responde pela contravenção é o superior que a determinou."
+      },
+      {
+        "id": "mat-lesp1-003",
+        "number": 3,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "IBFC",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "O documento de identidade é uma expressão da cidadania. No Brasil, dar ao documento de identidade elevado status jurídico é reconhecer que o ser humano é um agente ativo do País. É, portanto, expressão da dignidade da pessoa humana. Acerca da Lei n. 5.553, de 6 de dezembro de 1968, assinale a alternativa incorreta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Caso a realização de determinado ato demande tempo para se realizar, o documento de identidade deverá ser restituído em, no máximo, cinco dias."
+          },
+          {
+            "letter": "B",
+            "text": "O documento de identidade só poderá ser retido, por prazo superior a cinco dias, com ordem judicial."
+          },
+          {
+            "letter": "C",
+            "text": "A violação às regras da Lei n. 5.553, de 6 de dezembro de 1968, que dispõe sobre a apresentação e o uso de documento, constitui contravenção penal, não crime."
+          },
+          {
+            "letter": "D",
+            "text": "Se, para entrada em prédio público ou particular, for necessária a apresentação de documento público, poderá este ficar retido durante a permanência do interessado no local."
+          }
+        ],
+        "answer": "D",
+        "page": 20,
+        "comment": "A questão pede a alternativa INCORRETA.\n\na) Certa. Quando o ato exige o documento, os dados são extraídos no prazo de até 5 dias, com devolução em seguida (art. 2º, caput).\n\nb) Certa. Além desse prazo, somente por ordem judicial (art. 2º, § 1º).\n\nc) Certa. A retenção indevida é contravenção penal (art. 3º).\n\nd) Errada. Para entrada em órgãos públicos ou particulares, os dados são anotados no ato e o documento é devolvido imediatamente (art. 2º, § 2º). Não pode ficar retido durante a permanência no local."
+      },
+      {
+        "id": "mat-lesp1-004",
+        "number": 4,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "IBADE",
+        "year": 2017,
+        "type": "multipla_escolha",
+        "statement": "De acordo com a Lei n. 5.553/1968, que dispõe acerca da apresentação e uso de documento de identificação criminal, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Quando, para a realização de determinado ato, for exigida a apresentação de documento de identificação, a pessoa que fizer a exigência fará extrair, no prazo de até 10 (dez) dias, os dados que interessarem devolvendo em seguida o documento ao seu exibidor."
+          },
+          {
+            "letter": "B",
+            "text": "O comprovante de naturalização e carteira de identidade de estrangeiro não são considerados documentos de identificação pessoal englobados pela lei."
+          },
+          {
+            "letter": "C",
+            "text": "Quando o documento de identidade for indispensável para a entrada de pessoa em órgãos públicos ou particulares, serão seus dados anotados no ato e devolvido o documento imediatamente ao interessado."
+          },
+          {
+            "letter": "D",
+            "text": "Constitui crime a retenção de qualquer documento de identificação pessoal."
+          },
+          {
+            "letter": "E",
+            "text": "Somente por ordem da autoridade policial ou judiciária poderá ser retido qualquer documento de identificação pessoal."
+          }
+        ],
+        "answer": "C",
+        "page": 21,
+        "comment": "Análise das alternativas:\n\na) Errada. O prazo é de até 5 dias (art. 2º, caput).\n\nb) Errada. Ambos os documentos estão expressamente previstos no art. 1º.\n\nc) Certa. Apresenta a literalidade do que prevê o art. 2º, parágrafo 2º, do diploma legal.\n\nd) Errada. Trata-se de contravenção penal (art. 3º).\n\ne) Errada. Além do prazo legal, só cabe retenção por ordem judicial (art. 2º, § 1º).\n\nObs.: O enunciado fala em “identificação criminal”, mas a Lei n. 5.553/1968 trata de documentos de identificação pessoal (civil). A identificação criminal é regulada pela Lei n. 12.037/2009."
+      },
+      {
+        "id": "mat-lesp1-005",
+        "number": 5,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "FCC",
+        "year": 2017,
+        "type": "multipla_escolha",
+        "statement": "Mediante a ocorrência de uma discussão entre um cidadão e o porteiro de um edifício, esse porteiro solicitou um documento de identificação ao cidadão que lhe enfrentara verbalmente. O cidadão entregou-lhe uma fotocópia autenticada de seu comprovante de quitação com o serviço militar. O porteiro, então, reteve esse documento por 10 dias, quando o cidadão compareceu para buscá-lo.\n\nDe acordo com a Lei n. 5.553/1968, o porteiro realizou ato",
+        "options": [
+          {
+            "letter": "A",
+            "text": "lícito, pois devolveu o documento em período inferior a 12 dias."
+          },
+          {
+            "letter": "B",
+            "text": "lícito, pois trata-se de fotocópia autenticada do documento, que pode ser retido."
+          },
+          {
+            "letter": "C",
+            "text": "lícito, pois trata-se do comprovante de quitação com o serviço militar, que pode ser retido."
+          },
+          {
+            "letter": "D",
+            "text": "ilícito, pois poderia ter retido o documento pelo período de até cinco dias."
+          },
+          {
+            "letter": "E",
+            "text": "ilícito, pois reteve um documento de identificação pessoal apresentado por fotocópia autenticada."
+          }
+        ],
+        "answer": "E",
+        "page": 21,
+        "comment": "Em primeiro lugar, quanto ao prazo, o ato não pode ser lícito, pois a retenção foi injustificada, por prazo superior a 5 dias, e não decorreu de ordem judicial.\n\nQuanto ao fato de o documento ser fotocópia autenticada, pouco importa: a lei oferece tutela a ambas as formas (documento original e fotocópia autenticada).\n\nQuanto ao tipo do documento (comprovante de quitação com o serviço militar), sua retenção também é ilícita, visto que este também é um documento tutelado expressamente pela lei.\n\nNovamente quanto ao prazo, lembre-se de que não havia uma situação excepcional que justificasse a retenção administrativa do documento. Dessa forma, não importa se a retenção tivesse durado apenas 5 dias — continuaria a ser ilícita.\n\nPortanto, a alternativa E está correta: a conduta do porteiro foi ilícita, haja vista que reteve documento pessoal apresentado por fotocópia autenticada."
+      },
+      {
+        "id": "mat-lesp1-006",
+        "number": 6,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "FCC",
+        "year": 2017,
+        "type": "multipla_escolha",
+        "statement": "Denilson é um agente público que trabalha para uma secretaria de governo de um estado, que no exercício de suas funções, em desobediência a instruções expressas de seu superior imediato, reteve a carteira profissional do cidadão que ele atendia, ao qual havia sido solicitado um documento de identificação. Diante dos termos da Lei Federal n. 5.553/1968, Denilson",
+        "options": [
+          {
+            "letter": "A",
+            "text": "não cometeu contravenção penal, pois estava em exercício de suas funções, a bem do serviço público, devendo apenas justificar seu ato diante de seu superior imediato."
+          },
+          {
+            "letter": "B",
+            "text": "não é o responsável pela infração, vez que é preposto de pessoa jurídica."
+          },
+          {
+            "letter": "C",
+            "text": "cometeu uma infração, mas, por ser agente de pessoa jurídica, transfere a responsabilidade de seu ato para seu superior imediato."
+          },
+          {
+            "letter": "D",
+            "text": "cometeu contravenção penal, cuja punição envolve multa e prestação de serviços sociais à comunidade."
+          },
+          {
+            "letter": "E",
+            "text": "cometeu contravenção penal, punível com pena de prisão simples de 1 a 3 meses ou multa."
+          }
+        ],
+        "answer": "E",
+        "page": 21,
+        "comment": "A conduta em questão é contravenção penal, cuja punição é prisão simples de 1 a 3 meses ou multa, nos termos do art. 3º da Lei n. 5.553/1968.\n\nNote também a autoria: Denilson agiu em desobediência a instruções expressas do superior. Por isso, ele próprio é o infrator (art. 3º, parágrafo único), o que afasta as alternativas B e C. A alternativa D erra ao incluir prestação de serviços à comunidade."
+      },
+      {
+        "id": "mat-lesp1-007",
+        "number": 7,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2016,
+        "type": "multipla_escolha",
+        "statement": "Jorge, maior e capaz, pequeno empresário, contratou Lucas como empregado em sua empresa e, sem justo motivo, retém em seu poder, há já mais de cinco dias, o comprovante de quitação de Lucas com o serviço militar.\n\nNessa situação hipotética, de acordo com a Lei n. 5.553/1968, a retenção, sem justo motivo, do comprovante de quitação de serviço militar será enquadrada como",
+        "options": [
+          {
+            "letter": "A",
+            "text": "contravenção penal punível com prisão simples ou multa."
+          },
+          {
+            "letter": "B",
+            "text": "crime punível com reclusão."
+          },
+          {
+            "letter": "C",
+            "text": "crime punível com detenção e multa."
+          },
+          {
+            "letter": "D",
+            "text": "crime punível com multa."
+          },
+          {
+            "letter": "E",
+            "text": "crime punível com detenção."
+          }
+        ],
+        "answer": "A",
+        "page": 22,
+        "comment": "A retenção ilícita de documento de identificação pessoal não é crime, mas sim contravenção penal, punível com pena de prisão simples de 1 a 3 meses ou multa (art. 3º da Lei n. 5.553/1968). Apenas com essa informação já se eliminam as alternativas B, C, D e E."
+      },
+      {
+        "id": "mat-lesp1-008",
+        "number": 8,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "FCC",
+        "year": 2016,
+        "type": "multipla_escolha",
+        "statement": "A Lei n. 5.553/1968, que dispõe sobre a apresentação e uso de documentos de identificação pessoal, estabelece que quando, para realização de determinado ato, for exigida a apresentação de documento de identificação, a pessoa que fizer a exigência fará extrair os dados que interessarem, antes de devolver o documento ao exibidor, em regra, no prazo de até",
+        "options": [
+          {
+            "letter": "A",
+            "text": "quarenta e oito horas."
+          },
+          {
+            "letter": "B",
+            "text": "cinco dias."
+          },
+          {
+            "letter": "C",
+            "text": "dez dias."
+          },
+          {
+            "letter": "D",
+            "text": "trinta dias."
+          },
+          {
+            "letter": "E",
+            "text": "quinze dias."
+          }
+        ],
+        "answer": "B",
+        "page": 22,
+        "comment": "Nos termos do art. 2º, caput, da Lei n. 5.553/1968, o prazo previsto em lei para extrair os dados que interessarem e devolver o documento ao exibidor é de até 5 (cinco) dias."
+      },
+      {
+        "id": "mat-lesp1-009",
+        "number": 9,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "IBFC",
+        "year": 2014,
+        "type": "multipla_escolha",
+        "statement": "Suponha que um escrivão de polícia, no ato de lavratura de um termo circunstanciado de ocorrência, acabe por reter dolosamente o documento de identificação pessoal apresentado pelo autor da conduta delitiva. Nesse caso o escrivão:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Não cometeu infração penal, pois tal conduta não encontra previsão na lei penal."
+          },
+          {
+            "letter": "B",
+            "text": "Cometeu crime de menor potencial ofensivo."
+          },
+          {
+            "letter": "C",
+            "text": "Cometeu uma contravenção penal."
+          },
+          {
+            "letter": "D",
+            "text": "Não cometeu infração penal, mas apenas infração administrativa."
+          }
+        ],
+        "answer": "C",
+        "page": 22,
+        "comment": "Mesmo um escrivão de polícia, ao atuar na lavratura de um TC, não tem o direito de reter o documento de identificação pessoal do autor da infração penal (não há previsão legal para essa retenção de documento).\n\nDessa forma, embora lhe seja lícito solicitar o documento para identificar adequadamente o infrator, tal documento deverá ser devolvido ao final da lavratura do TC — diferentemente do que fez o escrivão na situação hipotética acima.\n\nNão havendo previsão de exceção para a retenção do documento, tal fato configura contravenção penal, nos termos do art. 3º da Lei n. 5.553/1968."
+      },
+      {
+        "id": "mat-lesp1-010",
+        "number": 10,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "UEPA",
+        "year": 2013,
+        "type": "multipla_escolha",
+        "statement": "A Lei n. 5.553, de 1968, resguarda os direitos dos cidadãos quanto à posse de seus documentos pessoais de identificação, os quais são garantias do exercício de direitos. Por força dessa lei:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "é vedada a apreensão de documentos originais, porém é permitida a retenção daqueles apresentados em fotocópias autenticadas, na medida em que estes não possuem valor legal."
+          },
+          {
+            "letter": "B",
+            "text": "a retenção de documentos de identificação pessoal constituirá contravenção penal, mas apenas quando praticada por autoridade pública, sendo um irrelevante penal a conduta quando praticada por particular."
+          },
+          {
+            "letter": "C",
+            "text": "as limitações constantes da lei somente se referem a documentos que contenham a fotografia do titular, pois apenas estes são válidos como documentos de identificação."
+          },
+          {
+            "letter": "D",
+            "text": "nos termos da lei, a autoridade policial deve reter documento que, por mau estado de conservação, torne incerta a veracidade dos dados dele constantes, fazendo instaurar investigação sobre possível crime de uso de documento falso."
+          },
+          {
+            "letter": "E",
+            "text": "é lícito condicionar a entrada de pessoas em prédios públicos à apresentação de documento de identificação, mas o documento deve ser imediatamente restituído após conferência ou anotação dos dados."
+          }
+        ],
+        "answer": "E",
+        "page": 23,
+        "comment": "A solicitação de apresentação de documento de identificação para a entrada do indivíduo em prédios públicos ou particulares é lícita — desde que os dados sejam anotados no ato e o documento seja imediatamente restituído ao interessado (art. 2º, § 2º, da Lei n. 5.553/1968), exatamente como afirma a alternativa E."
+      },
+      {
+        "id": "mat-lesp1-011",
+        "number": 11,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "FUNIVERSA",
+        "year": 2012,
+        "type": "multipla_escolha",
+        "statement": "Acerca da Lei n. 5.553/1968, no que se refere à apresentação e ao uso de documento pessoal, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A nenhuma pessoa física, assim como a nenhuma pessoa jurídica, de direito público ou privado, é lícito reter algum documento de identificação pessoal, exceto se apresentado por fotocópia autenticada ou pública-forma, incluindo comprovante de quitação com o serviço militar, título de eleitor, carteira profissional, certidão de registro de nascimento, certidão de casamento, comprovante de naturalização e carteira de identidade de estrangeiro."
+          },
+          {
+            "letter": "B",
+            "text": "Somente por ordem judicial ou do Ministério Público poderá ser retirado documento de identificação pessoal, exigido em determinado ato, fora do prazo estabelecido para devolução."
+          },
+          {
+            "letter": "C",
+            "text": "Quando, para a realização de determinado ato, for exigida a apresentação de documento de identificação, a pessoa responsável pela exigência fará extrair, no prazo de até cinco dias, os dados que interessarem, devolvendo, em seguida, o documento ao seu exibidor."
+          },
+          {
+            "letter": "D",
+            "text": "Quando o documento de identidade for indispensável para a entrada de pessoa em órgãos públicos ou particulares, serão seus dados anotados no ato e devolvido o documento ao interessado até sua saída do local."
+          },
+          {
+            "letter": "E",
+            "text": "Constitui crime, punível com pena de prisão simples de um a três meses ou com multa, a retenção de qualquer documento a que se refere essa lei."
+          }
+        ],
+        "answer": "C",
+        "page": 23,
+        "comment": "Análise caso a caso:\n\na) Errada. Questão extraída da literalidade do art. 1º; porém, o examinador substituiu o termo “ainda que apresentado por fotocópia autenticada ou pública-forma” pelo termo “exceto”, o que tornou inválida a assertiva.\n\nb) Errada. Apenas por ordem judicial (art. 2º, § 1º). Não há previsão de ordem do Ministério Público.\n\nc) Certa. Literalidade do art. 2º, caput, da Lei n. 5.553/1968.\n\nd) Errada. O examinador alterou a letra da lei: afirmou que a devolução ocorre até a saída do local, quando, na verdade, essa devolução deve ser imediata (art. 2º, § 2º).\n\ne) Errada. A conduta apresentada é contravenção penal, e não crime (art. 3º)."
+      },
+      {
+        "id": "mat-lesp1-012",
+        "number": 12,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "FCC",
+        "year": 2012,
+        "type": "multipla_escolha",
+        "statement": "Josimar pretende entrar em prédio público, em que é indispensável a apresentação de documento de identidade e exibe ao funcionário responsável sua carteira profissional. Nesse caso, o funcionário",
+        "options": [
+          {
+            "letter": "A",
+            "text": "poderá reter o documento, que será devolvido ao interessado no prazo máximo de dez dias."
+          },
+          {
+            "letter": "B",
+            "text": "deverá reter o documento do interessado durante todo o período em que estiver no interior do prédio."
+          },
+          {
+            "letter": "C",
+            "text": "deverá anotar seus dados no ato e devolver imediatamente o documento ao interessado."
+          },
+          {
+            "letter": "D",
+            "text": "só poderia reter o documento se Josimar tivesse apresentado fotocópia autenticada."
+          },
+          {
+            "letter": "E",
+            "text": "poderá reter o documento por até oito dias, se verificar que Josimar ainda não está cadastrado."
+          }
+        ],
+        "answer": "C",
+        "page": 24,
+        "comment": "Nos termos do art. 2º, § 2º, da Lei n. 5.553/1968, quando o documento de identidade for indispensável para a entrada de pessoa em órgãos públicos ou particulares, o funcionário deverá anotar os dados no ato e devolver imediatamente o documento ao interessado."
+      },
+      {
+        "id": "mat-lesp1-013",
+        "number": 13,
+        "disciplineId": "mat-legislacao-especial-1",
+        "discipline": "Legislação Especial 1",
+        "bloco": "Bloco III",
+        "topic": "Lei n. 5.553/1968 — Documentos de Identificação Pessoal",
+        "banca": "CEBRASPE/CESPE",
+        "year": 2011,
+        "type": "certo_errado",
+        "statement": "A nenhuma pessoa física, bem como a nenhuma pessoa jurídica, de direito público ou de direito privado, é lícito reter qualquer documento de identificação pessoal, ainda que apresentado por fotocópia autenticada ou pública-forma, inclusive comprovante de quitação com o serviço militar, título de eleitor, carteira profissional, certidão de registro de nascimento, certidão de casamento, comprovante de naturalização e carteira de identidade de estrangeiro, exceto para a prática de determinado ato em que for exigida a apresentação de documento de identificação, ocasião em que a pessoa que fizer a exigência fará extrair, no prazo de até dez dias, os dados que interessarem, devolvendo, em seguida, o documento ao seu exibidor.",
+        "answer": "ERRADO",
+        "page": 24,
+        "comment": "O examinador misturou o conteúdo do art. 1º com o conteúdo do art. 2º, caput. Até aí, tudo bem. Entretanto, a assertiva torna-se claramente incorreta ao afirmar que a extração de informações com retenção do documento, em caráter excepcional, deve se submeter ao prazo de dez dias, quando, na verdade, esse prazo é de até cinco dias (art. 2º, caput, da Lei n. 5.553/1968)."
+      }
+    ]
   }
 ]
