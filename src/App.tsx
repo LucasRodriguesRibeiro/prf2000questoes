@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, lazy, Suspense } from 'react';
 import {
   BookOpen,
   ClipboardList,
@@ -7,6 +7,7 @@ import {
   Moon,
   Sun,
   Flame,
+  Radar,
 } from 'lucide-react';
 import rawDisciplines from './data/disciplines.json';
 import rawQuestions from './data/questions.json';
@@ -18,6 +19,10 @@ import { QuestionSolver } from './components/QuestionSolver';
 import { SimuladoView } from './components/SimuladoView';
 import { StatsView } from './components/StatsView';
 import { ImageModal } from './components/ImageModal';
+
+const RaioXModule = lazy(() =>
+  import('./raiox/components/RaioXLayout').then((m) => ({ default: m.RaioXModule }))
+);
 
 const disciplines = rawDisciplines as DisciplineSummary[];
 const questions = rawQuestions as Question[];
@@ -127,6 +132,13 @@ export function App() {
       mobileLabel: 'Progresso',
       icon: BarChart3,
       badge: stats.answered > 0 ? `${stats.accuracy}%` : undefined,
+    },
+    {
+      id: 'raiox',
+      label: 'Raio-X Cebraspe',
+      mobileLabel: 'Raio-X',
+      icon: Radar,
+      badge: 'PRO',
     },
   ];
 
@@ -364,6 +376,21 @@ export function App() {
             onReset={resetProgress}
           />
         )}
+
+        {activeTab === 'raiox' && (
+          <Suspense
+            fallback={
+              <div className="py-20 text-center text-sm text-neutral-500">
+                Carregando módulo Raio-X Cebraspe...
+              </div>
+            }
+          >
+            <RaioXModule
+              mainPlatformAnswers={data.answers}
+              mainPlatformQuestions={allPlatformQuestions}
+            />
+          </Suspense>
+        )}
       </main>
 
       {/* Mobile Bottom Navigation Bar — Black & White */}
@@ -371,7 +398,7 @@ export function App() {
         className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t border-neutral-200 bg-white/95 backdrop-blur-md md:hidden dark:border-neutral-800 dark:bg-neutral-950/95"
         aria-label="Navegação principal"
       >
-        <div className="grid h-[62px] grid-cols-4">
+        <div className="grid h-[62px] grid-cols-5">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;

@@ -56,7 +56,7 @@ export interface AnswerRecord {
 }
 
 export type FontSize = 'sm' | 'md' | 'lg';
-export type ActiveTab = 'disciplines' | 'solver' | 'simulado' | 'stats';
+export type ActiveTab = 'disciplines' | 'solver' | 'simulado' | 'stats' | 'raiox';
 
 export type StatusFilter = 'all' | 'unanswered' | 'wrong' | 'correct' | 'bookmarked';
 export type TypeFilter = 'all' | 'certo_errado' | 'multipla_escolha';
