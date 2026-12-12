@@ -83,7 +83,7 @@ export const ExamsManagerView: React.FC<ExamsManagerViewProps> = ({ store }) => 
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <button
-            onClick={store.importOfficialPrf5Exams}
+            onClick={() => store.importOfficialPrf5Exams()}
             disabled={store.processing.active}
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-neutral-900 dark:bg-white text-white dark:text-neutral-950 text-xs font-semibold hover:opacity-90 disabled:opacity-50"
           >

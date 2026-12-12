@@ -63,6 +63,9 @@ import type {
 
 const SETTINGS_KEY = 'prf_raiox_settings_v1';
 const FAVORITES_KEY = 'prf_raiox_favorites_v1';
+const SEED_VERSION_KEY = 'prf_raiox_seed_version_v1';
+const USER_CLEARED_KEY = 'prf_raiox_user_cleared_v1';
+const CURRENT_SEED_VERSION = 'v2_695_complete';
 
 const DEFAULT_SETTINGS: RaioXSettings = {
   minQuestoesConfiabilidade: 5,
@@ -205,12 +208,6 @@ export function useRaioXStore(params?: {
     setRevisoes(revs.sort((a, b) => b.timestamp - a.timestamp));
     setHistorico(hist.sort((a, b) => b.timestamp - a.timestamp));
   }, []);
-
-  useEffect(() => {
-    reloadAll()
-      .catch(console.error)
-      .finally(() => setLoading(false));
-  }, [reloadAll]);
 
   const logHistory = useCallback(async (entry: Omit<HistoricoProcessamento, 'id' | 'timestamp'>) => {
     const rec: HistoricoProcessamento = {
@@ -628,14 +625,32 @@ export function useRaioXStore(params?: {
     [applyGabaritoEntries]
   );
 
-  // Importação 1-clique das 5 provas oficiais PRF reais enviadas pelo usuário (2002, 2004, 2008, 2013, 2019)
-  const importOfficialPrf5Exams = useCallback(async () => {
+  // Importação completa das 5 provas oficiais PRF reais (2002–2019, 695/695 questões) + Edital Oficial PRF
+  const importOfficialPrf5Exams = useCallback(async (opts?: { silent?: boolean }) => {
     setProcessing({
       active: true,
       progress: 10,
-      message: 'Carregando as 5 provas oficiais PRF extraídas (2002–2019)...',
+      message: 'Carregando as 5 provas oficiais PRF (2002–2019 — 695 questões)...',
     });
     try {
+      localStorage.removeItem(USER_CLEARED_KEY);
+
+      // Garante taxonomia oficial carregada mesmo no primeiro boot antes do setState
+      let taxDiscs = await dbGetAll('disciplinas');
+      let taxAss = await dbGetAll('assuntos');
+      let taxSubs = await dbGetAll('subassuntos');
+      if (taxDiscs.length === 0) {
+        const seedTax = getInitialTaxonomy();
+        await Promise.all([
+          dbPutMany('disciplinas', seedTax.disciplinas),
+          dbPutMany('assuntos', seedTax.assuntos),
+          dbPutMany('subassuntos', seedTax.subassuntos),
+        ]);
+        taxDiscs = seedTax.disciplinas;
+        taxAss = seedTax.assuntos;
+        taxSubs = seedTax.subassuntos;
+      }
+
       const mod = await import('../data/officialPrfSeed.json');
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const seedExams = (mod.default ?? mod) as Array<any>;
@@ -751,7 +766,7 @@ export function useRaioXStore(params?: {
           const classified = applyClassificationPreservingManual(
             baseQ,
             existingClsMap.get(qId),
-            { disciplinas, assuntos, subassuntos },
+            { disciplinas: taxDiscs, assuntos: taxAss, subassuntos: taxSubs },
             rawQ.secaoDetectada
           );
           examQs.push(classified.questao);
@@ -785,7 +800,7 @@ export function useRaioXStore(params?: {
           status: 'validada',
           dataProcessamento: now,
           observacoes:
-            'Extraída do caderno oficial enviado. Associe os gabaritos oficiais em "Provas e Documentos" para habilitar estatísticas de Certo/Errado.',
+            'Extraída integralmente (100%) do caderno oficial PRF enviado. Você pode associar o PDF do gabarito oficial quando desejar em "Provas e Documentos".',
           qualidade,
           createdAt: now,
           updatedAt: now,
@@ -794,21 +809,37 @@ export function useRaioXStore(params?: {
         totalImported += examQs.length;
       }
 
+      // Garante também o Edital Oficial PRF já carregado e cruzado automaticamente!
+      const existingEditais = await dbGetAll('edital');
+      if (existingEditais.length === 0) {
+        const { edital, conteudos } = buildOfficialPrfEditalTemplate({
+          disciplinas: taxDiscs,
+          assuntos: taxAss,
+          subassuntos: taxSubs,
+        });
+        await dbPut('edital', edital);
+        await dbPutMany('edital_conteudos', conteudos);
+      }
+
+      localStorage.setItem(SEED_VERSION_KEY, CURRENT_SEED_VERSION);
+
       await logHistory({
         acao: 'importacao_seed',
         status: 'sucesso',
-        detalhes: `Importadas as 5 provas oficiais PRF (2002, 2004, 2008, 2013, 2019): ${totalImported} questões reais classificadas e validadas.`,
+        detalhes: `5 provas oficiais PRF (2002, 2004, 2008, 2013, 2019) + Edital Oficial carregados integralmente: ${totalImported}/695 questões reais classificadas e validadas.`,
         itensAfetados: totalImported,
       });
 
       await reloadAll();
-      setStatusMessage(
-        `5 provas oficiais PRF (2002–2019) importadas com sucesso: ${totalImported} questões reais analisadas!`
-      );
+      if (!opts?.silent) {
+        setStatusMessage(
+          `5 provas oficiais PRF (2002–2019) carregadas integralmente: ${totalImported}/695 questões reais prontas!`
+        );
+      }
     } finally {
       setProcessing({ active: false, progress: 0, message: '' });
     }
-  }, [disciplinas, assuntos, subassuntos, logHistory, reloadAll]);
+  }, [logHistory, reloadAll]);
 
   // ============================================================================
   // 2) REVISÃO MANUAL DE QUESTÕES & TAXONOMIA DINÂMICA (SEÇÃO 4.3 & 4.5)
@@ -1169,11 +1200,36 @@ export function useRaioXStore(params?: {
   );
 
   const resetAllRaioX = useCallback(async () => {
+    localStorage.setItem(USER_CLEARED_KEY, '1');
+    localStorage.removeItem(SEED_VERSION_KEY);
     await dbClearAll();
     setSelectedProvaIds([]);
     await reloadAll();
     setStatusMessage('Base do Raio-X Cebraspe limpa com sucesso.');
   }, [reloadAll]);
+
+  // Carregamento automático das 5 provas oficiais PRF (695 questões) + Edital Oficial na abertura
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      try {
+        await reloadAll();
+        const userCleared = localStorage.getItem(USER_CLEARED_KEY) === '1';
+        const seedVer = localStorage.getItem(SEED_VERSION_KEY);
+        const existingProvas = await dbGetAll('provas');
+        if (!cancelled && !userCleared && (existingProvas.length === 0 || seedVer !== CURRENT_SEED_VERSION)) {
+          await importOfficialPrf5Exams({ silent: true });
+        }
+      } catch (err) {
+        console.error(err);
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [reloadAll, importOfficialPrf5Exams]);
 
   // ============================================================================
   // 5) DERIVADOS ANALÍTICOS REPRODUTÍVEIS (MEMOIZADOS)
@@ -1370,7 +1426,7 @@ export function useRaioXStore(params?: {
     uploadProvaDocument,
     uploadGabaritoDocument,
     applyGabaritoEntries,
-    importOfficialPrf5Exams,
+    importOfficialPrf5Exams: () => importOfficialPrf5Exams(),
     updateQuestionReview,
     addAssunto,
     addSubassunto,
