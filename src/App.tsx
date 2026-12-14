@@ -57,8 +57,6 @@ export function App() {
     clearAnswer,
     toggleBookmark,
     saveNote,
-    toggleRevisionReviewed,
-    markTopicReviewed,
     saveRevisionNote,
     toggleDarkMode,
     setFontSize,
@@ -382,8 +380,6 @@ export function App() {
             revisionReviewed={data.revisionReviewed}
             revisionNotes={data.revisionNotes}
             fontSize={data.fontSize}
-            onToggleReviewed={toggleRevisionReviewed}
-            onMarkTopicReviewed={markTopicReviewed}
             onSaveRevisionNote={saveRevisionNote}
           />
         )}

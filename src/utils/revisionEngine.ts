@@ -10,15 +10,12 @@ export interface RevisionPoint {
   bloco: 'Bloco I' | 'Bloco II' | 'Bloco III';
   topic: string;
   conceptTitle: string;
-  whyYouMissed: string;
+  paragraphs: string[];
+  bulletItems: string[];
+  highlightNote: string | null;
   coreRule: string;
-  watchOut: string | null;
   legalRefs: string[];
-  wrongCount: number;
-  firstWrongAt: number;
   lastWrongAt: number;
-  mastered: boolean;
-  masteredAt?: number;
   reviewedAt?: number;
 }
 
@@ -29,13 +26,9 @@ export interface RevisionTopicGroup {
   bloco: 'Bloco I' | 'Bloco II' | 'Bloco III';
   topic: string;
   points: RevisionPoint[];
-  activeCount: number; // still not mastered
-  masteredCount: number;
-  reviewedCount: number;
-  recurrentCount: number;
   lastWrongAt: number;
   allLegalRefs: string[];
-  consolidatedTakeaways: string[];
+  readingMinutes: number;
 }
 
 export interface RevisionSubjectGroup {
@@ -44,10 +37,8 @@ export interface RevisionSubjectGroup {
   bloco: 'Bloco I' | 'Bloco II' | 'Bloco III';
   topics: RevisionTopicGroup[];
   totalPoints: number;
-  activePoints: number;
-  masteredPoints: number;
-  reviewedPoints: number;
   lastWrongAt: number;
+  readingMinutes: number;
 }
 
 interface GeneralSubject {
@@ -291,60 +282,84 @@ function deriveConceptTitle(q: Question, cleanTheory: string, legalRefs: string[
 }
 
 /**
- * Diagnostica POR QUE o usuário errou (sem mostrar o enunciado nem o formato da questão),
- * contrastando o desvio mental cometido com o conceito que precisa ser fixado.
+ * Quebra um bloco de teoria em parágrafos curtos e escaneáveis (e lista de incisos/itens se houver)
+ * para tornar a leitura leve, fluida e atrativa.
  */
-function buildWhyYouMissed(q: Question, err: ErrorHistoryEntry): string {
-  const wrongSel = (err.lastWrongSelected || '').toUpperCase();
-  const ans = (q.answer || '').toUpperCase();
-  const isNegativeCmd = /\b(EXCETO|INCORRET[AO]|ERRAD[AO]|NÃO\s+integra|NÃO\s+é|NÃO\s+compõe|NÃO\s+possui|inadequadamente|falsa)\b/i.test(
-    q.statement
-  );
+function formatReadableBlocks(
+  cleanTheory: string,
+  highlightNote: string | null
+): { paragraphs: string[]; bulletItems: string[] } {
+  const rawParas = cleanTheory
+    .split(/\n{2,}/)
+    .map((p) => p.replace(/\s+/g, ' ').trim())
+    .filter(Boolean);
 
-  let baseReason = '';
+  const paragraphs: string[] = [];
+  const bulletItems: string[] = [];
 
-  if (q.type === 'certo_errado') {
-    if (wrongSel === 'CERTO' && ans === 'ERRADO') {
-      baseReason =
-        'Você validou como verdadeira uma formulação que continha erro conceitual, inversão de regra ou generalização indevida. Foque exatamente no critério que invalida esse tipo de afirmação.';
-    } else if (wrongSel === 'ERRADO' && ans === 'CERTO') {
-      baseReason =
-        'Você rejeitou uma regra correta como se fosse falsa — geralmente por desconfiar de um detalhe válido ou confundir a regra geral com uma exceção. Fixe o fundamento abaixo para reconhecê-lo com segurança.';
-    } else {
-      baseReason =
-        'Houve insegurança no julgamento deste conceito. Revise a distinção exata abaixo para consolidar a regra.';
-    }
-  } else {
-    const wrongOpt = q.options?.find((o) => o.letter.toUpperCase() === wrongSel);
-    const correctOpt = q.options?.find((o) => o.letter.toUpperCase() === ans);
-
-    if (wrongOpt && correctOpt) {
-      const wShort = truncateClean(wrongOpt.text, 95);
-      const cShort = truncateClean(correctOpt.text, 95);
-
-      if (isNegativeCmd) {
-        baseReason = `Neste ponto de exceção/exclusão, você associou a ideia de «${wShort}», mas o elemento que foge à regra (ou caracteriza a exceção cobrada) é «${cShort}».`;
-      } else if (/^[VF]\s*[–-]/.test(wShort)) {
-        baseReason =
-          'Você inverteu o julgamento de verdadeiro/falso em pelo menos uma das proposições deste tema. Revise cada critério isoladamente abaixo para não cair na inversão.';
-      } else {
-        baseReason = `Você confundiu o conceito ao associar a ideia de «${wShort}», quando o entendimento correto aplicável envolve «${cShort}».`;
+  for (const para of rawParas) {
+    // Detecta enumeração legal de incisos (ex.: "I – ...; II – ...; III – ...")
+    const incisoMatches = para.match(/(?:^|;\s*)[IVXLCDM]{1,4}\s*[–—-]\s+/g);
+    if (incisoMatches && incisoMatches.length >= 2) {
+      const firstIdx = para.search(/[IVXLCDM]{1,4}\s*[–—-]\s+/);
+      if (firstIdx > 0) {
+        const intro = para.slice(0, firstIdx).trim();
+        if (intro) paragraphs.push(intro);
       }
-    } else {
-      baseReason =
-        'Houve confusão entre conceitos próximos dentro deste assunto. Fixe a regra central e o ponto de diferenciação abaixo.';
+      const rest = para.slice(Math.max(0, firstIdx));
+      const parts = rest
+        .split(/(?=(?:^|;\s*)[IVXLCDM]{1,4}\s*[–—-]\s+)/)
+        .map((s) => s.replace(/^;\s*/, '').trim())
+        .filter(Boolean);
+      bulletItems.push(...parts);
+      continue;
     }
+
+    // Se o parágrafo for longo (> 260 chars), divide suavemente em blocos de 2 frases para leitura respirada
+    if (para.length > 260) {
+      const sentences = para
+        .split(/(?<=[.!?])\s+/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+      if (sentences.length >= 3) {
+        let chunk = '';
+        for (const s of sentences) {
+          // Evita repetir a frase que já irá para o destaque lateral
+          if (highlightNote && s === highlightNote && sentences.length >= 3) {
+            if (chunk) {
+              paragraphs.push(chunk.trim());
+              chunk = '';
+            }
+            continue;
+          }
+          if (chunk && (chunk.length + s.length > 240)) {
+            paragraphs.push(chunk.trim());
+            chunk = s;
+          } else {
+            chunk = chunk ? `${chunk} ${s}` : s;
+          }
+        }
+        if (chunk.trim()) paragraphs.push(chunk.trim());
+        continue;
+      }
+    }
+
+    paragraphs.push(para);
   }
 
-  if (err.wrongCount >= 2) {
-    baseReason += ` (Atenção: erro reincidente — ${err.wrongCount}x neste mesmo conceito.)`;
-  }
+  return {
+    paragraphs: paragraphs.length > 0 ? paragraphs : [cleanTheory],
+    bulletItems,
+  };
+}
 
-  return baseReason;
+function estimateReadingMinutes(wordCount: number): number {
+  return Math.max(1, Math.ceil(wordCount / 180));
 }
 
 /**
- * Monta toda a árvore dinâmica de Revisões (Matéria Geral -> Tópicos -> Pontos de Resumo)
+ * Monta toda a árvore dinâmica de Revisões (Matéria Geral -> Tópicos -> Resumos limpos)
  * exclusivamente a partir das questões que o usuário errou (atuais ou históricas).
  */
 export function buildRevisionTree(
@@ -393,15 +408,12 @@ export function buildRevisionTree(
     const rawComment = q.comment || commentsMap[q.id] || '';
     const cleanTheory =
       cleanCommentToTheory(rawComment) ||
-      'Revise a fundamentação teórica e os critérios distintivos deste conceito antes de retomar a prática.';
+      'Revise a fundamentação teórica e os critérios distintivos deste conceito.';
 
     const legalRefs = extractLegalRefs(rawComment);
-    const watchOut = extractWatchOut(cleanTheory);
+    const highlightNote = extractWatchOut(cleanTheory);
     const conceptTitle = deriveConceptTitle(q, cleanTheory, legalRefs);
-    const whyYouMissed = buildWhyYouMissed(q, err);
-
-    const currentAns = answers[qId];
-    const mastered = Boolean(currentAns?.isCorrect ?? err.masteredAfterError);
+    const { paragraphs, bulletItems } = formatReadableBlocks(cleanTheory, highlightNote);
 
     const point: RevisionPoint = {
       questionId: qId,
@@ -410,15 +422,12 @@ export function buildRevisionTree(
       bloco: subject.bloco,
       topic,
       conceptTitle,
-      whyYouMissed,
+      paragraphs,
+      bulletItems,
+      highlightNote,
       coreRule: cleanTheory,
-      watchOut,
       legalRefs,
-      wrongCount: err.wrongCount || 1,
-      firstWrongAt: err.firstWrongAt || Date.now(),
       lastWrongAt: err.lastWrongAt || Date.now(),
-      mastered,
-      masteredAt: err.masteredAt,
       reviewedAt: revisionReviewed[qId],
     };
 
@@ -438,28 +447,15 @@ export function buildRevisionTree(
     const topics: RevisionTopicGroup[] = [];
 
     for (const [topic, points] of topicsMap.entries()) {
-      // Ordena: não superados primeiro, depois reincidentes, depois mais recentes
-      points.sort((a, b) => {
-        if (a.mastered !== b.mastered) return a.mastered ? 1 : -1;
-        if (b.wrongCount !== a.wrongCount) return b.wrongCount - a.wrongCount;
-        return b.lastWrongAt - a.lastWrongAt;
-      });
+      points.sort((a, b) => b.lastWrongAt - a.lastWrongAt);
 
       const legalSet = new Set<string>();
-      const takeaways: string[] = [];
+      let words = 0;
       for (const p of points) {
         for (const ref of p.legalRefs) legalSet.add(ref);
-        // Pega a primeira frase de cada regra para o resumo relâmpago do tópico
-        const firstSentence = p.coreRule.split(/(?<=[.!?])\s+/)[0]?.trim();
-        if (firstSentence && firstSentence.length >= 20) {
-          takeaways.push(firstSentence);
-        }
+        words += p.coreRule.split(/\s+/).length;
       }
 
-      const activeCount = points.filter((p) => !p.mastered).length;
-      const masteredCount = points.length - activeCount;
-      const reviewedCount = points.filter((p) => Boolean(p.reviewedAt)).length;
-      const recurrentCount = points.filter((p) => p.wrongCount >= 2).length;
       const lastWrongAt = Math.max(...points.map((p) => p.lastWrongAt));
 
       topics.push({
@@ -469,24 +465,20 @@ export function buildRevisionTree(
         bloco: subject.bloco,
         topic,
         points,
-        activeCount,
-        masteredCount,
-        reviewedCount,
-        recurrentCount,
         lastWrongAt,
         allLegalRefs: Array.from(legalSet),
-        consolidatedTakeaways: takeaways,
+        readingMinutes: estimateReadingMinutes(words),
       });
     }
 
-    // Ordena tópicos: mais erros ativos primeiro, depois mais recente
-    topics.sort((a, b) => b.activeCount - a.activeCount || b.lastWrongAt - a.lastWrongAt);
+    topics.sort((a, b) => b.lastWrongAt - a.lastWrongAt);
 
     const totalPoints = topics.reduce((s, t) => s + t.points.length, 0);
-    const activePoints = topics.reduce((s, t) => s + t.activeCount, 0);
-    const masteredPoints = topics.reduce((s, t) => s + t.masteredCount, 0);
-    const reviewedPoints = topics.reduce((s, t) => s + t.reviewedCount, 0);
     const lastWrongAt = Math.max(...topics.map((t) => t.lastWrongAt));
+    const totalWords = topics.reduce(
+      (s, t) => s + t.points.reduce((ps, p) => ps + p.coreRule.split(/\s+/).length, 0),
+      0
+    );
 
     result.push({
       subjectId: subject.id,
@@ -494,59 +486,50 @@ export function buildRevisionTree(
       bloco: subject.bloco,
       topics,
       totalPoints,
-      activePoints,
-      masteredPoints,
-      reviewedPoints,
       lastWrongAt,
+      readingMinutes: estimateReadingMinutes(totalWords),
     });
   }
 
-  // Ordena matérias: mais pontos ativos primeiro, depois mais recente
-  result.sort((a, b) => b.activePoints - a.activePoints || b.lastWrongAt - a.lastWrongAt);
+  result.sort((a, b) => b.lastWrongAt - a.lastWrongAt);
 
   return result;
 }
 
 /**
- * Gera uma versão em Markdown limpo do resumo do tópico (para copiar ou salvar como apostila).
+ * Gera uma versão em Markdown limpo do resumo da matéria/tópico (somente texto teórico).
  */
-export function exportTopicSummaryMarkdown(
-  topic: RevisionTopicGroup,
+export function exportRevisionMarkdown(
+  subjectName: string,
+  topics: RevisionTopicGroup[],
   personalNote?: string
 ): string {
-  const lines: string[] = [
-    `# Revisão Direcionada — ${topic.subjectName}`,
-    `## Tópico: ${topic.topic}`,
-    '',
-    `- **Pontos de atenção mapeados:** ${topic.points.length} (${topic.activeCount} em reforço · ${topic.masteredCount} superados)`,
-  ];
+  const lines: string[] = [`# Resumo de Revisão — ${subjectName}`, ''];
 
-  if (topic.allLegalRefs.length > 0) {
-    lines.push(`- **Base Legal / Dispositivos:** ${topic.allLegalRefs.join(' | ')}`);
+  for (const topic of topics) {
+    lines.push(`## ${topic.topic}`, '');
+    topic.points.forEach((p, idx) => {
+      lines.push(`### ${idx + 1}. ${p.conceptTitle}`, '');
+      for (const para of p.paragraphs) {
+        lines.push(para, '');
+      }
+      if (p.bulletItems.length > 0) {
+        for (const item of p.bulletItems) {
+          lines.push(`- ${item}`);
+        }
+        lines.push('');
+      }
+      if (p.highlightNote) {
+        lines.push(`> **Ponto de atenção:** ${p.highlightNote}`, '');
+      }
+      if (p.legalRefs.length > 0) {
+        lines.push(`_Base legal: ${p.legalRefs.join(' · ')}_`, '');
+      }
+    });
   }
 
-  lines.push('', '---', '');
-
-  topic.points.forEach((p, idx) => {
-    const status = p.mastered ? 'Superado' : p.wrongCount >= 2 ? `Reincidente (${p.wrongCount}x)` : 'Em reforço';
-    lines.push(`### ${idx + 1}. ${p.conceptTitle} _[${status}]_`);
-    lines.push('');
-    lines.push(`**Por que houve erro:** ${p.whyYouMissed}`);
-    lines.push('');
-    lines.push(`**O que fixar:** ${p.coreRule}`);
-    if (p.watchOut) {
-      lines.push('');
-      lines.push(`> **Não confundir:** ${p.watchOut}`);
-    }
-    if (p.legalRefs.length > 0) {
-      lines.push('');
-      lines.push(`_Referências:_ ${p.legalRefs.join(' · ')}`);
-    }
-    lines.push('');
-  });
-
   if (personalNote && personalNote.trim()) {
-    lines.push('---', '', '## Minhas Anotações e Mnemônicos', '', personalNote.trim(), '');
+    lines.push('---', '', '## Minhas Anotações', '', personalNote.trim(), '');
   }
 
   return lines.join('\n');
