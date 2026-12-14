@@ -122,20 +122,13 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Quantidade de matérias com resumo desbloqueado para o badge na sidebar
+  // Quantidade total de questões erradas disponíveis para revisão na sidebar
   const revisionBadgeCount = useMemo(() => {
     const wrongIds = new Set<string>(Object.keys(data.errorHistory));
     for (const [qId, rec] of Object.entries(data.answers)) {
       if (rec && !rec.isCorrect) wrongIds.add(qId);
     }
-    if (wrongIds.size === 0) return 0;
-    const topics = new Set<string>();
-    for (const q of allPlatformQuestions) {
-      if (wrongIds.has(q.id)) {
-        topics.add(`${q.disciplineId}::${q.topic}`);
-      }
-    }
-    return topics.size;
+    return wrongIds.size;
   }, [data.errorHistory, data.answers]);
 
   const navItems: Array<{

@@ -1,3 +1,4 @@
+import rawComments from '../data/comments.json';
 import rawTopicSummaries from '../data/topicSummaries.json';
 import type { AnswerRecord, ErrorHistoryEntry, Question } from '../types';
 
@@ -15,7 +16,20 @@ export interface TopicSummaryContent {
   legalBase: string[];
 }
 
+const commentsMap = rawComments as Record<string, string>;
 const topicSummaries = rawTopicSummaries as Record<string, TopicSummaryContent>;
+
+export interface RevisionErrorItem {
+  question: Question;
+  selectedWrong: string;
+  selectedWrongText: string | null;
+  correctAnswerText: string | null;
+  whyYouMissed: string;
+  explanation: string;
+  wrongCount: number;
+  lastWrongAt: number;
+  mastered: boolean;
+}
 
 export interface RevisionTopicGroup {
   topicKey: string; // `${subjectId}::${canonicalTopic}`
@@ -23,6 +37,9 @@ export interface RevisionTopicGroup {
   subjectName: string;
   bloco: 'Bloco I' | 'Bloco II' | 'Bloco III';
   topic: string;
+  errors: RevisionErrorItem[];
+  activeErrorCount: number;
+  masteredErrorCount: number;
   summary: TopicSummaryContent;
   lastWrongAt: number;
   readingMinutes: number;
@@ -33,6 +50,9 @@ export interface RevisionSubjectGroup {
   subjectName: string;
   bloco: 'Bloco I' | 'Bloco II' | 'Bloco III';
   topics: RevisionTopicGroup[];
+  totalErrors: number;
+  activeErrors: number;
+  masteredErrors: number;
   lastWrongAt: number;
   readingMinutes: number;
 }
@@ -141,11 +161,14 @@ function estimateReadingMinutes(wordCount: number): number {
   return Math.max(1, Math.ceil(wordCount / 190));
 }
 
-function getSummaryForTopic(topicKey: string, subjectName: string, topic: string): TopicSummaryContent {
+function getSummaryForTopic(
+  topicKey: string,
+  subjectName: string,
+  topic: string
+): TopicSummaryContent {
   const exact = topicSummaries[topicKey];
   if (exact) return exact;
 
-  // Fallback genérico (para novos tópicos futuros ainda sem resumo dedicado)
   return {
     overview: `Resumo de estudo sobre ${topic} dentro de ${subjectName}. Utilize este espaço para revisar os fundamentos centrais e consolidar seus conceitos-chave.`,
     sections: [
@@ -164,10 +187,43 @@ function getSummaryForTopic(topicKey: string, subjectName: string, topic: string
   };
 }
 
+function buildWhyYouMissed(q: Question, selectedWrong: string, wrongCount: number): string {
+  const sel = (selectedWrong || '').toUpperCase();
+  const ans = (q.answer || '').toUpperCase();
+  const isNegativeCmd =
+    /\b(EXCETO|INCORRET[AO]|ERRAD[AO]|NÃO\s+integra|NÃO\s+é|NÃO\s+compõe|NÃO\s+possui|inadequadamente|falsa)\b/i.test(
+      q.statement
+    );
+
+  let msg = '';
+  if (q.type === 'certo_errado') {
+    if (sel === 'CERTO' && ans === 'ERRADO') {
+      msg =
+        'Você julgou o item como CERTO, mas ele é ERRADO. A afirmação traz um erro conceitual, exceção omitida ou inversão da regra.';
+    } else if (sel === 'ERRADO' && ans === 'CERTO') {
+      msg =
+        'Você julgou o item como ERRADO, mas ele é CERTO. A afirmação reproduz corretamente a regra/entendimento cobrado pela banca.';
+    } else {
+      msg = `Você marcou ${sel || 'uma resposta incorreta'}, mas o gabarito oficial é ${ans}.`;
+    }
+  } else {
+    if (isNegativeCmd) {
+      msg = `Atenção ao comando negativo/de exceção da questão: você marcou a alternativa ${sel}, mas a resposta correta é a alternativa ${ans}.`;
+    } else {
+      msg = `Você marcou a alternativa ${sel}, mas o gabarito correto é a alternativa ${ans}. Veja abaixo o motivo exato do erro e o fundamento da resposta certa.`;
+    }
+  }
+
+  if (wrongCount >= 2) {
+    msg += ` (Você já errou esta questão ${wrongCount} vezes.)`;
+  }
+
+  return msg;
+}
+
 /**
- * Constrói a árvore dinâmica de Revisões (Matéria Geral -> Tópicos)
- * contendo apenas as matérias e tópicos em que houve erro, sempre exibindo
- * o resumo teórico completo e limpo do respectivo assunto.
+ * Constrói a árvore dinâmica de Revisões (Matéria Geral -> Tópicos),
+ * contendo todas as questões erradas com diagnóstico do porquê do erro + resumo teórico do assunto.
  */
 export function buildRevisionTree(
   allQuestions: Question[],
@@ -180,13 +236,20 @@ export function buildRevisionTree(
   }
 
   // Reúne todos os IDs que já foram errados (do errorHistory + qualquer resposta atual errada)
-  const effectiveErrors = new Map<string, number>(); // questionId -> lastWrongAt
+  const effectiveErrors = new Map<string, ErrorHistoryEntry>();
   for (const [qId, entry] of Object.entries(errorHistory)) {
-    effectiveErrors.set(qId, entry.lastWrongAt || Date.now());
+    effectiveErrors.set(qId, entry);
   }
   for (const [qId, rec] of Object.entries(answers)) {
     if (rec && !rec.isCorrect && !effectiveErrors.has(qId)) {
-      effectiveErrors.set(qId, rec.timestamp || Date.now());
+      effectiveErrors.set(qId, {
+        firstWrongAt: rec.timestamp || Date.now(),
+        lastWrongAt: rec.timestamp || Date.now(),
+        wrongCount: 1,
+        lastWrongSelected: rec.selected,
+        wrongSelections: rec.selected ? [rec.selected] : [],
+        masteredAfterError: false,
+      });
     }
   }
 
@@ -194,16 +257,50 @@ export function buildRevisionTree(
     string,
     {
       subject: GeneralSubject;
-      topicsMap: Map<string, { topic: string; lastWrongAt: number }>;
+      topicsMap: Map<string, RevisionErrorItem[]>;
     }
   >();
 
-  for (const [qId, lastWrongAt] of effectiveErrors.entries()) {
+  for (const [qId, err] of effectiveErrors.entries()) {
     const q = questionById.get(qId);
     if (!q) continue;
 
     const subject = normalizeGeneralSubject(q);
     const topic = normalizeCanonicalTopic(q.topic);
+    const currentAns = answers[qId];
+    const mastered = Boolean(currentAns?.isCorrect ?? err.masteredAfterError);
+
+    const selectedWrong = (
+      (!currentAns?.isCorrect && currentAns?.selected) ||
+      err.lastWrongSelected ||
+      ''
+    ).toUpperCase();
+
+    const selectedWrongOpt =
+      q.type === 'multipla_escolha'
+        ? q.options?.find((o) => o.letter.toUpperCase() === selectedWrong)
+        : undefined;
+    const correctOpt =
+      q.type === 'multipla_escolha'
+        ? q.options?.find((o) => o.letter.toUpperCase() === q.answer.toUpperCase())
+        : undefined;
+
+    const rawComment = (q.comment || commentsMap[q.id] || '').trim();
+    const explanation =
+      rawComment ||
+      'Consulte o resumo teórico deste tópico na aba ao lado para reforçar o fundamento desta questão.';
+
+    const item: RevisionErrorItem = {
+      question: q,
+      selectedWrong,
+      selectedWrongText: selectedWrongOpt?.text || null,
+      correctAnswerText: correctOpt?.text || null,
+      whyYouMissed: buildWhyYouMissed(q, selectedWrong, err.wrongCount || 1),
+      explanation,
+      wrongCount: err.wrongCount || 1,
+      lastWrongAt: err.lastWrongAt || Date.now(),
+      mastered,
+    };
 
     let subjEntry = subjectsMap.get(subject.id);
     if (!subjEntry) {
@@ -211,10 +308,9 @@ export function buildRevisionTree(
       subjectsMap.set(subject.id, subjEntry);
     }
 
-    const existingTopic = subjEntry.topicsMap.get(topic);
-    if (!existingTopic || lastWrongAt > existingTopic.lastWrongAt) {
-      subjEntry.topicsMap.set(topic, { topic, lastWrongAt });
-    }
+    const list = subjEntry.topicsMap.get(topic) || [];
+    list.push(item);
+    subjEntry.topicsMap.set(topic, list);
   }
 
   const result: RevisionSubjectGroup[] = [];
@@ -222,10 +318,20 @@ export function buildRevisionTree(
   for (const { subject, topicsMap } of subjectsMap.values()) {
     const topics: RevisionTopicGroup[] = [];
 
-    for (const { topic, lastWrongAt } of topicsMap.values()) {
+    for (const [topic, errors] of topicsMap.entries()) {
+      // Ordena: ainda erradas primeiro, depois reincidentes, depois mais recentes
+      errors.sort((a, b) => {
+        if (a.mastered !== b.mastered) return a.mastered ? 1 : -1;
+        if (b.wrongCount !== a.wrongCount) return b.wrongCount - a.wrongCount;
+        return b.lastWrongAt - a.lastWrongAt;
+      });
+
       const topicKey = `${subject.id}::${topic}`;
       const summary = getSummaryForTopic(topicKey, subject.name, topic);
       const readingMinutes = estimateReadingMinutes(countSummaryWords(summary));
+      const activeErrorCount = errors.filter((e) => !e.mastered).length;
+      const masteredErrorCount = errors.length - activeErrorCount;
+      const lastWrongAt = Math.max(...errors.map((e) => e.lastWrongAt));
 
       topics.push({
         topicKey,
@@ -233,15 +339,20 @@ export function buildRevisionTree(
         subjectName: subject.name,
         bloco: subject.bloco,
         topic,
+        errors,
+        activeErrorCount,
+        masteredErrorCount,
         summary,
         lastWrongAt,
         readingMinutes,
       });
     }
 
-    // Ordena tópicos mais recentemente adicionados primeiro
-    topics.sort((a, b) => b.lastWrongAt - a.lastWrongAt);
+    topics.sort((a, b) => b.activeErrorCount - a.activeErrorCount || b.lastWrongAt - a.lastWrongAt);
 
+    const totalErrors = topics.reduce((s, t) => s + t.errors.length, 0);
+    const activeErrors = topics.reduce((s, t) => s + t.activeErrorCount, 0);
+    const masteredErrors = topics.reduce((s, t) => s + t.masteredErrorCount, 0);
     const lastWrongAt = Math.max(...topics.map((t) => t.lastWrongAt));
     const readingMinutes = topics.reduce((sum, t) => sum + t.readingMinutes, 0);
 
@@ -250,54 +361,76 @@ export function buildRevisionTree(
       subjectName: subject.name,
       bloco: subject.bloco,
       topics,
+      totalErrors,
+      activeErrors,
+      masteredErrors,
       lastWrongAt,
       readingMinutes,
     });
   }
 
-  result.sort((a, b) => b.lastWrongAt - a.lastWrongAt);
+  result.sort((a, b) => b.activeErrors - a.activeErrors || b.lastWrongAt - a.lastWrongAt);
   return result;
 }
 
 /**
- * Exporta o resumo teórico da matéria/tópicos selecionados em Markdown limpo.
+ * Exporta as questões erradas + explicações (ou o resumo teórico) em Markdown limpo.
  */
 export function exportRevisionMarkdown(
   subjectName: string,
   topics: RevisionTopicGroup[],
+  mode: 'errors' | 'summary',
   personalNote?: string
 ): string {
-  const lines: string[] = [`# Resumo de Revisão — ${subjectName}`, ''];
+  const lines: string[] = [
+    mode === 'errors'
+      ? `# Caderno de Erros e Explicações — ${subjectName}`
+      : `# Resumo Teórico — ${subjectName}`,
+    '',
+  ];
 
   for (const t of topics) {
-    lines.push(`## ${t.topic}`, '', t.summary.overview, '');
+    lines.push(`## ${t.topic}`, '');
 
-    if (t.summary.legalBase.length > 0) {
-      lines.push(`**Base Legal:** ${t.summary.legalBase.join(' · ')}`, '');
-    }
-
-    t.summary.sections.forEach((sec, idx) => {
-      lines.push(`### ${idx + 1}. ${sec.title}`, '', sec.body, '');
-      for (const b of sec.bullets) {
-        lines.push(`- ${b}`);
+    if (mode === 'errors') {
+      t.errors.forEach((item, idx) => {
+        const q = item.question;
+        const meta = [q.banca, q.year].filter(Boolean).join(' / ');
+        lines.push(`### Questão ${idx + 1}${meta ? ` (${meta})` : ''}`, '');
+        lines.push(q.statement, '');
+        if (q.type === 'multipla_escolha') {
+          lines.push(
+            `- **Você marcou:** ${item.selectedWrong}${item.selectedWrongText ? ` — ${item.selectedWrongText}` : ''}`
+          );
+          lines.push(
+            `- **Gabarito correto:** ${q.answer}${item.correctAnswerText ? ` — ${item.correctAnswerText}` : ''}`
+          );
+        } else {
+          lines.push(`- **Você marcou:** ${item.selectedWrong} | **Gabarito correto:** ${q.answer}`);
+        }
+        lines.push('', `**Por que você errou:** ${item.whyYouMissed}`, '');
+        lines.push(`**Explicação:** ${item.explanation}`, '');
+      });
+    } else {
+      lines.push(t.summary.overview, '');
+      if (t.summary.legalBase.length > 0) {
+        lines.push(`**Base Legal:** ${t.summary.legalBase.join(' · ')}`, '');
       }
-      lines.push('');
-    });
-
-    if (t.summary.keyPoints.length > 0) {
-      lines.push('#### Pontos-Chave para Memorizar', '');
-      for (const kp of t.summary.keyPoints) {
-        lines.push(`- ${kp}`);
+      t.summary.sections.forEach((sec, idx) => {
+        lines.push(`### ${idx + 1}. ${sec.title}`, '', sec.body, '');
+        for (const b of sec.bullets) lines.push(`- ${b}`);
+        lines.push('');
+      });
+      if (t.summary.keyPoints.length > 0) {
+        lines.push('#### Pontos-Chave para Memorizar', '');
+        for (const kp of t.summary.keyPoints) lines.push(`- ${kp}`);
+        lines.push('');
       }
-      lines.push('');
-    }
-
-    if (t.summary.traps.length > 0) {
-      lines.push('#### Cuidado para Não Confundir', '');
-      for (const trap of t.summary.traps) {
-        lines.push(`> ${trap}`);
+      if (t.summary.traps.length > 0) {
+        lines.push('#### Cuidado para Não Confundir', '');
+        for (const trap of t.summary.traps) lines.push(`> ${trap}`);
+        lines.push('');
       }
-      lines.push('');
     }
   }
 
