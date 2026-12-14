@@ -17,10 +17,13 @@ import type { DisciplineSummary, Question, MateriaDeck, ActiveTab, FilterState }
 import { useStudyStore } from './hooks/useStudyStore';
 import { DisciplinesView, MATERIAS_VIEW_ID } from './components/DisciplinesView';
 import { QuestionSolver } from './components/QuestionSolver';
-import { RevisionsView } from './components/RevisionsView';
 import { SimuladoView } from './components/SimuladoView';
 import { StatsView } from './components/StatsView';
 import { ImageModal } from './components/ImageModal';
+
+const RevisionsView = lazy(() =>
+  import('./components/RevisionsView').then((m) => ({ default: m.RevisionsView }))
+);
 
 const RaioXModule = lazy(() =>
   import('./raiox/components/RaioXLayout').then((m) => ({ default: m.RaioXModule }))
@@ -119,17 +122,20 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Quantidade de pontos de revisão ativos (ou totais históricos) para o badge na sidebar
+  // Quantidade de matérias com resumo desbloqueado para o badge na sidebar
   const revisionBadgeCount = useMemo(() => {
-    let active = 0;
-    let total = 0;
-    for (const [qId, entry] of Object.entries(data.errorHistory)) {
-      total++;
-      const currentAns = data.answers[qId];
-      const isMastered = Boolean(currentAns?.isCorrect ?? entry.masteredAfterError);
-      if (!isMastered) active++;
+    const wrongIds = new Set<string>(Object.keys(data.errorHistory));
+    for (const [qId, rec] of Object.entries(data.answers)) {
+      if (rec && !rec.isCorrect) wrongIds.add(qId);
     }
-    return active > 0 ? active : total;
+    if (wrongIds.size === 0) return 0;
+    const topics = new Set<string>();
+    for (const q of allPlatformQuestions) {
+      if (wrongIds.has(q.id)) {
+        topics.add(`${q.disciplineId}::${q.topic}`);
+      }
+    }
+    return topics.size;
   }, [data.errorHistory, data.answers]);
 
   const navItems: Array<{
@@ -373,15 +379,22 @@ export function App() {
         )}
 
         {activeTab === 'revisions' && (
-          <RevisionsView
-            allQuestions={allPlatformQuestions}
-            answers={data.answers}
-            errorHistory={data.errorHistory}
-            revisionReviewed={data.revisionReviewed}
-            revisionNotes={data.revisionNotes}
-            fontSize={data.fontSize}
-            onSaveRevisionNote={saveRevisionNote}
-          />
+          <Suspense
+            fallback={
+              <div className="py-20 text-center text-sm text-neutral-500">
+                Carregando seus resumos de revisão...
+              </div>
+            }
+          >
+            <RevisionsView
+              allQuestions={allPlatformQuestions}
+              answers={data.answers}
+              errorHistory={data.errorHistory}
+              revisionNotes={data.revisionNotes}
+              fontSize={data.fontSize}
+              onSaveRevisionNote={saveRevisionNote}
+            />
+          </Suspense>
         )}
 
         {activeTab === 'simulado' && (

@@ -11,6 +11,8 @@ import {
   PenLine,
   Search,
   Sparkles,
+  CheckCircle2,
+  ShieldAlert,
 } from 'lucide-react';
 import type { AnswerRecord, ErrorHistoryEntry, FontSize, Question } from '../types';
 import {
@@ -24,32 +26,30 @@ interface RevisionsViewProps {
   allQuestions: Question[];
   answers: Record<string, AnswerRecord>;
   errorHistory: Record<string, ErrorHistoryEntry>;
-  revisionReviewed: Record<string, number>;
   revisionNotes: Record<string, string>;
   fontSize: FontSize;
   onSaveRevisionNote: (key: string, text: string) => void;
 }
 
 const READ_FONT: Record<FontSize, string> = {
-  sm: 'text-[14px] leading-[1.8]',
+  sm: 'text-[14px] leading-[1.78]',
   md: 'text-[15.5px] leading-[1.85]',
   lg: 'text-[17px] leading-[1.9]',
 };
 
 /**
- * Destaca sutilmente artigos de lei, leis e expressões entre aspas dentro do texto corrido
- * para tornar a leitura mais escaneável e agradável aos olhos.
+ * Destaca sutilmente artigos de lei, leis, súmulas e citações entre aspas no corpo do texto.
  */
-function renderStyledText(text: string) {
+function renderRichProse(text: string) {
   const tokenRegex =
-    /(\bArts?\.?\s*\d+[º°]?(?:-[A-Z])?(?:,\s*(?:§\s*\d+[º°]?|parágrafo único|[IVXLCDM]+))?|\bLei\s+(?:Complementar\s+)?n[º°.]?\s*[\d.]+\/\d{2,4}\b|\bSúmula(?:\s+Vinculante)?\s+n?[º°.]?\s*\d+|“[^”]{2,70}”)/gi;
+    /(\bArts?\.?\s*\d+[º°]?(?:-[A-Z])?(?:,\s*(?:§\s*\d+[º°]?|parágrafo único|[IVXLCDM]+))?|\bLei\s+(?:Complementar\s+)?n[º°.]?\s*[\d.]+\/\d{2,4}\b|\bDecreto(?:-Lei)?\s+n[º°.]?\s*[\d.]+\/\d{2,4}\b|\bSúmula(?:\s+Vinculante)?\s+n?[º°.]?\s*\d+|“[^”]{2,70}”)/gi;
 
   const parts = text.split(tokenRegex);
   if (parts.length <= 1) return text;
 
   return parts.map((part, idx) => {
     if (!part) return null;
-    const isLegal = /^(Arts?\.|Lei\s|Súmula)/i.test(part);
+    const isLegal = /^(Arts?\.|Lei\s|Decreto|Súmula)/i.test(part);
     const isQuote = part.startsWith('“') && part.endsWith('”');
 
     if (isLegal) {
@@ -73,23 +73,40 @@ function renderStyledText(text: string) {
   });
 }
 
+/**
+ * Renderiza bullets no formato "Termo-chave: explicação." com o termo em destaque forte.
+ */
+function renderStyledBullet(bullet: string) {
+  const colonIdx = bullet.indexOf(':');
+  if (colonIdx > 1 && colonIdx <= 68) {
+    const label = bullet.slice(0, colonIdx).trim();
+    const rest = bullet.slice(colonIdx + 1).trim();
+    return (
+      <>
+        <strong className="font-extrabold text-neutral-950 dark:text-white">{label}:</strong>{' '}
+        <span>{renderRichProse(rest)}</span>
+      </>
+    );
+  }
+  return renderRichProse(bullet);
+}
+
 export function RevisionsView({
   allQuestions,
   answers,
   errorHistory,
-  revisionReviewed,
   revisionNotes,
   fontSize,
   onSaveRevisionNote,
 }: RevisionsViewProps) {
   const subjects: RevisionSubjectGroup[] = useMemo(
-    () => buildRevisionTree(allQuestions, answers, errorHistory, revisionReviewed),
-    [allQuestions, answers, errorHistory, revisionReviewed]
+    () => buildRevisionTree(allQuestions, answers, errorHistory),
+    [allQuestions, answers, errorHistory]
   );
 
   const [search, setSearch] = useState('');
   const [selectedSubjectId, setSelectedSubjectId] = useState<string | null>(null);
-  const [selectedTopicKey, setSelectedTopicKey] = useState<string>('all'); // 'all' ou topicKey específico
+  const [selectedTopicKey, setSelectedTopicKey] = useState<string>('all');
   const [mobileReading, setMobileReading] = useState(false);
   const [copied, setCopied] = useState(false);
   const [showNoteBox, setShowNoteBox] = useState(false);
@@ -99,24 +116,26 @@ export function RevisionsView({
     if (!q) return subjects;
     return subjects
       .map((s) => {
-        const subjectMatch = s.subjectName.toLowerCase().includes(q);
-        if (subjectMatch) return s;
-        const matchingTopics = s.topics.filter(
-          (t) =>
-            t.topic.toLowerCase().includes(q) ||
-            t.points.some(
-              (p) =>
-                p.conceptTitle.toLowerCase().includes(q) ||
-                p.coreRule.toLowerCase().includes(q)
-            )
-        );
+        if (s.subjectName.toLowerCase().includes(q)) return s;
+        const matchingTopics = s.topics.filter((t) => {
+          const hay = [
+            t.topic,
+            t.summary.overview,
+            ...t.summary.sections.flatMap((sec) => [sec.title, sec.body, ...sec.bullets]),
+            ...t.summary.keyPoints,
+            ...t.summary.traps,
+            ...t.summary.legalBase,
+          ]
+            .join(' ')
+            .toLowerCase();
+          return hay.includes(q);
+        });
         if (matchingTopics.length === 0) return null;
         return { ...s, topics: matchingTopics };
       })
       .filter((x): x is RevisionSubjectGroup => x !== null);
   }, [subjects, search]);
 
-  // Seleciona automaticamente a primeira matéria disponível
   useEffect(() => {
     if (filteredSubjects.length === 0) {
       setSelectedSubjectId(null);
@@ -133,7 +152,6 @@ export function RevisionsView({
     [filteredSubjects, selectedSubjectId]
   );
 
-  // Tópicos visíveis na folha de leitura (todos da matéria ou apenas o tópico selecionado)
   const visibleTopics: RevisionTopicGroup[] = useMemo(() => {
     if (!currentSubject) return [];
     if (selectedTopicKey === 'all') return currentSubject.topics;
@@ -163,7 +181,7 @@ export function RevisionsView({
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleSelectTopicFromSidebar = (subjectId: string, topicKey: string) => {
+  const handleSelectTopic = (subjectId: string, topicKey: string) => {
     setSelectedSubjectId(subjectId);
     setSelectedTopicKey(topicKey);
     setShowNoteBox(false);
@@ -185,7 +203,7 @@ export function RevisionsView({
 
   const handlePrint = () => {
     if (!currentSubject || visibleTopics.length === 0) return;
-    const win = window.open('', '_blank', 'width=860,height=720');
+    const win = window.open('', '_blank', 'width=880,height=740');
     if (!win) return;
 
     const esc = (s: string) =>
@@ -195,35 +213,45 @@ export function RevisionsView({
         .replace(/>/g, '&gt;')
         .replace(/\n/g, '<br/>');
 
-    const bodyHtml = visibleTopics
+    const formatBulletHtml = (b: string) => {
+      const idx = b.indexOf(':');
+      if (idx > 1 && idx <= 68) {
+        return `<strong>${esc(b.slice(0, idx))}:</strong> ${esc(b.slice(idx + 1).trim())}`;
+      }
+      return esc(b);
+    };
+
+    const chaptersHtml = visibleTopics
       .map(
         (t) => `
         <section class="chapter">
           <h2>${esc(t.topic)}</h2>
-          ${t.points
+          <p class="lead">${esc(t.summary.overview)}</p>
+          ${
+            t.summary.legalBase.length
+              ? `<div class="legal">Base legal: ${t.summary.legalBase.map(esc).join(' · ')}</div>`
+              : ''
+          }
+          ${t.summary.sections
             .map(
-              (p, i) => `
-            <article class="block">
-              <h3>${String(i + 1).padStart(2, '0')}. ${esc(p.conceptTitle)}</h3>
-              ${p.paragraphs.map((para) => `<p>${esc(para)}</p>`).join('')}
-              ${
-                p.bulletItems.length
-                  ? `<ul>${p.bulletItems.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>`
-                  : ''
-              }
-              ${
-                p.highlightNote
-                  ? `<blockquote><strong>Atenção:</strong> ${esc(p.highlightNote)}</blockquote>`
-                  : ''
-              }
-              ${
-                p.legalRefs.length
-                  ? `<div class="refs">Base legal: ${p.legalRefs.map(esc).join(' · ')}</div>`
-                  : ''
-              }
-            </article>`
+              (sec, idx) => `
+            <div class="sec">
+              <h3>${String(idx + 1).padStart(2, '0')}. ${esc(sec.title)}</h3>
+              <p>${esc(sec.body)}</p>
+              <ul>${sec.bullets.map((b) => `<li>${formatBulletHtml(b)}</li>`).join('')}</ul>
+            </div>`
             )
             .join('')}
+          ${
+            t.summary.keyPoints.length
+              ? `<div class="box"><h4>Pontos-Chave para Memorizar</h4><ul>${t.summary.keyPoints.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></div>`
+              : ''
+          }
+          ${
+            t.summary.traps.length
+              ? `<div class="trap"><h4>Cuidado para Não Confundir</h4><ul>${t.summary.traps.map((tr) => `<li>${esc(tr)}</li>`).join('')}</ul></div>`
+              : ''
+          }
         </section>`
       )
       .join('');
@@ -234,34 +262,38 @@ export function RevisionsView({
   <meta charset="utf-8"/>
   <title>Resumo — ${esc(currentSubject.subjectName)}</title>
   <style>
-    body { font-family: Georgia, 'Times New Roman', serif; color: #18181b; max-width: 680px; margin: 40px auto; padding: 0 24px; line-height: 1.75; }
+    body { font-family: Georgia, 'Times New Roman', serif; color: #18181b; max-width: 700px; margin: 36px auto; padding: 0 24px; line-height: 1.75; }
     .eyebrow { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #71717a; font-weight: 700; }
-    h1 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 28px; margin: 6px 0 24px; letter-spacing: -0.02em; border-bottom: 2px solid #18181b; padding-bottom: 14px; }
-    .chapter { margin-bottom: 34px; }
-    h2 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 18px; color: #18181b; margin: 0 0 18px; }
-    .block { margin-bottom: 24px; break-inside: avoid; }
-    h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 14.5px; margin: 0 0 8px; color: #09090b; }
+    h1 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 28px; margin: 6px 0 24px; letter-spacing: -0.02em; border-bottom: 2px solid #18181b; padding-bottom: 12px; }
+    .chapter { margin-bottom: 36px; }
+    h2 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 20px; margin: 0 0 10px; }
+    .lead { font-size: 15px; color: #3f3f46; margin: 0 0 14px; }
+    .legal { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11.5px; color: #52525b; margin-bottom: 18px; font-weight: 600; }
+    .sec { margin-bottom: 22px; break-inside: avoid; }
+    h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; margin: 0 0 8px; }
     p { margin: 0 0 10px; font-size: 14.5px; }
     ul { margin: 8px 0 12px 20px; padding: 0; font-size: 14px; }
     li { margin-bottom: 6px; }
-    blockquote { margin: 12px 0; padding: 10px 14px; border-left: 3px solid #18181b; background: #f4f4f5; font-size: 13.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
-    .refs { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11.5px; color: #52525b; margin-top: 8px; }
-    .notes { margin-top: 32px; border-top: 1px solid #d4d4d8; padding-top: 16px; }
-    @media print { body { margin: 12px auto; } }
+    .box, .trap { margin-top: 16px; padding: 14px 16px; border-radius: 10px; break-inside: avoid; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .box { background: #f4f4f5; border-left: 4px solid #18181b; }
+    .trap { background: #fafafa; border: 1px dashed #71717a; }
+    h4 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .notes { margin-top: 28px; border-top: 1px solid #d4d4d8; padding-top: 16px; }
+    @media print { body { margin: 10px auto; } }
   </style>
 </head>
 <body>
-  <div class="eyebrow">Caderno de Revisão · ${esc(currentSubject.bloco)}</div>
+  <div class="eyebrow">Resumo de Revisão · ${esc(currentSubject.bloco)}</div>
   <h1>${esc(currentSubject.subjectName)}</h1>
-  ${bodyHtml}
-  ${activeNote.trim() ? `<div class="notes"><h2>Minhas Anotações</h2><p>${esc(activeNote)}</p></div>` : ''}
+  ${chaptersHtml}
+  ${activeNote.trim() ? `<div class="notes"><h4>Minhas Anotações</h4><p>${esc(activeNote)}</p></div>` : ''}
   <script>window.onload = () => window.print();</script>
 </body>
 </html>`);
     win.document.close();
   };
 
-  // Estado vazio minimalista e elegante
+  // Estado vazio minimalista
   if (subjects.length === 0) {
     return (
       <div className="mx-auto max-w-2xl py-8">
@@ -273,8 +305,9 @@ export function RevisionsView({
             Seus resumos de revisão
           </h1>
           <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
-            Conforme você estudar e errar algum ponto, o resumo daquele assunto aparecerá aqui
-            automaticamente — organizado por matéria e tópico, em texto limpo pronto para leitura.
+            Conforme você estudar as matérias, os assuntos que precisarem de reforço serão
+            adicionados automaticamente aqui — organizados por matéria e prontos para uma leitura
+            rápida e objetiva.
           </p>
         </div>
       </div>
@@ -284,7 +317,7 @@ export function RevisionsView({
   return (
     <div className="mx-auto max-w-6xl">
       <div className="grid gap-6 lg:grid-cols-[270px_minmax(0,1fr)] xl:grid-cols-[290px_minmax(0,1fr)]">
-        {/* COLUNA ESQUERDA: Lista limpa de Matérias */}
+        {/* COLUNA ESQUERDA: Matérias e seus tópicos */}
         <aside
           className={`space-y-3 ${mobileReading ? 'hidden lg:block' : 'block'}`}
           aria-label="Matérias disponíveis para revisão"
@@ -294,7 +327,7 @@ export function RevisionsView({
               Revisões
             </h1>
             <p className="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
-              Escolha uma matéria para ler o resumo
+              Clique em uma matéria para ler o resumo
             </p>
           </div>
 
@@ -342,7 +375,7 @@ export function RevisionsView({
                         }`}
                       >
                         {subj.topics.length}{' '}
-                        {subj.topics.length === 1 ? 'assunto' : 'assuntos'} · ~{subj.readingMinutes}{' '}
+                        {subj.topics.length === 1 ? 'tópico' : 'tópicos'} · ~{subj.readingMinutes}{' '}
                         min
                       </p>
                     </div>
@@ -351,7 +384,7 @@ export function RevisionsView({
                     />
                   </button>
 
-                  {/* Subtópicos da matéria selecionada (quando houver 2+) */}
+                  {/* Subtópicos da matéria selecionada */}
                   {isSelected && subj.topics.length > 1 && (
                     <div className="space-y-0.5 border-t border-neutral-100 p-2 dark:border-neutral-900">
                       <button
@@ -374,7 +407,7 @@ export function RevisionsView({
                           <button
                             key={t.topicKey}
                             type="button"
-                            onClick={() => handleSelectTopicFromSidebar(subj.subjectId, t.topicKey)}
+                            onClick={() => handleSelectTopic(subj.subjectId, t.topicKey)}
                             className={`w-full rounded-lg px-2.5 py-1.5 text-left text-xs font-semibold transition ${
                               topicActive
                                 ? 'bg-neutral-100 font-bold text-black dark:bg-neutral-900 dark:text-white'
@@ -393,10 +426,10 @@ export function RevisionsView({
           </nav>
         </aside>
 
-        {/* COLUNA DIREITA: Folha Editorial de Leitura */}
+        {/* COLUNA DIREITA: Resumo Teórico Editorial do Assunto */}
         <section
           className={`min-w-0 ${mobileReading ? 'block' : 'hidden lg:block'}`}
-          aria-label="Leitura do resumo"
+          aria-label="Resumo do assunto"
         >
           {currentSubject ? (
             <div className="space-y-4">
@@ -410,14 +443,13 @@ export function RevisionsView({
                 Todas as matérias
               </button>
 
-              {/* Página de Leitura — Design Editorial Limpo */}
               <article className="overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xs dark:border-neutral-800 dark:bg-neutral-950">
-                {/* Topo Editorial */}
+                {/* Cabeçalho Editorial da Matéria */}
                 <header className="border-b border-neutral-200 px-6 py-6 dark:border-neutral-800 sm:px-10 sm:py-8">
                   <div className="flex flex-wrap items-start justify-between gap-4">
                     <div>
                       <p className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-neutral-400 dark:text-neutral-500">
-                        Resumo de Revisão · {currentSubject.bloco}
+                        Resumo de Estudo · {currentSubject.bloco}
                       </p>
                       <h2 className="mt-1.5 text-2xl font-black tracking-tight text-neutral-950 dark:text-white sm:text-3xl">
                         {currentSubject.subjectName}
@@ -434,7 +466,6 @@ export function RevisionsView({
                       </div>
                     </div>
 
-                    {/* Ações discretas */}
                     <div className="flex items-center gap-2">
                       <button
                         type="button"
@@ -465,7 +496,7 @@ export function RevisionsView({
                     </div>
                   </div>
 
-                  {/* Pills de tópicos (quando houver mais de 1 tópico na matéria) */}
+                  {/* Pills de tópicos quando houver 2+ na matéria */}
                   {currentSubject.topics.length > 1 && (
                     <div className="mt-5 flex flex-wrap gap-1.5">
                       <button
@@ -500,29 +531,36 @@ export function RevisionsView({
                   )}
                 </header>
 
-                {/* Corpo do Texto — Tipografia Confortável e Atrativa */}
-                <div className="px-6 py-7 sm:px-10 sm:py-9">
-                  <div className="max-w-[68ch] space-y-10">
+                {/* Corpo do Resumo — Leitura Fluida de Apostila */}
+                <div className="px-6 py-7 sm:px-10 sm:py-10">
+                  <div className="max-w-[70ch] space-y-12">
                     {visibleTopics.map((topic, tIdx) => (
                       <section
                         key={topic.topicKey}
                         className={
                           tIdx > 0
-                            ? 'border-t border-neutral-200 pt-9 dark:border-neutral-800'
+                            ? 'border-t-2 border-neutral-200 pt-10 dark:border-neutral-800'
                             : ''
                         }
                       >
-                        {/* Cabeçalho do Tópico */}
-                        <div className="mb-6">
-                          <h3 className="text-lg font-black tracking-tight text-neutral-950 dark:text-white sm:text-xl">
+                        {/* Título do Tópico + Introdução */}
+                        <div className="space-y-3">
+                          <h3 className="text-xl font-black tracking-tight text-neutral-950 dark:text-white sm:text-2xl">
                             {topic.topic}
                           </h3>
-                          {topic.allLegalRefs.length > 0 && (
-                            <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
-                              {topic.allLegalRefs.map((ref) => (
+
+                          <p
+                            className={`font-medium text-neutral-600 dark:text-neutral-300 ${READ_FONT[fontSize]}`}
+                          >
+                            {renderRichProse(topic.summary.overview)}
+                          </p>
+
+                          {topic.summary.legalBase.length > 0 && (
+                            <div className="flex flex-wrap items-center gap-1.5 pt-1">
+                              {topic.summary.legalBase.map((ref) => (
                                 <span
                                   key={ref}
-                                  className="inline-flex items-center gap-1 rounded-md border border-neutral-200 bg-neutral-50 px-2 py-0.5 text-[11px] font-semibold text-neutral-700 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300"
+                                  className="inline-flex items-center gap-1 rounded-lg border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-[11px] font-bold text-neutral-800 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-200"
                                 >
                                   <Scale className="h-3 w-3 opacity-60" />
                                   {ref}
@@ -532,58 +570,82 @@ export function RevisionsView({
                           )}
                         </div>
 
-                        {/* Blocos de leitura do tópico */}
-                        <div className="space-y-8">
-                          {topic.points.map((point, pIdx) => (
-                            <div
-                              key={point.questionId}
-                              className="group relative pl-0 sm:pl-5 sm:before:absolute sm:before:bottom-1 sm:before:left-0 sm:before:top-1 sm:before:w-[2px] sm:before:rounded-full sm:before:bg-neutral-200 dark:sm:before:bg-neutral-800"
-                            >
-                              <h4 className="flex items-baseline gap-2 text-[15px] font-extrabold tracking-tight text-neutral-950 dark:text-white sm:text-base">
-                                <span className="font-mono text-xs font-bold text-neutral-400 dark:text-neutral-500">
-                                  {String(pIdx + 1).padStart(2, '0')}
+                        {/* Seções Temáticas */}
+                        <div className="mt-8 space-y-8">
+                          {topic.summary.sections.map((sec, sIdx) => (
+                            <div key={sIdx} className="space-y-3">
+                              <div className="flex items-baseline gap-2.5">
+                                <span className="font-mono text-xs font-extrabold text-neutral-400 dark:text-neutral-500">
+                                  {String(sIdx + 1).padStart(2, '0')}
                                 </span>
-                                <span>{point.conceptTitle}</span>
-                              </h4>
-
-                              <div
-                                className={`mt-2.5 space-y-3 text-neutral-700 dark:text-neutral-300 ${READ_FONT[fontSize]}`}
-                              >
-                                {point.paragraphs.map((para, i) => (
-                                  <p key={i}>{renderStyledText(para)}</p>
-                                ))}
-
-                                {point.bulletItems.length > 0 && (
-                                  <ul className="space-y-2 rounded-2xl bg-neutral-50 px-5 py-4 dark:bg-neutral-900/70">
-                                    {point.bulletItems.map((item, bi) => (
-                                      <li key={bi} className="flex items-start gap-2.5">
-                                        <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-neutral-900 dark:bg-white" />
-                                        <span>{renderStyledText(item)}</span>
-                                      </li>
-                                    ))}
-                                  </ul>
-                                )}
+                                <h4 className="text-base font-extrabold tracking-tight text-neutral-950 dark:text-white sm:text-lg">
+                                  {sec.title}
+                                </h4>
                               </div>
 
-                              {/* Destaque sutil de ponto de atenção (pull-quote editorial) */}
-                              {point.highlightNote && (
-                                <blockquote className="mt-4 rounded-r-2xl border-l-[3px] border-black bg-neutral-50/90 px-4 py-3 text-xs leading-relaxed text-neutral-800 dark:border-white dark:bg-neutral-900/70 dark:text-neutral-200 sm:text-[13.5px]">
-                                  <span className="mr-1.5 inline-flex items-center gap-1 font-extrabold uppercase tracking-wider text-neutral-950 dark:text-white">
-                                    <Sparkles className="h-3 w-3" />
-                                    Destaque:
-                                  </span>
-                                  {renderStyledText(point.highlightNote)}
-                                </blockquote>
+                              <p
+                                className={`text-neutral-700 dark:text-neutral-300 ${READ_FONT[fontSize]}`}
+                              >
+                                {renderRichProse(sec.body)}
+                              </p>
+
+                              {sec.bullets.length > 0 && (
+                                <ul
+                                  className={`space-y-2.5 rounded-2xl border border-neutral-100 bg-neutral-50/85 px-5 py-4 text-neutral-700 dark:border-neutral-800/80 dark:bg-neutral-900/60 dark:text-neutral-300 ${READ_FONT[fontSize]}`}
+                                >
+                                  {sec.bullets.map((bullet, bIdx) => (
+                                    <li key={bIdx} className="flex items-start gap-2.5">
+                                      <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-black dark:bg-white" />
+                                      <span>{renderStyledBullet(bullet)}</span>
+                                    </li>
+                                  ))}
+                                </ul>
                               )}
                             </div>
                           ))}
                         </div>
+
+                        {/* Pontos-Chave para Memorizar */}
+                        {topic.summary.keyPoints.length > 0 && (
+                          <div className="mt-8 rounded-2xl border-l-4 border-black bg-neutral-100/85 px-5 py-5 dark:border-white dark:bg-neutral-900/90">
+                            <p className="flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-neutral-950 dark:text-white">
+                              <Sparkles className="h-3.5 w-3.5" />
+                              Pontos-Chave para Memorizar
+                            </p>
+                            <ul className="mt-3 space-y-2 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200">
+                              {topic.summary.keyPoints.map((kp, i) => (
+                                <li key={i} className="flex items-start gap-2">
+                                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-neutral-900 dark:text-white" />
+                                  <span>{renderRichProse(kp)}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
+
+                        {/* Cuidado para Não Confundir */}
+                        {topic.summary.traps.length > 0 && (
+                          <div className="mt-5 rounded-2xl border border-dashed border-neutral-300 bg-white px-5 py-4 dark:border-neutral-700 dark:bg-black/40">
+                            <p className="flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-neutral-800 dark:text-neutral-200">
+                              <ShieldAlert className="h-3.5 w-3.5" />
+                              Cuidado para Não Confundir
+                            </p>
+                            <ul className="mt-2.5 space-y-2 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
+                              {topic.summary.traps.map((trap, i) => (
+                                <li key={i} className="flex items-start gap-2">
+                                  <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-neutral-500" />
+                                  <span>{renderRichProse(trap)}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
                       </section>
                     ))}
                   </div>
                 </div>
 
-                {/* Rodapé opcional para anotações pessoais */}
+                {/* Rodapé discreto para anotações próprias */}
                 <footer className="border-t border-neutral-100 bg-neutral-50/60 px-6 py-4 dark:border-neutral-900 dark:bg-black/30 sm:px-10">
                   {!showNoteBox && !activeNote ? (
                     <button
@@ -595,7 +657,7 @@ export function RevisionsView({
                       Adicionar anotação pessoal neste resumo
                     </button>
                   ) : (
-                    <div className="max-w-[68ch] space-y-2">
+                    <div className="max-w-[70ch] space-y-2">
                       <div className="flex items-center justify-between">
                         <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-neutral-600 dark:text-neutral-400">
                           <PenLine className="h-3.5 w-3.5" />
