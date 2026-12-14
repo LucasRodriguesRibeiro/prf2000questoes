@@ -56,7 +56,7 @@ export interface AnswerRecord {
 }
 
 export type FontSize = 'sm' | 'md' | 'lg';
-export type ActiveTab = 'disciplines' | 'solver' | 'simulado' | 'stats' | 'raiox';
+export type ActiveTab = 'disciplines' | 'solver' | 'revisions' | 'simulado' | 'stats' | 'raiox';
 
 export type StatusFilter = 'all' | 'unanswered' | 'wrong' | 'correct' | 'bookmarked';
 export type TypeFilter = 'all' | 'certo_errado' | 'multipla_escolha';
@@ -72,8 +72,21 @@ export interface FilterState {
   shuffled: boolean;
 }
 
+export interface ErrorHistoryEntry {
+  firstWrongAt: number;
+  lastWrongAt: number;
+  wrongCount: number;
+  lastWrongSelected: string;
+  wrongSelections: string[];
+  masteredAfterError?: boolean;
+  masteredAt?: number;
+}
+
 export interface StudyStoreData {
   answers: Record<string, AnswerRecord>;
+  errorHistory: Record<string, ErrorHistoryEntry>;
+  revisionReviewed: Record<string, number>; // questionId -> last reviewed timestamp
+  revisionNotes: Record<string, string>; // topicKey or questionId -> user custom summary note
   bookmarks: string[];
   notes: Record<string, string>;
   dailyLog: Record<string, number>; // YYYY-MM-DD -> count

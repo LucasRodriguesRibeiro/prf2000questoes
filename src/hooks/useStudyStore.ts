@@ -1,16 +1,93 @@
 import { useState, useEffect, useCallback, useMemo } from 'react';
-import type { StudyStoreData, FontSize } from '../types';
+import type { StudyStoreData, FontSize, ErrorHistoryEntry, AnswerRecord } from '../types';
 
 const STORAGE_KEY = 'prf_2mil_questoes_v1';
 
 const DEFAULT_DATA: StudyStoreData = {
   answers: {},
+  errorHistory: {},
+  revisionReviewed: {},
+  revisionNotes: {},
   bookmarks: [],
   notes: {},
   dailyLog: {},
   darkMode: false,
   fontSize: 'md',
 };
+
+function backfillErrorHistory(
+  answers: Record<string, AnswerRecord>,
+  existing?: Record<string, ErrorHistoryEntry>
+): Record<string, ErrorHistoryEntry> {
+  const history: Record<string, ErrorHistoryEntry> =
+    existing && typeof existing === 'object' ? { ...existing } : {};
+
+  for (const [qId, rec] of Object.entries(answers)) {
+    if (!rec) continue;
+    if (!rec.isCorrect) {
+      if (!history[qId]) {
+        history[qId] = {
+          firstWrongAt: rec.timestamp || Date.now(),
+          lastWrongAt: rec.timestamp || Date.now(),
+          wrongCount: 1,
+          lastWrongSelected: rec.selected,
+          wrongSelections: rec.selected ? [rec.selected] : [],
+          masteredAfterError: false,
+        };
+      } else if (history[qId].masteredAfterError) {
+        history[qId] = {
+          ...history[qId],
+          masteredAfterError: false,
+        };
+      }
+    } else if (history[qId] && !history[qId].masteredAfterError) {
+      history[qId] = {
+        ...history[qId],
+        masteredAfterError: true,
+        masteredAt: rec.timestamp || Date.now(),
+      };
+    }
+  }
+  return history;
+}
+
+function updateErrorEntry(
+  history: Record<string, ErrorHistoryEntry>,
+  questionId: string,
+  selected: string,
+  isCorrect: boolean,
+  now: number
+): Record<string, ErrorHistoryEntry> {
+  const prevErr = history[questionId];
+  if (!isCorrect) {
+    const prevSelections = prevErr?.wrongSelections || [];
+    const nextSelections = selected && !prevSelections.includes(selected)
+      ? [...prevSelections, selected]
+      : prevSelections;
+    return {
+      ...history,
+      [questionId]: {
+        firstWrongAt: prevErr?.firstWrongAt || now,
+        lastWrongAt: now,
+        wrongCount: (prevErr?.wrongCount || 0) + 1,
+        lastWrongSelected: selected,
+        wrongSelections: nextSelections,
+        masteredAfterError: false,
+      },
+    };
+  }
+  if (prevErr) {
+    return {
+      ...history,
+      [questionId]: {
+        ...prevErr,
+        masteredAfterError: true,
+        masteredAt: now,
+      },
+    };
+  }
+  return history;
+}
 
 function todayKey(): string {
   const d = new Date();
@@ -30,8 +107,18 @@ function loadInitialData(): StudyStoreData {
       return { ...DEFAULT_DATA, darkMode: !!prefersDark };
     }
     const parsed = JSON.parse(raw);
+    const parsedAnswers = parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {};
     return {
-      answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {},
+      answers: parsedAnswers,
+      errorHistory: backfillErrorHistory(parsedAnswers, parsed.errorHistory),
+      revisionReviewed:
+        parsed.revisionReviewed && typeof parsed.revisionReviewed === 'object'
+          ? parsed.revisionReviewed
+          : {},
+      revisionNotes:
+        parsed.revisionNotes && typeof parsed.revisionNotes === 'object'
+          ? parsed.revisionNotes
+          : {},
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
       notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
       dailyLog: parsed.dailyLog && typeof parsed.dailyLog === 'object' ? parsed.dailyLog : {},
@@ -69,6 +156,7 @@ export function useStudyStore() {
     setData((prev) => {
       const prevRec = prev.answers[questionId];
       const day = todayKey();
+      const now = Date.now();
       return {
         ...prev,
         answers: {
@@ -76,10 +164,11 @@ export function useStudyStore() {
           [questionId]: {
             selected,
             isCorrect,
-            timestamp: Date.now(),
+            timestamp: now,
             attempts: (prevRec?.attempts || 0) + 1,
           },
         },
+        errorHistory: updateErrorEntry(prev.errorHistory, questionId, selected, isCorrect, now),
         dailyLog: {
           ...prev.dailyLog,
           [day]: (prev.dailyLog[day] || 0) + 1,
@@ -93,19 +182,29 @@ export function useStudyStore() {
       if (!entries.length) return;
       setData((prev) => {
         const nextAnswers = { ...prev.answers };
+        let nextErrorHistory = prev.errorHistory;
         const day = todayKey();
+        const now = Date.now();
         for (const e of entries) {
           const prevRec = nextAnswers[e.questionId];
           nextAnswers[e.questionId] = {
             selected: e.selected,
             isCorrect: e.isCorrect,
-            timestamp: Date.now(),
+            timestamp: now,
             attempts: (prevRec?.attempts || 0) + 1,
           };
+          nextErrorHistory = updateErrorEntry(
+            nextErrorHistory,
+            e.questionId,
+            e.selected,
+            e.isCorrect,
+            now
+          );
         }
         return {
           ...prev,
           answers: nextAnswers,
+          errorHistory: nextErrorHistory,
           dailyLog: {
             ...prev.dailyLog,
             [day]: (prev.dailyLog[day] || 0) + entries.length,
@@ -148,6 +247,45 @@ export function useStudyStore() {
     });
   }, []);
 
+  const toggleRevisionReviewed = useCallback((questionId: string) => {
+    setData((prev) => {
+      const next = { ...prev.revisionReviewed };
+      if (next[questionId]) {
+        delete next[questionId];
+      } else {
+        next[questionId] = Date.now();
+      }
+      return { ...prev, revisionReviewed: next };
+    });
+  }, []);
+
+  const markTopicReviewed = useCallback((questionIds: string[], markAsReviewed: boolean) => {
+    setData((prev) => {
+      const next = { ...prev.revisionReviewed };
+      const now = Date.now();
+      for (const id of questionIds) {
+        if (markAsReviewed) {
+          next[id] = now;
+        } else {
+          delete next[id];
+        }
+      }
+      return { ...prev, revisionReviewed: next };
+    });
+  }, []);
+
+  const saveRevisionNote = useCallback((key: string, text: string) => {
+    setData((prev) => {
+      const next = { ...prev.revisionNotes };
+      if (!text.trim()) {
+        delete next[key];
+      } else {
+        next[key] = text;
+      }
+      return { ...prev, revisionNotes: next };
+    });
+  }, []);
+
   const toggleDarkMode = useCallback(() => {
     setData((prev) => ({ ...prev, darkMode: !prev.darkMode }));
   }, []);
@@ -178,13 +316,34 @@ export function useStudyStore() {
     try {
       const parsed = JSON.parse(jsonText);
       if (!parsed || typeof parsed !== 'object') return false;
-      setData((prev) => ({
-        ...prev,
-        answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : prev.answers,
-        bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : prev.bookmarks,
-        notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : prev.notes,
-        dailyLog: parsed.dailyLog && typeof parsed.dailyLog === 'object' ? parsed.dailyLog : prev.dailyLog,
-      }));
+      setData((prev) => {
+        const nextAnswers =
+          parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : prev.answers;
+        return {
+          ...prev,
+          answers: nextAnswers,
+          errorHistory: backfillErrorHistory(
+            nextAnswers,
+            parsed.errorHistory && typeof parsed.errorHistory === 'object'
+              ? parsed.errorHistory
+              : prev.errorHistory
+          ),
+          revisionReviewed:
+            parsed.revisionReviewed && typeof parsed.revisionReviewed === 'object'
+              ? parsed.revisionReviewed
+              : prev.revisionReviewed,
+          revisionNotes:
+            parsed.revisionNotes && typeof parsed.revisionNotes === 'object'
+              ? parsed.revisionNotes
+              : prev.revisionNotes,
+          bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : prev.bookmarks,
+          notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : prev.notes,
+          dailyLog:
+            parsed.dailyLog && typeof parsed.dailyLog === 'object'
+              ? parsed.dailyLog
+              : prev.dailyLog,
+        };
+      });
       return true;
     } catch {
       return false;
@@ -229,6 +388,9 @@ export function useStudyStore() {
     clearAnswer,
     toggleBookmark,
     saveNote,
+    toggleRevisionReviewed,
+    markTopicReviewed,
+    saveRevisionNote,
     toggleDarkMode,
     setFontSize,
     resetProgress,

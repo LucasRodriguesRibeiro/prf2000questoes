@@ -1,6 +1,7 @@
 import { useState, useMemo, lazy, Suspense } from 'react';
 import {
   BookOpen,
+  BookMarked,
   ClipboardList,
   Trophy,
   BarChart3,
@@ -16,6 +17,7 @@ import type { DisciplineSummary, Question, MateriaDeck, ActiveTab, FilterState }
 import { useStudyStore } from './hooks/useStudyStore';
 import { DisciplinesView, MATERIAS_VIEW_ID } from './components/DisciplinesView';
 import { QuestionSolver } from './components/QuestionSolver';
+import { RevisionsView } from './components/RevisionsView';
 import { SimuladoView } from './components/SimuladoView';
 import { StatsView } from './components/StatsView';
 import { ImageModal } from './components/ImageModal';
@@ -55,6 +57,9 @@ export function App() {
     clearAnswer,
     toggleBookmark,
     saveNote,
+    toggleRevisionReviewed,
+    markTopicReviewed,
+    saveRevisionNote,
     toggleDarkMode,
     setFontSize,
     resetProgress,
@@ -116,6 +121,19 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Quantidade de pontos de revisão ativos (ou totais históricos) para o badge na sidebar
+  const revisionBadgeCount = useMemo(() => {
+    let active = 0;
+    let total = 0;
+    for (const [qId, entry] of Object.entries(data.errorHistory)) {
+      total++;
+      const currentAns = data.answers[qId];
+      const isMastered = Boolean(currentAns?.isCorrect ?? entry.masteredAfterError);
+      if (!isMastered) active++;
+    }
+    return active > 0 ? active : total;
+  }, [data.errorHistory, data.answers]);
+
   const navItems: Array<{
     id: ActiveTab;
     label: string;
@@ -125,6 +143,13 @@ export function App() {
   }> = [
     { id: 'disciplines', label: 'Edital & Blocos', mobileLabel: 'Início', icon: BookOpen },
     { id: 'solver', label: 'Resolver Questões', mobileLabel: 'Questões', icon: ClipboardList },
+    {
+      id: 'revisions',
+      label: 'Revisões',
+      mobileLabel: 'Revisões',
+      icon: BookMarked,
+      badge: revisionBadgeCount > 0 ? String(revisionBadgeCount) : undefined,
+    },
     { id: 'simulado', label: 'Modo Simulado', mobileLabel: 'Simulado', icon: Trophy },
     {
       id: 'stats',
@@ -349,6 +374,20 @@ export function App() {
           />
         )}
 
+        {activeTab === 'revisions' && (
+          <RevisionsView
+            allQuestions={allPlatformQuestions}
+            answers={data.answers}
+            errorHistory={data.errorHistory}
+            revisionReviewed={data.revisionReviewed}
+            revisionNotes={data.revisionNotes}
+            fontSize={data.fontSize}
+            onToggleReviewed={toggleRevisionReviewed}
+            onMarkTopicReviewed={markTopicReviewed}
+            onSaveRevisionNote={saveRevisionNote}
+          />
+        )}
+
         {activeTab === 'simulado' && (
           <SimuladoView
             questions={questions}
@@ -398,7 +437,7 @@ export function App() {
         className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t border-neutral-200 bg-white/95 backdrop-blur-md md:hidden dark:border-neutral-800 dark:bg-neutral-950/95"
         aria-label="Navegação principal"
       >
-        <div className="grid h-[62px] grid-cols-5">
+        <div className="grid h-[62px] grid-cols-6">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
@@ -413,17 +452,17 @@ export function App() {
                   setActiveTab(item.id);
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className={`relative flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition ${
+                className={`relative flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold transition ${
                   active
                     ? 'text-black dark:text-white'
                     : 'text-neutral-400 hover:text-neutral-600 dark:text-neutral-500'
                 }`}
               >
                 {active && (
-                  <span className="absolute top-0 h-0.5 w-10 rounded-full bg-black dark:bg-white" />
+                  <span className="absolute top-0 h-0.5 w-8 rounded-full bg-black dark:bg-white" />
                 )}
-                <Icon className="h-5 w-5" />
-                <span>{item.mobileLabel}</span>
+                <Icon className="h-[19px] w-[19px]" />
+                <span className="truncate">{item.mobileLabel}</span>
               </button>
             );
           })}

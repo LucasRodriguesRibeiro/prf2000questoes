@@ -9429,5 +9429,1852 @@
         "page": 22
       }
     ]
+  },
+  {
+    "id": "lp-tipologias-generos-textuais",
+    "title": "Tipologias e Gêneros Textuais",
+    "subtitle": "Interpretação de Texto",
+    "description": "50 questões comentadas sobre Tipologias e Gêneros Textuais (Interpretação de Texto).",
+    "questions": [
+      {
+        "id": "mat-lp-tgt-001",
+        "number": 1,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "baseText": "A humanidade produz 400 milhões de toneladas de plástico por ano, e apenas 10% dele é reaproveitado, até mesmo porque a reciclagem de alguns tipos é econômica ou tecnicamente inviável. Mas pode haver solução.\n\nUma equipe de pesquisadores da Universidade da Califórnia, liderados pela engenheira química e ambiental Kandis Abdul-Aziz, criou um método que transforma o plástico em fertilizante: ele é misturado a palha de milho e se torna um tipo de carvão extremamente poroso, ideal para fertilizar o solo.\n\nPara transformar o plástico em carvão, a equipe utiliza plásticos como o PET, empregado em garrafas, e o isopor, misturados a resíduos de milho – restos de talos, folhas, cascas e espigas. Os pesquisadores aquecem essa mistura em um reator, sem oxigênio, para romper a estrutura molecular original e obter carbono elementar, que dá origem ao carvão. Esse processo de decomposição por altas temperaturas, chamado pirólise, já é frequentemente usado com outros restos agrícolas.\n\nEsse carvão pode aumentar o teor de nutrientes como potássio e nitrogênio no solo, além de melhorar a retenção deles. Mas uma de suas aplicações mais promissoras é o uso dele para diminuir a chamada lixiviação de nitrogênio (remoção ou dissolução desse nutriente pela ação da água sobre o solo) e aumentar o teor de carbono orgânico presente no solo, o que otimizaria sua saúde e o crescimento das plantações.\n\nQuanto aos próximos passos para o desenvolvimento da técnica, a equipe liderada por Kandis Abdul-Aziz está pensando em combinar os plásticos com outros resíduos agrícolas comuns na Califórnia, além da palha de milho. O estado é um dos maiores produtores de frutas cítricas dos Estados Unidos da América, mas a maioria dos resíduos, como cascas, sementes e polpa, é descartada e acaba em aterros sanitários. Além de produzir uma mercadoria valiosa como o carvão, o processo desenvolvido pelos pesquisadores pode fornecer uma alternativa sustentável para elementos que geralmente são considerados lixo.\n\nNova tecnologia transforma plástico em adubo. Revista Superinteressante, 16/2/2023. Internet: <super.abril.com.br> (com adaptações).",
+        "statement": "(CEBRASPE/ASSISTENTE/EMBRAPA/2025) Com relação à tipologia, às ideias e a aspectos linguísticos do texto precedente, julgue os itens a seguir. No texto, há predomínio do tipo textual narrativo, uma vez que é narrado como a equipe de Kandis Abdul-Aziz criou uma metodologia de uso do plástico como fertilizante.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. Não se trata de narração, mas de exposição. Apresentam-se os processos e benefícios da nova tecnologia.",
+        "page": 36
+      },
+      {
+        "id": "mat-lp-tgt-002",
+        "number": 2,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "baseText": "ECONOMIZAR ÁGUA\n\nApesar de parecer muita, devido ao aumento excessivo da população mundial e à poluição que o homem produz, diariamente, a água potável do mundo está cada vez mais escassa. E a falta de água para consumo, principalmente em regiões mais pobres, populosas e áridas do mundo, já é uma realidade preocupante. Segundo a Organização das Nações Unidas (ONU), o Brasil é um país de sorte e vai contra essa tendência mundial.",
+        "statement": "(Q3701561/FGV/EBSERH/ASSISTENTE/2025) A estruturação desse texto, permite classificá-lo como",
+        "options": [
+          {
+            "letter": "A",
+            "text": "narrativo."
+          },
+          {
+            "letter": "B",
+            "text": "dissertativo-argumentativo."
+          },
+          {
+            "letter": "C",
+            "text": "descritivo."
+          },
+          {
+            "letter": "D",
+            "text": "dissertativo-expositivo."
+          },
+          {
+            "letter": "E",
+            "text": "injuntivo."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. O texto tematiza a escassez de água potável no mundo. Nessa tematização, não se busca convencer o leitor por meio de argumentos e lógica. Além disso, não há personagens que sofrem e exercem ações em determinado tempo e espaço. Também não se tem por objetivo mobilizar o leitor a realizar ações. Por fim, o texto não descreve (estaticamente) objetos, seres ou espaços com o objetivo de formar uma imagem na mente do leitor. Logo, estamos diante de um texto dissertativo-expositivo, não de uma narração, de uma argumentação, de uma descrição ou de uma injunção.",
+        "page": 37
+      },
+      {
+        "id": "mat-lp-tgt-003",
+        "number": 3,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(Q3702083/FGV/EBSERH/TÉCNICO/2025) Observe o seguinte texto argumentativo: “Os médicos algumas vezes não respeitam seu horário de trabalho fixado na porta do posto médico. Ontem fui consultar o médico de plantão, mas ele estava ausente!” Nesse caso, a argumentação do emissor utiliza",
+        "options": [
+          {
+            "letter": "A",
+            "text": "uma comparação."
+          },
+          {
+            "letter": "B",
+            "text": "um exemplo."
+          },
+          {
+            "letter": "C",
+            "text": "uma explicação."
+          },
+          {
+            "letter": "D",
+            "text": "um apelo à inteligência."
+          },
+          {
+            "letter": "E",
+            "text": "um apelo à emoção."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Para argumentar, o produtor da mensagem (o emissor) utiliza uma exemplificação, uma ilustração. Não se trata de uma comparação com um caso semelhante, uma explicação (detalhamento sobre causas), um apelo à inteligência (por inferências lógicas) ou um apelo à emoção.",
+        "page": 37
+      },
+      {
+        "id": "mat-lp-tgt-004",
+        "number": 4,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(Q3605331/FGV/TCE/PI/AUDITOR/2025) Leia a frase em discurso direto a seguir.\n\n− Amanhã estarei saindo daqui com minha irmã. Assinale a opção que apresenta essa frase em discurso indireto. (Começando por Ele disse que…)",
+        "options": [
+          {
+            "letter": "A",
+            "text": "amanhã estará saindo de lá com sua irmã."
+          },
+          {
+            "letter": "B",
+            "text": "amanhã estaria saindo de lá com a irmã dele."
+          },
+          {
+            "letter": "C",
+            "text": "amanhã estava saindo de lá com a irmã dele."
+          },
+          {
+            "letter": "D",
+            "text": "no dia seguinte estaria saindo de lá com sua irmã."
+          },
+          {
+            "letter": "E",
+            "text": "no dia seguinte ele estaria saindo de lá com a irmã dele."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. A alternativa correta é a (D), pois reescreve corretamente a frase em discurso indireto, com as devidas adaptações de tempo verbal (“estaria”), de expressão temporal (“no dia seguinte”) e locativa (“de lá”). As demais opções mantêm termos do discurso direto (“amanhã”) ou fazem trocas de pronomes inadequadas.",
+        "page": 37
+      },
+      {
+        "id": "mat-lp-tgt-005",
+        "number": 5,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(Q3742392/FGV/PREF. DE CANAÃ DOS CARAJÁS/PROFESSOR/2025) Num julgamento, o advogado de defesa, referindo-se ao réu, acusado de assassinato, declarou: O acusado, senhores jurados, é um engenheiro famoso, ótimo funcionário da empresa em que trabalha, além de pai de família exemplar, e não deve ser colocado na prisão! A argumentação do advogado se apoia em uma falácia argumentativa, que é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "círculo vicioso."
+          },
+          {
+            "letter": "B",
+            "text": "fuga do assunto."
+          },
+          {
+            "letter": "C",
+            "text": "argumento autoritário."
+          },
+          {
+            "letter": "D",
+            "text": "generalização excessiva."
+          },
+          {
+            "letter": "E",
+            "text": "simplificação exagerada."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A alternativa correta é a (B), pois o advogado recorre a uma falácia por fuga do assunto: defende o réu com base em sua boa reputação e vida pessoal, desviando o foco da acusação de assassinato. As outras falácias não se aplicam diretamente ao raciocínio exposto.",
+        "page": 37
+      },
+      {
+        "id": "mat-lp-tgt-006",
+        "number": 6,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/DPE-RS/TÉCNICO/2024) “Outras experiências dentro e fora do Brasil comprovam a relação entre velocidades menores e menos mortes, mas ainda falta comunicar efetivamente esses dados à população.” O trecho do texto 1 destacado na passagem acima corresponde a uma tese. A alternativa em que um dado estatístico é apresentado como argumento em favor dessa tese é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "“Quanto menor a velocidade, menos lesões, menos lesões graves e menos mortes.”"
+          },
+          {
+            "letter": "B",
+            "text": "“O sucesso da operação, destaca o relatório da UCB, foi verificado no ano seguinte, quando a cidade registrou uma queda de 52% no número de mortes nas duas marginais.”"
+          },
+          {
+            "letter": "C",
+            "text": "“Uma pesquisa de opinião encomendada pela UCB a uma empresa terceirizada revelou que 82% dos entrevistados conhecem alguém que morreu no trânsito.”"
+          },
+          {
+            "letter": "D",
+            "text": "“Quando a questão são limites de velocidade mais baixos, metade concorda que isso evitaria mais óbitos, mas 8 em cada 9 deixaram de citar a redução dos limites como fator importante para essa queda.”"
+          },
+          {
+            "letter": "E",
+            "text": "“Em São Paulo, houve forte resistência em diferentes setores da sociedade logo após a decisão de reduzir a velocidade nas marginais.”"
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. A alternativa (D) traz um dado relativo à tese de que falta comunicar efetivamente os dados à população. A informação de que 8 em cada 9 deixaram de citar a redução dos limites como fator importante para essa queda comprova a tese de que é necessário comunicar os dados à população.",
+        "page": 38
+      },
+      {
+        "id": "mat-lp-tgt-007",
+        "number": 7,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "baseText": "TEXTO 2\n\nCIDADE SÃ, MENTE SÃ?\n\nPor Carlos Leite, Hermano Tavares e Paulo Saldiva\n\nAs cidades surgiram da necessidade de sobrevivência da espécie humana. Em regiões onde o modo de vida de nossos antepassados caçadores/coletores não era possível, tornou-se imperioso obter alimentos por meio de técnicas agropecuárias. O aumento da produção de nutrientes permitiu o crescimento e a fixação da população humana em cidades.\n\n[…]\n\nPorém, junto com as aglomerações vieram o saneamento precário e a proliferação de patógenos que trouxeram consigo o adoecimento. Talvez seja válido dizer que Logos e Páthos caminham de braços dados pelas ruas das cidades mundo afora.\n\n[…]\n\nNesse contexto, a cidade é o resultado de uma complexa interação entre governança, ambientes urbanos físicos, sociais e econômicos, tendo como protagonista a biologia dos seus habitantes. De fato, segmentos populacionais menos privilegiados, que ocupam, em sua maioria, as periferias urbanas, combinam um ambiente mais hostil (moradia precária, mau saneamento, maior exposição à poluição do ar e risco de doenças infecciosas) com mais comorbidades, deficiência nutricional, menor acesso à informação, à educação e, sem dúvida, à saúde em si – não apenas física como também mental. […]\n\nNo Brasil, as doenças mentais são o terceiro maior conjunto de morbidades a pesar na sociedade […]. Um estudo epidemiológico conduzido na região metropolitana de São Paulo mostra que aproximadamente 40% da população urbana preencheu critérios para ao menos um diagnóstico psiquiátrico ao longo da vida […]. Exposição ao ambiente urbano e privação social foram associados como fatores de risco para todas as condições mentais […]\n\nNas favelas, outra questão que se impõe é a da violência urbana. Um estudo epidemiológico sobre o tema mostrou elevada exposição da população a eventos traumáticos (86%), dos quais 11% apresentariam risco para desenvolvimento de um transtorno do estresse pós-traumático (TEPT), sendo que as mulheres teriam um risco três vezes maior do que homens nesse aspecto. Chama atenção no estudo, o fato de que 35% dos casos identificados de TEPT foram desencadeados pela perda inesperada de um ente querido e 40% devido à violência interpessoal.\n\nUm outro estudo de natureza qualitativa soma a esse panorama, já desolador, o elemento da coerção social. Em muitas dessas comunidades, o poder do arbítrio e o uso da violência como instrumento de controle social, funções atribuídas ao Estado, são complementados – quando não completamente substituídos – pelas sociedades dedicadas ao tráfico de drogas e o crime organizado. […] Em uma complementaridade pungente ao relato mais técnico do levantamento epidemiológico, o estudo qualitativo dá voz ao sofrimento principalmente de mães, esposas e cuidadoras em geral […]\n\nContudo, o ambiente urbano desafia a saúde mental para além dos seus aspectos sociais, envolvendo questões físicas e materiais como a poluição ambiental e sonora; o espraiamento das cidades e a necessidade de longos períodos de deslocamento de casa para o trabalho e vice-versa; e, ainda, a progressiva substituição da paisagem natural pela chamada “selva de concreto”. No caso dos longos deslocamentos diários casa-trabalho-casa, eles podem ser agravados quando, por força da baixa remuneração, a população mais vulnerável tem que assumir dois ou mais empregos para garantir uma renda condizente. Isso se traduzirá em mais horas de afastamento do domicílio, da família e dos filhos, com maior sofrimento para mulheres e crianças. Os pequenos, necessitados de uma presença parental mais efetiva, crescerão no ambiente adverso, com pouca supervisão, disso resultando, entre outros problemas, um reduzido aproveitamento escolar, evasão e baixa qualificação – perpetuando assim tal ciclo negativo. A evolução dos transtornos mentais reforça a percepção da relevância do amparo à infância como o meio mais efetivo de prevenção desses males. Metade desses transtornos identificados em adultos tiveram seu início antes dos 15 anos de idade – e a maioria começa antes dos 20 anos. […]\n\n[…]\n\nNesse sentido, os programas do urbanismo social podem ser instrumento poderoso. […] Consagrado em Medellín, […] o urbanismo social é um modelo que pode e deve ganhar maior robustez nas cidades. Ou seja, urge otimizar as valiosas metodologias do urbanismo social para além de seus focos essenciais – urbanização do território, promoção de infraestruturas urbanas, habitação social, equipamentos e serviços públicos, mobilidade etc. […] Sabe-se que não são apenas as intervenções físicas que transformam o território, mas o tecido social de confiança, com articulação comunitária construída na vida coletiva e no exercício cidadão. Não à toa, o sucesso de Medellín em grande parte se deve à promoção, desde o início do processo, dos espaços públicos e dos grandes equipamentos públicos onde a vida comunitária é valorizada.\n\n[…]\n\nMelhorar as condições de vida dos habitantes das favelas de modo integral, considerando sempre os aspectos sociais coletivos que impõem diversos tipos de sofrimentos mentais individuais, e ampliar o direito à cidade é também promover o direito à saúde mental. Assim, reciclando a célebre citação do poeta italiano Juvenal, que no século I já pedia uma mente sã em um corpo são, cabe-nos trabalhar para promover um ambiente são de modo que mentes-corpos periféricos tenham mais condições de saúde.\n\nDisponível em https://piaui.folha.uol.com.br/cidade-sa-mente-sa/",
+        "statement": "(FGV/DPE-RS/TÉCNICO/2024) O texto 2 tem caráter argumentativo. A passagem que melhor sintetiza sua tese central é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "“As cidades surgiram da necessidade de sobrevivência da espécie humana” (1º parágrafo)"
+          },
+          {
+            "letter": "B",
+            "text": "“O aumento da produção de nutrientes permitiu o crescimento e a fixação da população humana em cidades” (1º parágrafo)"
+          },
+          {
+            "letter": "C",
+            "text": "“Os pequenos, necessitados de uma presença parental mais efetiva, crescerão no ambiente adverso, com pouca supervisão, disso resultando, entre outros problemas, um reduzido aproveitamento escolar, evasão e baixa qualificação” (7º parágrafo)"
+          },
+          {
+            "letter": "D",
+            "text": "“Não à toa, o sucesso de Medellín em grande parte se deve à promoção, desde o início do processo, dos espaços públicos e dos grandes equipamentos públicos onde a vida comunitária é valorizada.” (8º parágrafo)"
+          },
+          {
+            "letter": "E",
+            "text": "“Melhorar as condições de vida dos habitantes das favelas de modo integral, considerando sempre os aspectos sociais coletivos que impõem diversos tipos de sofrimentos mentais individuais, e ampliar o direito à cidade é também promover o direito à saúde mental.” (9º parágrafo)"
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. A tese central está adequadamente expressa no trecho destacado em (E). Nele, fala-se sobre a relação entre um ambiente sadio (cidade sã) e a saúde mental da população (mente sã). Nas demais alternativas, não observamos a síntese da tese central, mas subtemas relativos a ela.",
+        "page": 40
+      },
+      {
+        "id": "mat-lp-tgt-008",
+        "number": 8,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TRF1/AJAA/2024) A frase abaixo que apresenta um exemplo de má argumentação, apoiado numa generalização excessiva, é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Esse homem, acusado de furto no supermercado, é pai de cinco filhos e funcionário público da Prefeitura."
+          },
+          {
+            "letter": "B",
+            "text": "A turma visitou a fábrica de sorvetes e Marta voltou gripada, o que mostra irresponsabilidade dos diretores."
+          },
+          {
+            "letter": "C",
+            "text": "Se todos os empregados chegassem na hora, a produção da fábrica seria mais alta e de preço mais baixo."
+          },
+          {
+            "letter": "D",
+            "text": "Como alguns livros ensinam a viver, nada mais justo que ler mais."
+          },
+          {
+            "letter": "E",
+            "text": "Os cariocas não gostam de trabalhar: basta ver a praias cheias de gente em dias úteis."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Em (E), além do estereótipo, observa-se a generalização de que todas as pessoas que estão na praia cheia são cariocas. O argumento, nesse sentido, é duplamente falho. Em (A), (B), (C) e (D), não se observa a generalização excessiva.",
+        "page": 40
+      },
+      {
+        "id": "mat-lp-tgt-009",
+        "number": 9,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TRF1/AJAA/2024) Ao final de uma exposição sobre medicamentos, o conferencista declara: “O melhor de todos os analgésicos é, sem dúvida, o NANDORE, pois foi o único a acabar com a minha dor”. Sobre a argumentação desse segmento, é correto afirmar que os argumentos apresentados:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "se fundamentam em bases científicas;"
+          },
+          {
+            "letter": "B",
+            "text": "são sólidos, já que fundamentados em vivências pessoais;"
+          },
+          {
+            "letter": "C",
+            "text": "procuram universalizar uma experiência individual;"
+          },
+          {
+            "letter": "D",
+            "text": "se apoiam em dados estatísticos;"
+          },
+          {
+            "letter": "E",
+            "text": "carecem de ética."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Nesse argumento, generaliza-se uma experiência individual. O argumento não está sendo fundamentado em bases científicas, não é sólido, não se apoia em dados estatísticos e não carece de ética (no sentido de não violar algum código de conduta/ética).",
+        "page": 41
+      },
+      {
+        "id": "mat-lp-tgt-010",
+        "number": 10,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TRF1/AJAA/2024) A opção abaixo que mostra uma narrativa de sequência linear, sem interrupções, é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "“Dvorak arrastou-se até o alto do morro e olhou a paisagem abaixo – lembrou-se da terra de onde saíra e sentiu saudades. Viu um conjunto de grandes árvores e um monte de pedras”;"
+          },
+          {
+            "letter": "B",
+            "text": "“As águas invadiram o centro da cidade e trouxe preocupações aos moradores que procuraram proteger suas casas. Como já tinham passado por isso em anos passados, procuraram repetir as ações que tinham dado certo. Trancaram as portas com trancas pregadas nas soleiras das portas e nos batentes das janelas, colocaram os animais em lugares mais altos…”;"
+          },
+          {
+            "letter": "C",
+            "text": "“Os charreteiros abriram o desfile, com seus belos cavalos. Em seguida, conforme o hábito da região, estabelecido pelos primeiros habitantes alemães, fundadores da cidade, vieram as mulheres com seus trajes tradicionais e, por fim, os incontáveis grupos profissionais com suas roupas características”;"
+          },
+          {
+            "letter": "D",
+            "text": "“Os primeiros banhistas descobriram o corpo na areia e um deles chamou a polícia, que veio logo a seguir. Examinaram o corpo, mas ninguém foi capaz de identificar a vítima do assassinato”;"
+          },
+          {
+            "letter": "E",
+            "text": "“O freguês habitual do bar se sentou numa cadeira do balcão, pediu um drink e começou a reclamar dos preços do estabelecimento. Esse, aliás, é um hábito muito comum entre clientes habituais, o de reclamar de preços que sempre pagaram. O garçom explicou o que pôde e passou a fazer outra coisa”."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Apenas em (D) não há interrupção no fluxo narrativo. Nas demais alternativas, os trechos iniciados por “lembrou-se”, “como já tinha passado”, “conforme hábito” e “esse, aliás, é um hábito” são interrupções na sequência linear da narrativa (dos eventos narrativos).",
+        "page": 41
+      },
+      {
+        "id": "mat-lp-tgt-011",
+        "number": 11,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TRF1/AJAA/2024) Observe a seguinte frase: “Nem sempre é bom fazer o que todos fazem porque a maioria também pode estar errada”. Essa frase se opõe a um tipo de argumento bastante usado, que é um argumento:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "de autoridade, apoiado em quem demonstra conhecimento em alguma área específica;"
+          },
+          {
+            "letter": "B",
+            "text": "fundamentado na fé e não na lógica da realidade;"
+          },
+          {
+            "letter": "C",
+            "text": "apoiado na predominância das ações realizadas por outros;"
+          },
+          {
+            "letter": "D",
+            "text": "baseado na credibilidade de uma pessoa, por suas ações exemplares;"
+          },
+          {
+            "letter": "E",
+            "text": "apoiado em estatísticas."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. O argumento está apoiado na predominância das ações realizadas pelos outros (no caso, acredita-se que o pensamento majoritário possui valor relativo). Não se trata de um argumento de autoridade, fundamentado na fé, baseado na credibilidade de um indivíduo ou apoiado em estatísticas.",
+        "page": 42
+      },
+      {
+        "id": "mat-lp-tgt-012",
+        "number": 12,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PC-SC/DELEGADO/2024) As frases abaixo mostram marcas do modo argumentativo de organização discursiva; assinale a frase em que a tese defendida é acompanhada de um argumento.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O que prevemos raramente ocorre; o que menos esperamos geralmente acontece."
+          },
+          {
+            "letter": "B",
+            "text": "Os prazeres são relâmpagos; os sofrimentos, séculos."
+          },
+          {
+            "letter": "C",
+            "text": "É tão absurdo apagar o passado como planejar o futuro."
+          },
+          {
+            "letter": "D",
+            "text": "Deixe passar o tempo sem preocupações, como se fazia no mundo maravilhoso do passado."
+          },
+          {
+            "letter": "E",
+            "text": "Todo país tem duas histórias: a real e a oficial."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Por argumento, devemos pensar o seguinte: o que vem à frente da tese justifica a tese? Ou seja, há um “por quê?” na sequência. Em (D), a expressão “como se fazia no mundo maravilhoso do passado” é uma afirmativa que justifica (ou explica, diz o porquê) a tese. Nas outras alternativas, não há o mesmo processo argumentativo (há, por exemplo, apostos, pares associativos etc.).",
+        "page": 42
+      },
+      {
+        "id": "mat-lp-tgt-013",
+        "number": 13,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Os fatos narrativos mostram diferentes marcas de interesse para os leitores segundo o tipo de texto narrativo. Assim, nas opções a seguir, foram indicados vários tipos de romances com o foco de interesse correspondente a cada um deles. Assinale a opção em que essa correspondência está inadequada.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Romance histórico: fatos que são envolvidos num determinado momento histórico, com finalidades didáticas."
+          },
+          {
+            "letter": "B",
+            "text": "Romance policial: fato criminoso que é preciso ser solucionado por algum tipo de investigação."
+          },
+          {
+            "letter": "C",
+            "text": "Romance de aventuras: fatos de grande movimentação, cheios de peripécias, geralmente centralizados em um personagem."
+          },
+          {
+            "letter": "D",
+            "text": "Romance de ficção científica: fatos futuros com envolvimento tecnológico vistos como passados."
+          },
+          {
+            "letter": "E",
+            "text": "Romance psicológico: fatos que envolvem análises de temperamentos ou comportamentos de interesse."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Na alternativa (A), a inadequação está na afirmação de que os fatos históricos são apresentados com finalidades didáticas. A apresentação didática pressupõe a predominância da função referencial, o que não ocorre nesse tipo de romance. Em (D), o “vistos como passados” refere-se à forma como o narrador relata (no passado, com verbos nessa flexão) os eventos e descreve as coisas que, hoje, são futuras.",
+        "page": 42
+      },
+      {
+        "id": "mat-lp-tgt-014",
+        "number": 14,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Leia o seguinte fragmento.\n\n“Na terça-feira, por volta das 14:30h, um aluno de minha turma levantou a mão e perguntou:\n\n− Como se faz para contar uma história?\n\nO professor Leonardo não esperava por isso.\n\n− Que história? Disse ele.\n\n− Não sei: uma história qualquer…\n\n− Bom, justamente, é preciso saber, porque não contamos todas as histórias do mesmo modo. Para começar, veja só: a primeira ideia que surge na cabeça pode referir-se a uma situação ou a um personagem. A história se desenvolverá diferentemente segundo o caso. De fato, na maioria das vezes, encontramos os dois ao mesmo tempo, porque é raro que um vá sem o outro. Em seguida, é preciso dar um nome aos personagens.\n\n[….] O professor Leonardo continuou algum tempo no mesmo tom, esquivando-se de várias respostas, que ele não conhecia.” Sobre a estruturação e a composição desse pequeno fragmento narrativo, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Os diálogos representam uma interrupção da evolução cronológica da narrativa."
+          },
+          {
+            "letter": "B",
+            "text": "A pergunta do professor – Que história? – mostra o não entendimento da pergunta do aluno."
+          },
+          {
+            "letter": "C",
+            "text": "No segmento “De fato, na maioria das vezes, encontramos os dois ao mesmo tempo, porque é raro que um vá sem o outro.” há uma redundância que mostra a estratégia de ganhar tempo."
+          },
+          {
+            "letter": "D",
+            "text": "A afirmação do professor de que “não contamos todas as histórias do mesmo modo” confirma a afirmação final do texto, que fala do desconhecimento do professor."
+          },
+          {
+            "letter": "E",
+            "text": "Os colchetes com pontos em seu interior indicam ao leitor as vacilações do professor nas respostas dadas ao aluno."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Considero que há, de fato, redundância que mostra a estratégia de ganhar tempo. Nas demais alternativas, não considero haver interrupção da evolução cronológica da narrativa, nem entendimento por parte do aluno, indícios de que o trecho “não contamos” denote falta de conhecimento por parte do professor ou de que os colchetes demonstrem vacilações (na verdade, indicam supressão de uma sequência).",
+        "page": 42
+      },
+      {
+        "id": "mat-lp-tgt-015",
+        "number": 15,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Leia o segmento de texto narrativo a seguir.\n\n“O homem voltava para casa pela rua estreita e mal pavimentada, à beira de um regato poluído. A noite estava silenciosa, mas ouviu um pequeno ruído de algo que se mexia na calçada, em meio a alguns papéis. Aproximou-se devagar e viu uma cadelinha com cara de ter sido abandonada, pois aparentava não saber o que fazer. Decidiu ajudá-la e, como estava muito próximo de sua casa, apanhou um pouco da ração dos gatos e ofereceu de bom grado ao animalzinho. Foi o começo de uma vida longa, que só terminou no último mês, quando a enterrou com pompas, no quintal de sua casa, em funeral acompanhado de choro e saudades.” Sobre os componentes textuais desse segmento narrativo, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O início do texto introduz diretamente o leitor na narrativa."
+          },
+          {
+            "letter": "B",
+            "text": "O fato que dá início ao texto narrativo é a volta do homem para casa."
+          },
+          {
+            "letter": "C",
+            "text": "O fato de fechamento da narrativa é o de oferecimento e aceitação do alimento por parte da cadelinha."
+          },
+          {
+            "letter": "D",
+            "text": "A expressão “Foi o começo de uma vida longa” sintetiza um grande número de fatos narrativos."
+          },
+          {
+            "letter": "E",
+            "text": "A expressão “no último mês” data de forma precisa a ocorrência do fato narrado."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. A “vida longa”, de fato, compreende uma série de fatos narrativos. O texto não introduz o leitor diretamente na narração (há logo no início um trecho descritivo); o fato que dá início ao texto é outro; o fechamento da narrativa é diferente; a expressão “no último mês” não data de forma precisa a ocorrência do fato narrado.",
+        "page": 43
+      },
+      {
+        "id": "mat-lp-tgt-016",
+        "number": 16,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Leia o texto a seguir.\n\n“O deputado acordou cedo, pois aquele era um dia importante para ele, visto ser o autor do projeto que ia ser apreciado por uma comissão. Ao chegar à Câmara dirigiu-se imediatamente a seu gabinete e, com a ajuda de auxiliares, passou a comunicar-se com alguns membros da comissão a fim de alertá-los para a importância do projeto. Chegada a hora, dirigiu-se ao local onde ocorreria a discussão e ficou satisfeito ao ver que estavam presentes muitos deputados aliados.” Sobre a estruturação narrativa desse pequeno texto, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O texto é introduzido por um segmento de tipo argumentativo, que leva às ações seguintes."
+          },
+          {
+            "letter": "B",
+            "text": "As ações são narradas com lentidão a fim de criar-se certo suspense e atrair a atenção do leitor."
+          },
+          {
+            "letter": "C",
+            "text": "Os fatos narrativos são interrompidos duas vezes por segmentos descritivos."
+          },
+          {
+            "letter": "D",
+            "text": "A ligação temporal entre os períodos é realizada prioritariamente por conectores temporais."
+          },
+          {
+            "letter": "E",
+            "text": "O fato principal da narrativa não chega a uma conclusão, ainda que haja prenúncios positivos."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. De fato, não há o resultado da votação (mas o deputado crê ser favorável ao seu projeto). O texto não é predominantemente argumentativo, não há suspense, trechos descritivos ou conectores temporais que realizem a ligação temporal.",
+        "page": 44
+      },
+      {
+        "id": "mat-lp-tgt-017",
+        "number": 17,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Leia o fragmento textual a seguir, retirado de um livro teórico sobre argumentação.\n\n“Do ponto de vista político, não é inútil destacar que a argumentação se desenvolveu nos países que garantem e valorizam a autonomia do indivíduo. Mas, apesar de o nascimento e o desenvolvimento da argumentação fazerem supor o respeito à liberdade das pessoas, essa atividade procura de fato negar essa liberdade já que sua finalidade é impor concepções de um emissor a um destinatário”. Esse pensamento sobre a argumentação mostra",
+        "options": [
+          {
+            "letter": "A",
+            "text": "um paradoxo."
+          },
+          {
+            "letter": "B",
+            "text": "uma comparação."
+          },
+          {
+            "letter": "C",
+            "text": "uma oposição."
+          },
+          {
+            "letter": "D",
+            "text": "uma dúvida."
+          },
+          {
+            "letter": "E",
+            "text": "uma explicação."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Há um paradoxo entre a argumentação nascer em democracias e estar vinculada à autonomia do indivíduo e a natureza da argumentação, que busca impor uma perspectiva ao interlocutor.",
+        "page": 44
+      },
+      {
+        "id": "mat-lp-tgt-018",
+        "number": 18,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Nas opções a seguir há uma série de argumentos de caráter político. O problema na argumentação utilizada que está corretamente indicado, é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Esses projetos governamentais são inócuos, pois o ministro que os patrocina é um candidato derrotado à cadeira de deputado estadual. / ataque pessoal e não específico."
+          },
+          {
+            "letter": "B",
+            "text": "Os membros da comissão se alimentaram em plenário e passaram mal após a refeição; certamente havia algo estragado. / falsa relação de causa e efeito."
+          },
+          {
+            "letter": "C",
+            "text": "Ou todos os relatores de comissões são mal escolhidos ou o processo de sua escolha deve ser repensado. / generalização excessiva."
+          },
+          {
+            "letter": "D",
+            "text": "Os partidos políticos passaram a ser formados em torno de interesses e não em torno de ideologias. / falsa analogia."
+          },
+          {
+            "letter": "E",
+            "text": "Como os governos estaduais não conseguem ampliar a rede escolar, nada mais justo que entregar essa responsabilidade ao governo federal. / ‘ou um ou outro’."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. De fato, o problema apontado em (A) está corretamente indicado. Ataca-se o “patrocinador” do projeto, não o conteúdo do projeto. Ademais, a derrota na eleição desse “patrocinador” não é específica em relação ao projeto. Em (C), não há uma generalização direcionada a alguma verdade absoluta. Na verdade, ocorre apenas para excluir uma opção ou outra, e esse contraste que leva a uma exclusão é o centro da argumentação.",
+        "page": 44
+      },
+      {
+        "id": "mat-lp-tgt-019",
+        "number": 19,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Leia os fragmentos narrativos a seguir, retirados do romance O Cortiço.\n\nTexto I – Tanto assim que, um ano depois da aquisição da crioula, indo em hasta pública algumas braças de terra situadas ao fundo da taverna, arrematou-as logo e tratou, sem perda de tempo, de construir três casinhas de porta e janela.\n\nTexto II – Nisto, roncou no espaço a trovoada. O vento do norte zuniu mais estridente e um grande pé-d’água desabou cerrado. Sobre esse fragmento, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "No texto I, as ações se mostram em sucessão cronológica contínua e, no texto II, essa sucessão é descontínua, pois sofre interrupção."
+          },
+          {
+            "letter": "B",
+            "text": "No texto I, o narrador é personagem e, no texto II, o narrador é externo, de tipo onisciente."
+          },
+          {
+            "letter": "C",
+            "text": "No texto I, os fatos são apresentados em forma de ações e, no texto II, são mostrados como acontecimentos."
+          },
+          {
+            "letter": "D",
+            "text": "Toda a sucessão de fatos dos textos I e II é veiculada no pretérito perfeito do indicativo."
+          },
+          {
+            "letter": "E",
+            "text": "A sucessão temporal dos fatos no texto II é estabelecida por marcas explícitas e implícitas."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Faço a mesma distinção proposta na alternativa (C): em I, temos ações; em II, acontecimentos. A distinção entre os dois envolve a presença ou a ausência de agentes. Nas outras alternativas, os erros são estes: a sucessão não é descontínua; em II, o narrador não é onisciente; a sucessão de fatos também se dá por uma sequência lógica de eventos (trovejar, ventar e chover).",
+        "page": 45
+      },
+      {
+        "id": "mat-lp-tgt-020",
+        "number": 20,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Um candidato a deputado, em campanha, instado a dizer o que pensava da legalização do aborto, declarou o seguinte:\n\n“Como evangélico, não posso ser a favor da legalização do aborto; além do mais, a Constituição já documenta os casos em que o aborto é permitido. Assim, acho que antes de discutir esse tema, gostaria de propor a discussão de outros tópicos muito mais urgentes.” Em termos argumentativos, o candidato utilizou-se de uma estratégia argumentativa, que é",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a fuga do assunto, evitando discutir um tema altamente polêmico, e, assim, perder votos."
+          },
+          {
+            "letter": "B",
+            "text": "o apelo para a autoridade, citando a Constituição como defesa de seu posicionamento."
+          },
+          {
+            "letter": "C",
+            "text": "a citação de princípios religiosos, evitando, assim, um argumento de base individual."
+          },
+          {
+            "letter": "D",
+            "text": "a simplificação exagerada do tema, como se ele já tivesse sido amplamente discutido e reduzido a um só ponto, já registrado na Constituição."
+          },
+          {
+            "letter": "E",
+            "text": "a desvalorização da discussão proposta, citando outros temas mais importantes que a legalização do aborto."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. O comando da questão fala sobre “o que o candidato pensava da legalização do aborto”. Na declaração, ele não utilizou argumentos para defender seu ponto de vista (o de que não pode ser a favor da legalização do aborto). As declarações versam sobre tópicos correlatos e, ao final, há a fuga completa da temática.",
+        "page": 45
+      },
+      {
+        "id": "mat-lp-tgt-021",
+        "number": 21,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Nos textos narrativos, são bastante comuns as intervenções do narrador, como ocorre em todos os fragmentos textuais a seguir. Assinale a opção que apresenta o tipo de intervenção que está inadequadamente identificado.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Possa você, amável leitor, nunca experimentar o que eu experimentei nesse momento. / interpelação direta ao leitor."
+          },
+          {
+            "letter": "B",
+            "text": "‘Eu dormi’, gritava ela, acordada em sobressalto por um desses movimentos noturnos que nos fazem despertar quando marcamos o despertador para bem cedo. / referência a algo que é supostamente conhecido."
+          },
+          {
+            "letter": "C",
+            "text": "Esse tratamento pessoal não está muito adequado, mas nós devemos ter indulgência com esses personagens. / o emprego de pronomes que envolvem narrador + leitor."
+          },
+          {
+            "letter": "D",
+            "text": "Ele se pôs a ler oito páginas. Ele as lia lentamente, com bastante atenção, com esse interesse que nós colocamos nas coisas que nos tocam o coração. / a utilização do presente genérico."
+          },
+          {
+            "letter": "E",
+            "text": "Ele agiu rapidamente, sacando o revólver da cintura e atirando repetidas vezes contra os assaltantes em fuga. / emprego de vocábulos de conteúdo subjetivo pelo narrador."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Em (E), não se observam vocábulos de conteúdo subjetivo pelo narrador.",
+        "page": 46
+      },
+      {
+        "id": "mat-lp-tgt-022",
+        "number": 22,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Assinale a opção que apresenta o COMENTÁRIO adequado a respeito de um dos fragmentos argumentativos citados.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "“Meu filho tirou 10 em Matemática, assim como em Geografia e 9 em História e Língua Portuguesa; assim, ele tira boas notas em todas as disciplinas.” / trata-se de um argumento indutivo, que deriva de uma generalização de características observadas em casos particulares, levando sempre a conclusões corretas."
+          },
+          {
+            "letter": "B",
+            "text": "“Tal como afirma o presidente da Associação de Pediatria, ser empático, carinhoso e dedicado com os pacientes é uma parte fundamental do trabalho.” / trata-se de um argumento de autoridade, com a menção de um especialista, argumento esse que não deixa espaço para contestação."
+          },
+          {
+            "letter": "C",
+            "text": "“Se você passar por Madrid, hospede-se no Hotel Regente, pois é tudo muito organizado, os apartamentos são muito limpos e os funcionários são gentis.” / trata-se de um argumento de caráter universal, fundamentado em fatos."
+          },
+          {
+            "letter": "D",
+            "text": "“Meu pai é engenheiro e, como os engenheiros são pessoas muito metódicas, ele também o é.” / trata-se de um argumento abdutivo, que chega a uma conclusão lógica e partir de uma premissa verdadeira e outra, que é somente provável."
+          },
+          {
+            "letter": "E",
+            "text": "“É provável que as farmácias desta pequena cidade estejam fechadas, pois não é costume que fiquem abertas no final de semana”. / trata-se de um argumento estatístico, que mostra uma conclusão com bases matemáticas."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Considerei, para essa questão, que “os engenheiros são pessoas muito metódicas” possui valor de verdade. Assim, temos um argumento abdutivo em (D), pois “meu pai também é” é apenas provável.",
+        "page": 46
+      },
+      {
+        "id": "mat-lp-tgt-023",
+        "number": 23,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Leia o fragmento textual a seguir.\n\n“Ela continuava sentada na beira da cama. E, lentamente, com seus olhos cobertos de lágrimas, ela dava a volta do miserável quarto em que estava, mobiliado com uma cômoda velha de carvalho com uma gaveta faltando, com três cadeiras de palha e uma pequena mesa engordurada sobre a qual havia um pote de água.” Sobre esse pequeno fragmento textual, assinale a observação inadequada.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A descrição feita se dirige à imaginação do leitor, procurando fazer com que ele veja um lugar e um personagem."
+          },
+          {
+            "letter": "B",
+            "text": "A descrição tem caráter subjetivo, pois é feita através do olhar de um observador."
+          },
+          {
+            "letter": "C",
+            "text": "Na descrição, os adjetivos “miserável” e “velha” mostram opiniões do observador sobre objetos descritos."
+          },
+          {
+            "letter": "D",
+            "text": "Na descrição, o observador e os objetos descritos não estão em movimento."
+          },
+          {
+            "letter": "E",
+            "text": "Os termos “de carvalho” e “de palha” mostram idêntico valor textual, indicando matéria."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Os adjetivos “miserável” e “velha” não mostram uma opinião, mas uma característica (que até poderia ser subjetiva).",
+        "page": 47
+      },
+      {
+        "id": "mat-lp-tgt-024",
+        "number": 24,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ÁREA XVI/2024) Leia o seguinte fragmento textual descritivo.\n\n“O guia nos levou a um restaurante chinês. Era um bonito lugar que parecia bastante confortável. No interior, a luz era baixa o que dava ao restaurante um ambiente romântico. Nós nos sentamos a uma mesa no fundo da sala. Ao nosso lado, belos peixes nadavam em um aquário. A nossa direita, uma cascata de água corria, fazendo uma bela melodia. Sobre nossas cabeças, um ventilador agitava energicamente o ar. Um agradável odor de peixe assado saía da cozinha. Tivemos um grande prazer em degustar os pratos chineses.” Sobre esse fragmento textual, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A descrição do restaurante é feita de fora para dentro."
+          },
+          {
+            "letter": "B",
+            "text": "As frases mostram descrição estática e dinâmica."
+          },
+          {
+            "letter": "C",
+            "text": "O fragmento textual é inteiramente descritivo."
+          },
+          {
+            "letter": "D",
+            "text": "O observador é limitado pela pouca luz do ambiente."
+          },
+          {
+            "letter": "E",
+            "text": "As descrições do texto são de base visual."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A descrição é estática e dinâmica. Não há destaque externo/interno (não se descreve o externo), não há apenas descrição, não há limitação por conta da pouca luminosidade e as descrições não são de base visual (há descrição gustativa e olfativa).",
+        "page": 47
+      },
+      {
+        "id": "mat-lp-tgt-025",
+        "number": 25,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/TÉCNICO/2024) Todos os fragmentos textuais a seguir são do tipo argumentativo. Assinale a opção em que o texto se apoia na construção de um estereótipo.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Os homens solitários estão sempre em má companhia."
+          },
+          {
+            "letter": "B",
+            "text": "Os cariocas vão mais ao Maracanã do que ao teatro."
+          },
+          {
+            "letter": "C",
+            "text": "Os livros históricos mostram somente a verdade do autor, mas não a dos fatos."
+          },
+          {
+            "letter": "D",
+            "text": "Os artistas mais aclamados pelo público nem sempre merecem a glória de uma estátua."
+          },
+          {
+            "letter": "E",
+            "text": "Como os italianos falam com as mãos, saia do lado deles quando estiverem discursando."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Deve-se descartar a alternativa a) pela incoerência (se os homens são solitários, não estão sempre em companhia (má)). Nas alternativas b), c) e d), não há construção de estereótipos.",
+        "page": 47
+      },
+      {
+        "id": "mat-lp-tgt-026",
+        "number": 26,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ENFERMEIRO/2024) Leia o fragmento textual a seguir.\n\nAS MIRAGENS DOS REGIMES MILAGROSOS\n\nAs poções mágicas são tão antigas quanto as feiticeiras. Os vendedores atuais de ilusões, banhados de marketing, exploram as dietas de emagrecimento com abundância de medicamentos. “Espigas de milho mexicano, algas marinhas, chá de certa província chinesa, farinha indiana, especiarias naturais, casca de abacaxi” eis aí alguns produtos destinados a fazer perder quilos supérfluos.” Os elogios publicitários são exagerados e mentirosos, é o que diz Jean Adrian, que é chefe da cadeira de Bioquímica industrial e agroalimentar na Confederação Nacional das Artes e Profissões. Sobre a estruturação desse pequeno texto argumentativo, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O objetivo do autor do texto é criticar a posição dos cientistas diante das campanhas mentirosas sobre medicamentos."
+          },
+          {
+            "letter": "B",
+            "text": "O público-alvo desse texto é o leitor preocupado com sua gordura exagerada e que confia na publicidade."
+          },
+          {
+            "letter": "C",
+            "text": "O enunciador do texto se coloca ao lado dos consumidores iludidos pela publicidade enganosa."
+          },
+          {
+            "letter": "D",
+            "text": "A argumentação fundamental do texto se apoia em exemplos, retirados dos próprios textos publicitários."
+          },
+          {
+            "letter": "E",
+            "text": "Os processos linguísticos de argumentação empregados no texto incluem apenas a linguagem lógica, como convém ao texto publicitário."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. O escritor tem por objetivo atingir o público que está preocupado com a gordura “exagerada” e confia na publicidade (ou seja, que consome o conteúdo criticado pelo autor).",
+        "page": 48
+      },
+      {
+        "id": "mat-lp-tgt-027",
+        "number": 27,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ENFERMEIRO/2024) Leia o fragmento a seguir.\n\n“Alguns aparelhos são conhecidos, como o termômetro, que informa a temperatura interior do Nautilus; o barômetro, que indica a pressão do ar e as mudanças de tempo; o higrômetro, que marca a umidade relativa do ar; a bússola, que nos dá a direção e o sextante, que fornece a latitude com apoio na altura do sol…”.\n\nVERNE, Júlio. Vinte Mil Léguas Submarinas. Companhia das Letrinhas. São Paulo. 2015.\n\nSobre esse fragmento de texto, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Trata-se de um texto descritivo cuja organização nos mostra aparelhos dos mais aos menos precisos."
+          },
+          {
+            "letter": "B",
+            "text": "O observador dos aparelhos mostra, em sua descrição, certo desconhecimento do que descreve."
+          },
+          {
+            "letter": "C",
+            "text": "A caracterização linguística desse texto descritivo inclui adjetivos qualificativos e orações adjetivas explicativas."
+          },
+          {
+            "letter": "D",
+            "text": "Os objetos descritos são todos aparelhos conhecidos na época do romance e são apresentados ao leitor por sua finalidade."
+          },
+          {
+            "letter": "E",
+            "text": "A organização da descrição indica a apresentação dos objetos descritos de forma dedutiva, ou seja, do todo para as partes."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Na obra de Júlio Verne, os objetos descritos eram conhecidos na época em que se passa o romance. A cada objeto apresentado, mostra-se a finalidade (para que servem).",
+        "page": 48
+      },
+      {
+        "id": "mat-lp-tgt-028",
+        "number": 28,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ENFERMEIRO/2024) Leia o fragmento inicial de um texto:\n\n“Ao longo da história a mulher tem sido relegada a um segundo plano em relação ao homem a quem, ao contrário, se atribuiu o papel de sujeito ativo da história e promotor de suas mudanças. Isso se deve a que, culturalmente, os papéis destinados aos homens e às mulheres têm sido diferentes. A visão tradicional assumiu que o homem é quem deve manter e proteger o lar enquanto a mulher foi considerada débil e frágil e, por isso, foram-lhe destinados trabalhos domésticos como a criação dos filhos e o cuidado da casa, que são vistas como tarefas menos duras e mais simples. Essa visão deve ser superada na atualidade.” Sobre a estruturação argumentativa desse pequeno texto, assinale a afirmação correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A tese desse texto, que sintetiza o ponto de vista ou opinião do seu autor, é a de que os papéis destinados historicamente a homens e mulheres têm sido diferentes."
+          },
+          {
+            "letter": "B",
+            "text": "Um dos argumentos em que se apoia o argumentador é o testemunho dos fatos históricos, que estabeleceram distintas funções para homens e mulheres."
+          },
+          {
+            "letter": "C",
+            "text": "Outro dos argumentos é o de que os homens são mais fortes que as mulheres e que, por isso, lhes cabem tarefas mais pesadas como manter e proteger o lar."
+          },
+          {
+            "letter": "D",
+            "text": "A tese do texto está expressa na última frase e não é apoiada em qualquer argumento o que, certamente, seria feito em continuidade."
+          },
+          {
+            "letter": "E",
+            "text": "A conclusão do texto, nesse caso, é uma decorrência lógica do que é anteriormente apresentado."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. A assertiva “Essa visão deve ser superada na atualidade” não possui sustentação nos períodos precedentes, como corretamente afirmado pela alternativa b). Ao longo do parágrafo, há apenas uma exposição de como, ao longo da história, a mulher tem sido considerada e tratada.",
+        "page": 49
+      },
+      {
+        "id": "mat-lp-tgt-029",
+        "number": 29,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ENFERMEIRO/2024) Leia o fragmento textual a seguir.\n\n“O ladrão tinha conseguido invadir a casa, arrombando a janela lateral, e se lembrou de um outro assalto, em que a janela arrombada caía exatamente sobre a cama dos donos da casa, o que o fez desistir. O cômodo em que estava era amplo e logo verificou que havia um pequeno laptop sobre uma mesinha, logo enfiado na mochila que levava nas costas. Certamente daria algum dinheiro, de que estava bem necessitado, no receptador habitual, em sua comunidade. Um pequeno ruído na cozinha fez com que escapasse rapidamente pela mesma janela por onde entrara.” Sobre a estrutura narrativa desse fragmento, assinale a afirmativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O texto mostra uma sequência temporal contínua de ações."
+          },
+          {
+            "letter": "B",
+            "text": "O fragmento traz não só uma volta ao passado, como uma antecipação de fatos futuros."
+          },
+          {
+            "letter": "C",
+            "text": "O trecho acima traz uma conclusão que mostra a manutenção da mesma situação inicial do ladrão."
+          },
+          {
+            "letter": "D",
+            "text": "Este texto narrativo não indica uma situação inicial de carência que justifique os fatos narrados."
+          },
+          {
+            "letter": "E",
+            "text": "O narrador desse fragmento apresenta-se como um personagem envolvido nas ações narradas."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A volta ao passado é verificada em “se lembrou de um outro assalto”. A antecipação de fatos futuros está presente em “daria algum dinheiro” (ou seja, na venda futura).",
+        "page": 49
+      },
+      {
+        "id": "mat-lp-tgt-030",
+        "number": 30,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CD/ENFERMEIRO/2024) Leia o fragmento textual a seguir.\n\n“Ele entrou nas ruas silenciosas do vilarejo, sem direção. Cortou à direita no primeiro cruzamento, chegou a uma rua mais larga que subia a encosta em direção à igreja, que se mostrava no alto, com seu estilo colonial, parou diante de uma agência dos Correios e decidiu sentar-se na cadeira convidativa de um bar na esquina oposta.” Trata-se, como se pode ver, de um texto narrativo, com suas ações em sequência cronológica, mas com uma pequena interrupção, caracterizada como",
+        "options": [
+          {
+            "letter": "A",
+            "text": "um segmento pertencente a um outro gênero textual."
+          },
+          {
+            "letter": "B",
+            "text": "uma volta no tempo (flashback)."
+          },
+          {
+            "letter": "C",
+            "text": "uma outra narrativa paralela."
+          },
+          {
+            "letter": "D",
+            "text": "uma reflexão do narrador sobre o narrado."
+          },
+          {
+            "letter": "E",
+            "text": "uma discussão metalinguística com o leitor."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. O segmento “à igreja, que se mostrava […] colonial” é descritivo. Por isso, a interrupção pertence a outro gênero textual (o texto é predominantemente narrativo).",
+        "page": 50
+      },
+      {
+        "id": "mat-lp-tgt-031",
+        "number": 31,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "CEBRASPE",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "TEXTO CG1A1-II\n\nÀ área da linguística que se ocupa em contribuir para a solução de problemas judiciais e que auxilia também na compreensão de discursos e interações produzidos em ambiente jurídico chamamos de linguística forense. Pouco ainda se fala e se conhece sobre a aplicação da linguística à esfera forense, apesar de muitos crimes serem cometidos unicamente ou parcialmente por meio da língua, como a calúnia, a injúria, a difamação, a ameaça, o estelionato e a extorsão.\n\nAo produzir um texto, oral ou escrito, o sujeito lança mão de um vasto repertório lexical e regras de ordenação sintática pertencentes à gramática de seu idioma. Entretanto, esse arranjo não é feito da mesma forma por diferentes pessoas. Ao falarmos ou ao escrevermos, organizamos o material linguístico que está disponível em nosso acervo mental de uma forma única, afinal cada indivíduo constituiu seu vocabulário a partir de experiências também únicas. Isso significa que imprimimos nosso estilo em nossos textos, deixando nele nossa “assinatura”. Esse uso individual do idioma é chamado de idioleto, ou seja, é como se fosse um dialeto pessoal, uma marca identitária daquele indivíduo. Embasada nisso, a linguística forense procura desenvolver metodologias que auxiliem no processo de atribuição de autoria de um determinado texto.\n\nWelton Pereira e Silva. Linguística forense: como o linguista pode contribuir em uma demanda judicial? In: Roseta, v. 2, n.º 2, 2019 (com adaptações).",
+        "statement": "(CEBRASPE/ANALISTA/MPE-AP/2021) O texto CG1A1-II apresenta, predominantemente, a tipologia textual",
+        "options": [
+          {
+            "letter": "A",
+            "text": "argumentativa."
+          },
+          {
+            "letter": "B",
+            "text": "descritiva."
+          },
+          {
+            "letter": "C",
+            "text": "expositiva."
+          },
+          {
+            "letter": "D",
+            "text": "injuntiva."
+          },
+          {
+            "letter": "E",
+            "text": "narrativa."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. O texto é predominantemente expositivo: o autor busca apenas apresentar o conteúdo, predominando a função referencial e a linguagem denotativa. Não há defesa de uma tese por meio da adoção de argumentos (utilizados para convencer o leitor). Também não há predominância de elementos narrativos, descritivos ou injuntivos.",
+        "page": 50
+      },
+      {
+        "id": "mat-lp-tgt-032",
+        "number": 32,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "CEBRASPE",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "TEXTO CB2A1-I\n\nA rapidez da difusão do comércio eletrônico tem trazido novas oportunidades para o pequeno negócio, o varejo e as micro e pequenas empresas (MPE), que se veem na contingência de mudança na gestão do comércio, visando um aumento de lucratividade e novas oportunidades, com uma fatia maior do comércio eletrônico.\n\nCom a utilização do sistema B2C, sistema de comércio eletrônico, várias vantagens podem ser apresentadas, como a facilidade de estabelecer compras online 24 horas por dia, sete dias da semana. Verifica-se, ainda, a otimização dos fatores da atividade empresarial, como quadro pessoal, loja física e mobilidade urbana, a diminuição de tempo gasto com as operações e a sustentabilidade com a teoria de utilização racional de papéis (em inglês, less paper).\n\nEste guia é direcionado aos pequenos empresários, aos varejistas e a todo tipo de comerciante que vise ampliar suas atividades pelo uso de novas tecnologias. Os produtos englobados por este guia resumem-se em mercadorias, software, hardware e serviço. Os consumidores protegidos pela norma conceituam-se como membro individual do público geral, que compra ou usa produtos para fins pessoais ou finalidades domésticas.\n\nTodavia, para que esse sistema de transações de comércio eletrônico seja eficaz, o comerciante deve planejar, implantar e desenvolver o sistema de comércio eletrônico e mantê-lo atualizado e transparente, de modo a auxiliar os consumidores na efetivação da credibilidade desse tipo de negociação online.\n\nPara tanto, a capacidade, a adequação, a conformidade, a pluralidade e a diversidade na rede devem gerar um maior suporte ao consumidor, em relação às suas reclamações e dúvidas na transação eletrônica.\n\nUtilize o passo a passo sugerido neste guia e seja bem-sucedido em seu comércio eletrônico!\n\nABNT/ SEBRAE. Guia de implementação ABNT NBR ISO 10008: gestão da qualidade –satisfação do cliente\n\n– diretrizes para transações de comércio eletrônico de negócio a consumidor. Rio de Janeiro: 2014, p. 31 (com adaptações).",
+        "statement": "(CEBRASPE/ASSISTENTE/APEX BRASIL/2021) Quanto à tipologia textual, o último parágrafo do texto CB2A1-I é predominantemente",
+        "options": [
+          {
+            "letter": "A",
+            "text": "descritivo."
+          },
+          {
+            "letter": "B",
+            "text": "injuntivo."
+          },
+          {
+            "letter": "C",
+            "text": "expositivo."
+          },
+          {
+            "letter": "D",
+            "text": "dissertativo."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. O objetivo central do texto é guiar o leitor em relação à realização de algo (de determinada maneira). Isso é comprovado por este trecho: “Utilize o passo a passo sugerido neste guia e seja bem-sucedido em seu comércio eletrônico!”, com o verbo no modo imperativo. Pela leitura do texto e do título, podemos afirmar com segurança que estamos diante de um “Guia”, o qual norteia a prática adequada para o comércio eletrônico. Tendo em vista todos esses elementos, estamos diante de um texto predominantemente injuntivo.",
+        "page": 51
+      },
+      {
+        "id": "mat-lp-tgt-033",
+        "number": 33,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "CEBRASPE",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "TEXTO 1A2-I\n\nChamarei de literatura, da maneira mais ampla possível, todas as criações de toque poético, ficcional ou dramático em todos os níveis de uma sociedade, em todos os tipos de cultura.\n\nA literatura aparece como manifestação universal de todos os homens em todos os tempos. Não há povo e não há homem que possa viver sem ela, isto é, sem a possibilidade de entrar em contato com alguma espécie de fabulação. Assim como todos sonham todas as noites, ninguém é capaz de passar as vinte e quatro horas do dia sem alguns momentos de entrega ao universo fabulado.\n\nOra, se ninguém pode passar vinte e quatro horas sem mergulhar no universo da ficção e da poesia, a literatura concebida no sentido amplo a que me referi parece corresponder a uma necessidade universal, que precisa ser satisfeita e cuja satisfação constitui um direito.\n\nA literatura é o sonho acordado das civilizações. Portanto, assim como não é possível haver equilíbrio psíquico sem o sonho durante o sono, talvez não haja equilíbrio social sem a literatura. Desse modo, ela é fator indispensável de humanização e, sendo assim, confirma o homem na sua humanidade. Humanização é o processo que confirma no homem aqueles traços que reputamos essenciais, como o exercício da reflexão, a aquisição do saber, a boa disposição para com o próximo, o afinamento das emoções, a capacidade de penetrar nos problemas da vida, o senso da beleza, a percepção da complexidade do mundo e dos seres, o cultivo do humor.\n\nA literatura desenvolve em nós a quota de humanidade, na medida em que nos torna mais compreensivos e abertos à natureza, à sociedade e ao semelhante. A literatura corresponde a uma necessidade universal que deve ser satisfeita sob a pena de mutilar a personalidade, porque, pelo fato de dar forma aos sentimentos e à visão do mundo, ela nos organiza, nos liberta do caos e, portanto, nos humaniza. A fruição da arte e da literatura, em todas modalidades e em todos os níveis, é um direito inalienável.\n\nAntonio Candido. O direito à literatura. In: Vários escritos. 5. ed. Rio de Janeiro: Ouro sobre o azul, 2011 (com adaptações).",
+        "statement": "(CEBRASPE/AGENTE/IBGE/2021) No primeiro parágrafo do texto 1A2-I, no trecho “Chamarei de literatura, da maneira mais ampla possível, todas as criações de toque poético, ficcional ou dramático em todos os níveis de uma sociedade, em todos os tipos de cultura”, o autor apresenta uma",
+        "options": [
+          {
+            "letter": "A",
+            "text": "argumentação."
+          },
+          {
+            "letter": "B",
+            "text": "concepção."
+          },
+          {
+            "letter": "C",
+            "text": "explicação."
+          },
+          {
+            "letter": "D",
+            "text": "delimitação."
+          },
+          {
+            "letter": "E",
+            "text": "explanação."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. O autor (o grande crítico literário Antonio Candido) apresenta sua concepção (eu também diria “definição”) do que seja a literatura. Como o item exige apenas a caracterização do trecho destacado, não precisamos recorrer a outras partes do texto. Alternativa b), portanto.",
+        "page": 52
+      },
+      {
+        "id": "mat-lp-tgt-034",
+        "number": 34,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "CEBRASPE",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "TEXTO 1A1-I\n\nEstou escrevendo um livro sobre a guerra… Eu, que nunca gostei de ler livros de guerra, ainda que, durante minha infância e juventude, essa fosse a leitura preferida de todo mundo. De todo mundo da minha idade. E isso não surpreende – éramos filhos da Vitória. Filhos dos vencedores.\n\nEm nossa família, meu avô, pai da minha mãe, morreu no front; minha avó, mãe do meu pai, morreu de tifo; de seus três filhos, dois serviram no Exército e desapareceram nos primeiros meses da guerra, só um voltou. Meu pai.\n\nNão sabíamos como era o mundo sem guerra, o mundo da guerra era o único que conhecíamos, e as pessoas da guerra eram as únicas que conhecíamos. Até agora não conheço outro mundo, outras pessoas. Por acaso existiram em algum momento?\n\nA vila de minha infância depois da guerra era feminina. Das mulheres. Não me lembro de vozes masculinas. Tanto que isso ficou comigo: quem conta a guerra são as mulheres. Choram. Cantam enquanto choram.\n\nNa biblioteca da escola, metade dos livros era sobre a guerra. Tanto na biblioteca rural quanto na do distrito, onde meu pai sempre ia pegar livros. Agora, tenho uma resposta, um porquê. Como ia ser por acaso? Estávamos o tempo todo em guerra ou nos preparando para ela. E rememorando como combatíamos. Nunca tínhamos vivido de outra forma, talvez nem saibamos como fazer isso. Não imaginamos outro modo de viver, teremos que passar um tempo aprendendo.\n\nPor muito tempo fui uma pessoa dos livros: a realidade me assustava e atraía. Desse desconhecimento da vida surgiu uma coragem. Agora penso: se eu fosse uma pessoa mais ligada à realidade, teria sido capaz de me lançar nesse abismo? De onde veio tudo isso: do desconhecimento? Ou foi uma intuição do caminho? Pois a intuição do caminho existe…\n\nPassei muito tempo procurando… Com que palavras seria possível transmitir o que escuto? Procurava um gênero que respondesse à forma como vejo o mundo, como se estruturam meus olhos, meus ouvidos.\n\nUma vez, veio parar em minhas mãos o livro Eu venho de uma vila em chamas. Tinha uma forma incomum: um romance constituído a partir de vozes da própria vida, do que eu escutara na infância, do que agora se escuta na rua, em casa, no café. É isso! O círculo se fechou. Achei o que estava procurando. O que estava pressentindo.\n\nSvetlana Aleksiévitch. A guerra não tem rosto de mulher. Companhia das Letras, 2016, p. 9-11 (com adaptações).",
+        "statement": "(CEBRASPE/AGENTE/IBGE/2021) O texto 1A1-I é predominantemente",
+        "options": [
+          {
+            "letter": "A",
+            "text": "narrativo."
+          },
+          {
+            "letter": "B",
+            "text": "descritivo."
+          },
+          {
+            "letter": "C",
+            "text": "dissertativo."
+          },
+          {
+            "letter": "D",
+            "text": "argumentativo."
+          },
+          {
+            "letter": "E",
+            "text": "expositivo."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. O texto é predominantemente narrativo. Nele, a autora (Svetlana Aleksiévitch, ganhadora do Nobel de Literatura) narra em primeira pessoa suas memórias. Nessa narração, a autora apresenta percepções subjetivas (emoções, pensamentos etc.) acerca do que narra.",
+        "page": 54
+      },
+      {
+        "id": "mat-lp-tgt-035",
+        "number": 35,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "CEBRASPE",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "TEXTO 1A2-I\n\nEste artigo questiona a informação histórica de que o Brasil se insere na modernidade-mundo, o chamado “mundo moderno”, através da realização da Semana de Arte Moderna de 1922. Tal inserção se daria, na verdade, pela construção do samba moderno a partir da ótica artística de Pixinguinha (1897-1973), em especial pela sua excursão com os Oito Batutas pela França, em 1921, patrocinada pelo multimilionário Arnaldo Guinle (1884-1963), apesar das críticas negativas de cunho racista dos cadernos culturais da época.\n\nO samba de Pixinguinha é resultante do amálgama das expressões culturais e religiosas afro-brasileiras e das trocas de experiências culturais entre diferentes expressões culturais que começavam a circular pelo mundo, de maneira mais ampla e rápida, graças às ondas sonoras de rádio, às gravações de discos e às partituras que chegavam ao Rio de Janeiro. Existia toda uma vida cultural que se desenvolvia em torno da vida portuária carioca, que funcionava como acesso das populações pobres e marginalizadas da cidade ao que de mais moderno ocorria no mundo, de maneiras inimaginadas pelas elites da época, com impactos ainda não devidamente situados e valorizados em suas importâncias e significados para a cultura brasileira. Há ainda a influência da música europeia como a polca ou a música de Bach, retrabalhadas e contextualizadas pelos músicos negros e mestiços que deram origem ao choro e ao maxixe, os quais seriam presenças seminais no artesanato musical de Pixinguinha.\n\nPixinguinha e seus oito Batutas subvertem a ordem racista da elite brasileira da época conquistando –– literalmente –– a cidade luz, estabelecendo novos parâmetros culturais e de modernidade para os próprios europeus. No entanto, mesmo que seu impacto no exterior tenha se dado de maneira espaçada e pontual, a Semana de Arte Moderna de 1922 ficou conhecida como símbolo de nossa inserção na modernidade-mundo vigente, em detrimento do impacto imediato causado pela arte revolucionária de Pixinguinha e sua trupe musical entre os círculos culturais europeus. Cada apresentação era uma demonstração ao mundo de uma nova forma de música urbana, articulada e desenvolvida, com estrutura rítmica e harmoniosa de alta sofisticação. Não é por acaso que as gravações e partituras desse período em Paris tornaram-se referenciais para o cenário musical francês e para o mundo do jazz norte-americano, como ficaria comprovado pela admiração confessa de Louis Armstrong (1901-1971) por Pixinguinha ou pela regravação de Tico-Tico no fubá por Charlie Parker (1920-1955), no álbum La Paloma, em 1954. Christian Ribeiro. Pixinguinha, o samba e a construção do Brasil moderno.\n\nInternet: (com adaptações).",
+        "statement": "(CEBRASPE/SUPERVISOR/IBGE/2021) O texto 1A2-I é um exemplo do gênero textual denominado artigo de opinião. A partir dessa informação e das características do texto 1A2-I, é correto afirmar que ele é predominantemente",
+        "options": [
+          {
+            "letter": "A",
+            "text": "narrativo-expositivo."
+          },
+          {
+            "letter": "B",
+            "text": "descritivo-narrativo."
+          },
+          {
+            "letter": "C",
+            "text": "expositivo-descritivo."
+          },
+          {
+            "letter": "D",
+            "text": "dissertativo-argumentativo."
+          },
+          {
+            "letter": "E",
+            "text": "injuntivo-argumentativo."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Já no início da leitura, temos fortes indícios de que o texto é de natureza argumentativa: “Este artigo questiona a informação histórica de que o Brasil se insere na modernidade-mundo”. Ao longo do texto, o autor apresenta informações relativas à história cultural do Brasil de forma impessoal, em linguagem denotativa e com predomínio da função referencial (e, por isso, o texto é dissertativo). Além disso, há clara defesa de um ponto de vista: a tese está apresentada na introdução e os argumentos são desenvolvidos na sequência do texto.",
+        "page": 55
+      },
+      {
+        "id": "mat-lp-tgt-036",
+        "number": 36,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "CEBRASPE",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "O termo “dado de pesquisa” tem uma amplitude de significados que vão se transformando de acordo com domínios científicos específicos, objetos de pesquisas, metodologias de geração e coleta de dados e muitas outras variáveis. Pode ser o resultado de um experimento realizado em um ambiente controlado de laboratório, um estudo empírico na área de ciências sociais ou a observação de um fenômeno cultural ou da erupção de um vulcão em um determinado momento e lugar. Dados digitais de pesquisa ocorrem na forma de diferentes tipos de dados, como números, figuras, vídeos, softwares; com diferentes níveis de agregação e de processamento, como dados crus ou primários, dados intermediários e dados processados e integrados; e em diferentes formatos de arquivos e mídias. Essa diversidade, que vai sendo delineada pelas especificidades de cada disciplina, suas condicionantes metodológicas, protocolos, workflows e seus objetivos, se torna um desafio – pelo alto grau de contextualização necessário – para o pesquisador na sua tarefa de definir precisamente o que é dado de pesquisa de uma forma transversal aos diversos domínios disciplinares.\n\nAs definições encontradas nos dicionários e enciclopédias falham em capturar a riqueza e a variedade dos dados no mundo da ciência ou falham em revelar as premissas epistemológicas e ontológicas sobre as quais eles são baseados. Na esfera acadêmica, grande parte das definições são uma enumeração de exemplos: dados são fatos, números, letras e símbolos. Listas de exemplos não são verdadeiramente definições, visto que não estabelecem uma clara fronteira entre o que inclui e o que não inclui o conceito.\n\nLuis Fernando Sayão; Luana Farias Sales. Afinal, o que é dado de pesquisa? In: Biblos: Revista do Instituto de Ciências Humanas e da Informação, Rio Grande. v. 34, n. 02, jul.-dez./2020, p. 32-33. Internet:. (com adaptações).",
+        "statement": "(CEBRASPE/SUPERVISOR/IBGE/2021) No primeiro parágrafo do texto, predomina a tipologia textual",
+        "options": [
+          {
+            "letter": "A",
+            "text": "argumentativa."
+          },
+          {
+            "letter": "B",
+            "text": "descritiva."
+          },
+          {
+            "letter": "C",
+            "text": "expositiva."
+          },
+          {
+            "letter": "D",
+            "text": "instrucional."
+          },
+          {
+            "letter": "E",
+            "text": "narrativa."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. No primeiro parágrafo do texto (e só estamos falando dele, porque é o que o item exige), observamos a predominância da tipologia expositiva: o autor busca apenas apresentar o conteúdo, predominando a função referencial e a linguagem denotativa. Não há defesa de uma tese por meio da adoção de argumentos utilizados para convencer o leitor. Também não há, neste primeiro parágrafo, predominância de elementos descritivos, instrucionais (injuntivos) ou narrativos.",
+        "page": 56
+      },
+      {
+        "id": "mat-lp-tgt-037",
+        "number": 37,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "“A Polícia Militar foi informada que o criminoso, usando um alicate grande, teria cortado o cadeado do portão da residência, porém, o cachorro da casa começou a latir e o homem fugiu.\n\nPopulares seguiram o criminoso, acionaram a Polícia Militar, ele recebeu voz de prisão e foi encaminhado para a Central de Flagrantes.”\n\n(Rondoniagora, 17/09/2021)",
+        "statement": "(FGV/TÉCNICO JUDICIÁRIO/TJ-RO/2021) Esse segmento de texto é predominantemente narrativo; as duas formas verbais que mostram sequência cronológica são:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "foi informada / usando;"
+          },
+          {
+            "letter": "B",
+            "text": "usando / teria cortado;"
+          },
+          {
+            "letter": "C",
+            "text": "teria cortado / começou a latir;"
+          },
+          {
+            "letter": "D",
+            "text": "seguiram / acionaram;"
+          },
+          {
+            "letter": "E",
+            "text": "recebeu / foi encaminhado."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. A questão solicita as duas formas verbais que mostram sequência cronológica (um evento ocorrer após o outro na linha do tempo). Isso ocorre em “recebeu” e “foi encaminhado” (alternativa d): EVENTO 1 = receber voz de prisão – EVENTO 2 = ser encaminhado. Essa sequência ocorre uma após a outra na linha do tempo. Em d), os eventos “seguiram” e “acionaram” poderiam ocorrer simultaneamente (uma parte dos populares “seguiram” o criminoso enquanto outra parte dos populares “acionaram” a PM).",
+        "page": 56
+      },
+      {
+        "id": "mat-lp-tgt-038",
+        "number": 38,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "“Para pessoas como Jorge Mateus – um homem de 56 anos que decidiu experimentar o protocolo de aumento de energia do r. Rafael depois de tentar completar um projeto de reparo residencial o efeito foi quase imediato.\n\nComecei este regime, e já percebi que tenho muita energia para executar o meu trabalho. Trabalho e viajo muito, minha rotina é dura até para um jovem de 30 anos, quem dirá pra minha idade. Eu estou animado porque me sinto muito melhor, com mais foco e mais disposição, escreveu ele.”",
+        "statement": "(FGV/TÉCNICO JUDICIÁRIO/TJ-RO/2021) O método utilizado para fazer a publicidade do regime é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "dar um testemunho de autoridade no setor;"
+          },
+          {
+            "letter": "B",
+            "text": "citar um exemplo de adoção do regime;"
+          },
+          {
+            "letter": "C",
+            "text": "trazer uma estatística sobre o emprego do regime;"
+          },
+          {
+            "letter": "D",
+            "text": "indicar a quantidade de usuários do regime;"
+          },
+          {
+            "letter": "E",
+            "text": "informar uma opinião do próprio autor do regime."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A publicidade é realizada por meio da citação de um exemplo de adoção do regime (por Jorge Mateus). Como esse indivíduo não possui credenciais para validá-lo como uma autoridade (por exemplo, ser nutrólogo, nutricionista, endocrinologista etc.), descartamos a alternativa a).",
+        "page": 56
+      },
+      {
+        "id": "mat-lp-tgt-039",
+        "number": 39,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TÉCNICO JUDICIÁRIO/TJ-RO/2021) A afirmativa abaixo que mostra uma contradição interna é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O casal tem dois filhos, mas a menina é mais inteligente que o menino;"
+          },
+          {
+            "letter": "B",
+            "text": "Eu adoro passear sozinho; meu amigo João também, por isso podemos passear juntos;"
+          },
+          {
+            "letter": "C",
+            "text": "Para passar o tempo, os guardas penitenciários jogam cartas durante o expediente;"
+          },
+          {
+            "letter": "D",
+            "text": "O jornaleiro não estava vendendo jornais ontem porque o distribuidor não os entregou em sua banca;"
+          },
+          {
+            "letter": "E",
+            "text": "Os alunos reclamaram das notas de comportamento que lhes foram atribuídas, sem qualquer explicação."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A contradição interna em b) é a seguinte: eles não “podem” passear juntos, tendo em vista que adoram passear sozinhos.",
+        "page": 57
+      },
+      {
+        "id": "mat-lp-tgt-040",
+        "number": 40,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "“Muitas vezes, as alegações presentes num raciocínio apresentam deficiências argumentativas. Numa redação escolar, havia o seguinte segmento: “Napoleão só podia mesmo perder a batalha em Waterloo, pois estava gripado, febril, como pude ver num filme de produção americana”.",
+        "statement": "(FGV/TÉCNICO JUDICIÁRIO/TJ-RO/2021) O problema dessa alegação é que ela:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "não estabelece uma relação lógica entre os fatos;"
+          },
+          {
+            "letter": "B",
+            "text": "contraria as informações históricas;"
+          },
+          {
+            "letter": "C",
+            "text": "se apoia em fato de pouca credibilidade: um filme;"
+          },
+          {
+            "letter": "D",
+            "text": "mostra uma afirmação sem referências;"
+          },
+          {
+            "letter": "E",
+            "text": "se apoia exclusivamente em opiniões pessoais."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A alegação é frágil porque se baseia em um fato de pouca credibilidade: um filme (uma obra muitas vezes de natureza ficcional, a qual está comprometida com fins estéticos, não necessariamente documentais).",
+        "page": 57
+      },
+      {
+        "id": "mat-lp-tgt-041",
+        "number": 41,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "“Uma noite destas, vindo da cidade para o Engenho Novo, encontrei no trem da Central um rapaz aqui do bairro, que eu conheço de vista e de chapéu. Cumprimentou-me, sentou-se ao pé de mim, falou da Lua e dos ministros, e acabou recitando-me versos. A viagem era curta, e os versos pode ser que não fossem inteiramente maus. Sucedeu, porém, que, como eu estava cansado, fechei os olhos três ou quatro vezes; tanto bastou para que ele interrompesse a leitura e metesse os versos no bolso.”",
+        "statement": "(FGV/PROFESSOR/PREF. MUN. PAULÍNIA-SP/2021) Esse é o início do romance Dom Casmurro; é correto afirmar, sobre esse texto, que se trata de texto",
+        "options": [
+          {
+            "letter": "A",
+            "text": "narrativo com sequências descritivas e argumentativas."
+          },
+          {
+            "letter": "B",
+            "text": "narrativo com sequências descritivas."
+          },
+          {
+            "letter": "C",
+            "text": "descritivo, com sequências narrativas e argumentativas."
+          },
+          {
+            "letter": "D",
+            "text": "narrativo com sequências expositivas."
+          },
+          {
+            "letter": "E",
+            "text": "descritivo com sequências descritivas e expositivas."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. O texto é predominantemente narrativo. Além da narração de eventos praticados por personagens em determinado tempo/espaço, há a descrição. A forma descritiva do texto se expressa da seguinte forma: Machado de Assis formula uma descrição mais subjetiva (a partir do olhar do narrador-personagem), a qual constrói a cena em que os eventos ocorrem. Assim, a simples apresentação de informações (ficcionais) não é capaz de tornar as sequências expositivas.",
+        "page": 57
+      },
+      {
+        "id": "mat-lp-tgt-042",
+        "number": 42,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PROFESSOR/PREF. MUN. PAULÍNIA-SP/2021) Assinale a opção que indica o segmento que deve ser colocado como texto narrativo.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Acho esse filme melhor que o outro."
+          },
+          {
+            "letter": "B",
+            "text": "A Branca de Neve é um conto excelente."
+          },
+          {
+            "letter": "C",
+            "text": "Entrei, sentei-me e levantei-me a seguir."
+          },
+          {
+            "letter": "D",
+            "text": "João era pequeno e não tinha esperança de crescer."
+          },
+          {
+            "letter": "E",
+            "text": "Tenho opiniões próprias, mas nem sempre concordo com elas."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Em c), predomina uma sequenciação de eventos realizados pelo enunciador (primeira pessoa). Assim, nesse segmento, predomina a narração. Em d), predomina a descrição. Em a), b) e d), predominam formas opinativas.",
+        "page": 57
+      },
+      {
+        "id": "mat-lp-tgt-043",
+        "number": 43,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PROFESSOR/PREF. MUN. PAULÍNIA-SP/2021) Leia a frase a seguir. “Só posso desejar que esse livro alcance o sucesso que ele certamente merece.” Nela há a apresentação de",
+        "options": [
+          {
+            "letter": "A",
+            "text": "uma opinião pessoal."
+          },
+          {
+            "letter": "B",
+            "text": "um lugar-comum."
+          },
+          {
+            "letter": "C",
+            "text": "uma opinião alheia."
+          },
+          {
+            "letter": "D",
+            "text": "uma afirmação duvidosa"
+          },
+          {
+            "letter": "E",
+            "text": "uma citação de outro autor."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. O trecho é uma opinião pessoal. Nele, o autor fala em primeira pessoa, apresentando um ponto de vista sobre um livro.",
+        "page": 58
+      },
+      {
+        "id": "mat-lp-tgt-044",
+        "number": 44,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "FGV",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TÉCNICO JUDICIÁRIO/TJ-RO/2021) Um artigo sobre a vida eclesiástica trazia em seu texto três afirmações em sequência:\n\n• Os religiosos levam uma vida sóbria e isenta de preocupações com a família; • A vida sóbria e isenta de preocupações com a família a torna apta para trabalhos intelectuais; • A aptidão para trabalhos intelectuais torna essa vida própria ao ensino. A conclusão lógica que o artigo deve tirar dessas premissas é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "todos deviam levar uma vida como a dos religiosos;"
+          },
+          {
+            "letter": "B",
+            "text": "os trabalhos intelectuais só devem ser feitos por religiosos;"
+          },
+          {
+            "letter": "C",
+            "text": "a educação deve levar os alunos a uma vida sóbria;"
+          },
+          {
+            "letter": "D",
+            "text": "a vida isenta de preocupações é própria para a educação;"
+          },
+          {
+            "letter": "E",
+            "text": "os religiosos devem dedicar-se ao ensino."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. A conclusão lógica é a que vincula o primeiro termo (da primeira premissa) ao último termo da última premissa. Há quatro termos e três premissas: A > B; B > C; C > D. Em d), temos a conclusão envolvendo A e D.",
+        "page": 58
+      },
+      {
+        "id": "mat-lp-tgt-045",
+        "number": 45,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "IADES",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "IPHAN RESTAURA O FORTE DE COIMBRA\n\n1 Iniciou-se, em Mato Grosso do Sul (MS), a recuperação do histórico Forte de Coimbra, localizado no distrito de Coimbra, município de Corumbá/MS. A 4 edificação é tombada pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan), desde 1974, nos Livros do Tombo Histórico e Arqueológico, Etnográfico e 7 Paisagístico.\n\nA ocupação de seu sítio, às margens do rio Paraguai e próximo às fronteiras paraguaia e boliviana, data do último 10 quarto do século 18 e, assim como seu contemporâneo Forte Real Príncipe da Beira, surge no contexto da fixação de limites entre Portugal e Espanha, que culminou em 13 tratados como o de Madrid e o de Santo Ildefonso.\n\nSucessivamente atacado por guaicurus no final do século 18, por espanhóis em 1801 e por paraguaios em 16 1864, o Forte de Coimbra passou por diversas recomposições e adaptações, até uma última reforma pelo Exército Brasileiro em 1908; hoje, em terras oficialmente 19 brasileiras e mantido pelos militares, suas muralhas são um testemunho daquele período da história brasileira.\n\nFundamentalmente estão previstos no Forte a 22 execução de serviços de drenagem, iluminação, tratamento de esgoto, pintura e recuperação de soteia e do respectivo madeiramento; além disso, em um âmbito de adaptação 25 para novos usos, também se incluem a instalação de peças para cozinha e sanitários e preparo de espaço para reserva técnica de museu que o Exército Brasileiro mantém nas 28 dependências do Forte. Contemplaram também os critérios de acessibilidade universal, na medida do possível, em se 30 tratando da natureza da edificação.",
+        "statement": "(IADES/ANALISTA DE COMUNICAÇÃO/CAU-MS/2021) Com relação à estrutura, à organização e à tipologia textual, assinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Segundo o parágrafo introdutório do texto, a posse do histórico Forte de Coimbra e do Forte Real Príncipe da Beira por portugueses e espanhóis é concomitante e ocorre em meados do século 18"
+          },
+          {
+            "letter": "B",
+            "text": "O primeiro parágrafo estrutura-se por meio de linguagem injuntiva, pois pretende convencer o leitor de que a restauração do Forte de Coimbra é imprescindível para a memória da arquitetura de Mato Grosso do Sul."
+          },
+          {
+            "letter": "C",
+            "text": "A seleção vocabular do título e dos três parágrafos compõe organização textual, com introdução, desenvolvimento e conclusão, que apresenta opinião acerca da relevância entre patrimônio, cultura e arquitetura."
+          },
+          {
+            "letter": "D",
+            "text": "Os três parágrafos são informativos e compõem um texto cujo título sintetiza a intenção de instruir de forma simples e objetiva."
+          },
+          {
+            "letter": "E",
+            "text": "O segundo parágrafo do texto é narrativo e apresenta a história do Forte de Coimbra."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. O texto é informativo (expositivo), como corretamente afirmado pela alternativa d). Nele, o autor apresenta informações sobre a restauração do Forte de Coimbra pelo Iphan (e o título sintetiza esse conteúdo). Em a), b), c) e d), temos as seguintes inadequações: a) a informação indicada não está presente no parágrafo introdutório; b) não há linguagem injuntiva (como verbos no modo imperativo ou na forma nominal infinitiva); c) não se apresenta opinião; d) não há predominância narrativa no segundo parágrafo.",
+        "page": 59
+      },
+      {
+        "id": "mat-lp-tgt-046",
+        "number": 46,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "SELECON",
+        "year": 2021,
+        "type": "multipla_escolha",
+        "baseText": "OS DESAFIOS DA CONSERVAÇÃO DA ÁGUA NO BRASIL\n\nUm dos países com maior disponibilidade de recursos hídricos do mundo, o Brasil tem problemas com seus indicadores de água. O acesso à água tratada e à coleta e tratamento de esgoto no país é desigual. As áreas urbanas tendem a ter índices melhores, enquanto áreas irregulares e afastadas são mais prejudicadas. Além de políticas públicas que assegurem o atendimento, que é dificultado pela distribuição desequilibrada da água e da população no território brasileiro, outro imbróglio é a conservação do próprio recurso, que enfrenta desafios.\n\nFalta de saneamento\n\nUm dos maiores vilões da qualidade da água no Brasil é a oferta de saneamento básico. Pouco mais da metade da população brasileira, 52,4%, tinha coleta de esgoto em 2017, e apenas 46% do esgoto total é tratado, de acordo com o Sistema Nacional de Informação sobre Saneamento.\n\nDessa forma, um grande volume de esgoto não coletado ou não tratado é despejado em corpos d’água, provocando problemas ambientais e de saúde. “Essa falta de infraestrutura de saneamento básico tem um impacto brutal na qualidade das águas de todo o país”, diz o especialista Carlos.\n\nNão só a carência de coleta e de tratamento de esgoto é problemática, mas também a poluição causada por indústrias e pela agricultura, como o lançamento de agrotóxicos.\n\nDesmatamento, em especial no Cerrado\n\nO desmatamento de matas ciliares, que acontece em todas as bacias hidrográficas do Brasil, altera a quantidade e a qualidade dos corpos hídricos. Essa vegetação protege o solo, ajuda na infiltração da água da chuva e na alimentação do lençol freático e permite a recarga dos aquíferos.\n\nSua retirada aumenta o assoreamento, a perda do solo, a erosão e a taxa de evaporação da água. Segundo José Francisco Gonçalves Júnior, professor do Departamento de Ecologia da Universidade de Brasília (UnB), todos esses impactos reunidos podem levar a uma indisponibilidade natural de recursos hídricos.\n\nEm outra frente, o desmatamento do Cerrado, considerado a “caixa d’água do Brasil” por causa de sua posição estratégica na formação de bacias hidrográficas, vem sendo devastado pela expansão da fronteira agrícola. “Qualquer alteração no Cerrado pode levar a uma degradação de inúmeras bacias hidrográficas de extrema relevância para obtenção de recursos hídricos brasileiros”, afirma Gonçalves.\n\nPara o professor, o uso do solo do bioma teve um efeito positivo na produtividade agrícola, mas a falta de uma regulação mais firme tem levado a uma superexploração, com vários danos. “Perda de território, de recarga de aquíferos, uma perda muito grande de nascentes e uma degradação e diminuição da disponibilidade de água”, enumera.\n\n(Disponível em https://www.dw.com/pt-br/os-desafios-daconserva%C3%ATH%C3%A30-da-%C3%A1)",
+        "statement": "(SELECON/ASSISTENTE/CRA-RR/2021) A presença de falas de especialistas é uma das características que revela o pertencimento do texto ao tipo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "jornalístico"
+          },
+          {
+            "letter": "B",
+            "text": "filosófico"
+          },
+          {
+            "letter": "C",
+            "text": "literário"
+          },
+          {
+            "letter": "D",
+            "text": "jurídico"
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. O texto jornalístico (especialmente as reportagens) é caracterizado pela presença de falas de especialistas. Essa presença também ocorre em textos jurídicos e filosóficos, mas não é uma característica inerente ao gênero.",
+        "page": 60
+      },
+      {
+        "id": "mat-lp-tgt-047",
+        "number": 47,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "baseText": "POR QUE GEORGE ORWELL É UM FENÔMENO PERMANENTE NO BRASIL\n\nPresença inamovível no topo das listas de livros mais vendidos do Brasil, o britânico George Orwell é um fenômeno editorial no país.\n\nO sucesso se explica a partir de seus dois livros mais famosos: “1984” e “A revolução dos bichos”. No primeiro, o autor imagina uma sociedade distópica controlada por um partido autoritário que suprime a liberdade de decisão, a liberdade de expressão e até mesmo a liberdade de pensamento. No segundo, animais de fazenda organizam uma rebelião contra os humanos, mas logo se veem sendo liderados por um porco ditador – uma crítica ao regime comunista soviético a partir da ascensão de Josef Stálin.\n\nNo ranking do site Publish News, uma das fontes mais respeitadas no mercado editorial brasileiro, as duas obras ocupavam o pódio da lista na manhã de 23 de dezembro. Na lista parcial de 2020, “1984” e “A revolução dos bichos” ocupam a terceira e a quarta posição dos mais vendidos do ano, perdendo apenas para “Sol da meia-noite”, livro de Stephenie Meyer que integra a saga “Crepúsculo”, e “A garota no lago”, suspense de Charlie Donlea.\n\nNo ranking da revista Veja, o cenário se repete: na manhã de 23 de dezembro, “1984” e “A revolução dos bichos” estão no topo da lista, marcando presença nela há 82 e 121 semanas não consecutivas, respectivamente.\n\nDe acordo com Emilio Fraia, editor responsável pela obra de Orwell na Companhia das Letras, o momento político do mundo contemporâneo faz com que haja um interesse renovado pelos livros do autor, que trazem temas como liberdade e autoritarismo como eixos centrais.\n\n“É um autor que investigou com muita propriedade questões que se impuseram nas últimas décadas”, disse ao Nexo.\n\n“As fake news, o apagamento da verdade, o ‘duplipensamento’ [conceito apresentado em ‘1984’ em que um indivíduo aceita duas crenças completamente opostas como corretas], a noção de ‘mentira institucionalizada’ que fundamenta governos com tendências fascistas e totalitárias. Ler Orwell é entrar em contato com reflexões poderosas sobre estes mecanismos”, acrescentou.\n\nhttps://www.nexojornal.com.br/expresso/2020/12/24/Por-que-George-Orwell-%C3%A9-um-fen%C3%B4meno-permanente-no-Brasil",
+        "statement": "(INÉDITA/2026) No precedente, predomina o discurso",
+        "options": [
+          {
+            "letter": "A",
+            "text": "narrativo"
+          },
+          {
+            "letter": "B",
+            "text": "descritivo"
+          },
+          {
+            "letter": "C",
+            "text": "expositivo"
+          },
+          {
+            "letter": "D",
+            "text": "argumentativo"
+          },
+          {
+            "letter": "E",
+            "text": "injuntivo"
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Observe que o comando da questão solicita o discurso predominante. Como observamos, o texto EXPÕE as razões pelas quais George Orwell (sua obra) é um fenômeno permanente no Brasil. A apresentação dessas razões não tem como finalidade o convencimento do leitor (mediante uso de argumentos) – há apenas a EXPOSIÇÃO de fatos e relatos de especialistas. Assim, estamos diante de um texto em que predomina o discurso expositivo. Isso exclui todas as outras alternativas.",
+        "page": 61
+      },
+      {
+        "id": "mat-lp-tgt-048",
+        "number": 48,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "baseText": "Com base em Marx e Darwin, romance de Marcelo Rubens Paiva ‘é aula leve de filosofia’\n\nUm orangotango, enjaulado em um instituto científico, escapa à noite para ler na biblioteca. Ele começa lendo quadrinhos do Batman, mas logo passa aos filósofos gregos, a Hegel, a Darwin e, enfim, a Marx. Torna-se um orangotango darwinista-marxista que, de sua jaula, tece comentários e críticas aos humanos. Ao se ver transferido a um zoológico, depois de muito usado pela ciência, ele se revolta e começa a colocar seus conhecimentos em prática: passa a planejar a revolução dos bichos.\n\nÉ este o enredo de O orangotango marxista, novo romance de Marcelo Rubens Paiva, recém-lançado pelo selo Alfaguara, da Companhia das Letras. Na fábula, em tom científico-satírico, o autor usa a voz do símio protagonista para, em suas palavras, “se distanciar dos seres humanos e, assim, criticar, comentar e satirizar o nosso modo de vida”, como um estrangeiro que observa de fora e toma notas – no estilo de Memórias póstumas de Brás Cubas (1880), de Machado de Assis.\n\n“É uma releitura de Marx desde a origem, com um olhar diferente do que estamos acostumados. Mas, ao mesmo tempo, é uma aula leve de filosofia”, conta à CULT o autor, que escreve seu primeiro livro de ficção em algum tempo: os últimos, muito posteriores ao seu mais famoso, Feliz ano velho (1982), foram Meninos em fúria (2016), sobre o movimento punk brasileiro, e Ainda estou aqui (2015) – que, indicado ao Jabuti, aborda a luta de sua mãe contra a ditadura militar na busca pelo marido, o ex-deputado Rubens Paiva, desaparecido durante o regime.\n\n“Os gêneros [literários] não se aproximam, mas acho que minha forma de olhar para a sociedade, seja na ficção ou na não ficção, continua sempre sendo a mesma”, diz o autor. À CULT, Paiva fala sobre as inspirações, leituras e referências para a criação do orangotango:\n\nDe onde veio a ideia de escrever essa “fábula”? Por que narrar a atualidade pelos olhos de um bicho?\n\nTenho ido muito ao zoológico e, ali, observado como os animais nos olham. É um olhar de quem assiste televisão ou a um espetáculo. Imaginei eles assistindo à transformação da humanidade: da espécie mais evoluída do planeta, temos nos tornado uma humanidade marcada pelo uso do celular, pelo sedentarismo, pela obesidade e pela despreocupação com o mundo ao redor. O mais preocupante é que esquecemos, aos poucos, a curiosidade científica e filosófica. Eu percebi que me identificava com essa visão dos animais, de certa forma.\n\nLogo antes de O orangotango marxista, você escreveu livros de não ficção e históricos, como Ainda Estou Aqui. Os dois gêneros se aproximam de alguma forma?\n\nOs gêneros não se aproximam, mas acho que minha forma de olhar para a sociedade, seja na ficção ou na não ficção, continua sendo a mesma. Como cronista e escritor, eu escrevi ficções, como Blacaute (1986) e E aí, comeu? (2012), mas a ironia está presente em muitas das coisas que eu faço. Sou muito apegado à história brasileira, aos direitos humanos, mas também gosto de satirizar tudo isso, o que permite que, entre piadas, se façam críticas mais agudas. Acho que faz parte da minha personalidade, esse uso da ironia como uma arma. E aí, comeu?, por exemplo, é uma crítica ao ambiente machista. O humor é um instrumento para provocar.\n\nHelô D’Angelo, Cult. 2018.",
+        "statement": "(INÉDITA/2026) A que gênero textual pertence o precedente?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "ensaio"
+          },
+          {
+            "letter": "B",
+            "text": "editorial"
+          },
+          {
+            "letter": "C",
+            "text": "crônica"
+          },
+          {
+            "letter": "D",
+            "text": "entrevista"
+          },
+          {
+            "letter": "E",
+            "text": "reportagem"
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. O Texto III pertence ao gênero textual entrevista. Nesse gênero, dois ou mais interlocutores (participantes do evento de comunicação) discutem algum assunto. Há, como observamos no texto, uma breve introdução à temática que será tema do diálogo (entrevista). Por ser uma entrevista, deve-se desconsiderar todas as outras alternativas por exclusão.",
+        "page": 61
+      },
+      {
+        "id": "mat-lp-tgt-049",
+        "number": 49,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "baseText": "Com base em Marx e Darwin, romance de Marcelo Rubens Paiva ‘é aula leve de filosofia’\n\nUm orangotango, enjaulado em um instituto científico, escapa à noite para ler na biblioteca. Ele começa lendo quadrinhos do Batman, mas logo passa aos filósofos gregos, a Hegel, a Darwin e, enfim, a Marx. Torna-se um orangotango darwinista-marxista que, de sua jaula, tece comentários e críticas aos humanos. Ao se ver transferido a um zoológico, depois de muito usado pela ciência, ele se revolta e começa a colocar seus conhecimentos em prática: passa a planejar a revolução dos bichos.\n\nÉ este o enredo de O orangotango marxista, novo romance de Marcelo Rubens Paiva, recém-lançado pelo selo Alfaguara, da Companhia das Letras. Na fábula, em tom científico-satírico, o autor usa a voz do símio protagonista para, em suas palavras, “se distanciar dos seres humanos e, assim, criticar, comentar e satirizar o nosso modo de vida”, como um estrangeiro que observa de fora e toma notas – no estilo de Memórias póstumas de Brás Cubas (1880), de Machado de Assis.\n\n“É uma releitura de Marx desde a origem, com um olhar diferente do que estamos acostumados. Mas, ao mesmo tempo, é uma aula leve de filosofia”, conta à CULT o autor, que escreve seu primeiro livro de ficção em algum tempo: os últimos, muito posteriores ao seu mais famoso, Feliz ano velho (1982), foram Meninos em fúria (2016), sobre o movimento punk brasileiro, e Ainda estou aqui (2015) – que, indicado ao Jabuti, aborda a luta de sua mãe contra a ditadura militar na busca pelo marido, o ex-deputado Rubens Paiva, desaparecido durante o regime.\n\n“Os gêneros [literários] não se aproximam, mas acho que minha forma de olhar para a sociedade, seja na ficção ou na não ficção, continua sempre sendo a mesma”, diz o autor. À CULT, Paiva fala sobre as inspirações, leituras e referências para a criação do orangotango:\n\nDe onde veio a ideia de escrever essa “fábula”? Por que narrar a atualidade pelos olhos de um bicho?\n\nTenho ido muito ao zoológico e, ali, observado como os animais nos olham. É um olhar de quem assiste televisão ou a um espetáculo. Imaginei eles assistindo à transformação da humanidade: da espécie mais evoluída do planeta, temos nos tornado uma humanidade marcada pelo uso do celular, pelo sedentarismo, pela obesidade e pela despreocupação com o mundo ao redor. O mais preocupante é que esquecemos, aos poucos, a curiosidade científica e filosófica. Eu percebi que me identificava com essa visão dos animais, de certa forma.\n\nLogo antes de O orangotango marxista, você escreveu livros de não ficção e históricos, como Ainda Estou Aqui. Os dois gêneros se aproximam de alguma forma?\n\nOs gêneros não se aproximam, mas acho que minha forma de olhar para a sociedade, seja na ficção ou na não ficção, continua sendo a mesma. Como cronista e escritor, eu escrevi ficções, como Blacaute (1986) e E aí, comeu? (2012), mas a ironia está presente em muitas das coisas que eu faço. Sou muito apegado à história brasileira, aos direitos humanos, mas também gosto de satirizar tudo isso, o que permite que, entre piadas, se façam críticas mais agudas. Acho que faz parte da minha personalidade, esse uso da ironia como uma arma. E aí, comeu?, por exemplo, é uma crítica ao ambiente machista. O humor é um instrumento para provocar.\n\nHelô D’Angelo, Cult. 2018.",
+        "statement": "(INÉDITA/2026) Neste excerto do texto precedente, as aspas são empregadas para “É uma releitura de Marx desde a origem, com um olhar diferente do que estamos acostumados. Mas, ao mesmo tempo, é uma aula leve de filosofia”",
+        "options": [
+          {
+            "letter": "A",
+            "text": "identificar o título de uma obra."
+          },
+          {
+            "letter": "B",
+            "text": "destacar uma fala irônica."
+          },
+          {
+            "letter": "C",
+            "text": "identificar uma palavra estrangeira."
+          },
+          {
+            "letter": "D",
+            "text": "identificar imprecisão vocabular."
+          },
+          {
+            "letter": "E",
+            "text": "delimita uma fala de Marcelo Rubens Paiva."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. No trecho em análise, as aspas são empregadas para delimitar uma fala de Marcelo Rubens Paiva (aspas utilizadas para citação). Com isso, todas as outras alternativas são invalidadas.",
+        "page": 63
+      },
+      {
+        "id": "mat-lp-tgt-050",
+        "number": 50,
+        "disciplineId": "mat-lp-tipologias-generos-textuais",
+        "discipline": "Interpretação de Texto",
+        "bloco": "Bloco I",
+        "topic": "Tipologias e Gêneros Textuais",
+        "banca": "INÉDITA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "baseText": "MAIS CORPORATIVISMO QUE SEGURANÇA\n\nNas últimas semanas, a discussão sobre os projetos de lei orgânica das Polícias Civil e Militar ocupou o debate público no país. São propostas estacionadas no Congresso há muitos anos, mas que ganharam certa tração no final do ano passado. Embora as duas leis orgânicas mereçam uma profunda discussão, foi a das Polícias Militares que despertou maior preocupação, por conta do excessivo caráter corporativo e dos riscos aos aspectos democráticos de organização das polícias e da segurança pública no país.\n\nAs leis orgânicas cumprem o importante papel de regulamentar a organização geral das polícias, prevendo garantias, direitos e deveres, assim como, no caso das polícias e bombeiros militares, questões sobre efetivo e inatividade. Estabelecem as bases gerais que asseguram às instituições condições estruturais para o adequado cumprimento de suas atribuições e para o aprimoramento e valorização de seus quadros. Os projetos têm sido amplamente debatidos junto às entidades representativas dos profissionais envolvidos; supostamente sintetizam o que há de mais consensual dentre os diversos pontos de vista.\n\nMas não é possível discutir as leis orgânicas das polícias sem atentar para os aspectos que o corporativismo dessas instituições está privilegiando. Não se verifica a preocupação com a melhoria da segurança pública e nem com o impacto na redução de crimes e violência como pano de fundo nesses projetos.\n\nO projeto de organização das polícias e bombeiros militares, em especial, se destaca pelo reforço de alguns aspectos dessa visão corporativista limitante. A reestruturação do quadro de oficiais favorece privilégios em detrimento da eficiência, com a criação de mais três patentes, em simetria às Forças Armadas, totalizando dezenove níveis hierárquicos na corporação. A aproximação com as carreiras jurídicas de estado, colocada na alteração dos requisitos para ingresso, descaracteriza completamente o papel e a especificidade da instituição policial, ainda que decorrente de uma demanda legítima de valorização profissional e salarial. Por fim, as principais mudanças que impactam a progressão nas carreiras falham em oferecer resposta às demandas de valorização e profissionalização defendidas pelas associações representativas da carreira de praças.\n\nBeatriz Graeff e Carolina Ricardo. Revista Piauí. Fevereiro de 2021.",
+        "statement": "(INÉDITA/2026) Considerando o texto precedente, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) No segundo parágrafo, as autoras descrevem as funções das leis orgânicas das polícias.\n\n( ) No quarto parágrafo, as autoras apresentam a defesa de um ponto de vista, o qual é favorável ao atual projeto de organização das polícias e bombeiros militares.\n\n( ) No último período do segundo parágrafo, a forma “supostamente” expressa um ponto de vista das autoras em relação ao que se afirma.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V – V – V"
+          },
+          {
+            "letter": "B",
+            "text": "F – V – V"
+          },
+          {
+            "letter": "C",
+            "text": "V – F – V"
+          },
+          {
+            "letter": "D",
+            "text": "V – F – F"
+          },
+          {
+            "letter": "E",
+            "text": "F – F – F"
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Vamos analisar cada uma das afirmativas:\n\n(V) No segundo parágrafo, as autoras descrevem as funções das leis orgânicas das polícias.\n\nTodo o segundo parágrafo diz respeito às funções que as leis orgânicas desempenham nas instituições em questão.\n\n(F) No quarto parágrafo, as autoras apresentam a defesa de um ponto de vista, o qual é favorável ao atual projeto de organização das polícias e bombeiros militares. No quarto parágrafo, as autoras defendem, sim, um ponto de vista. Esse ponto de vista, no entanto, não é favorável ao atual projeto de organização das polícias e bombeiros militares.\n\n(V) No último período do segundo parágrafo, a forma “supostamente” expressa um ponto de vista das autoras em relação ao que se afirma. Muita atenção! Formas adverbiais muitas vezes expressam o ponto de vista do enunciador. É o caso de “supostamente”, advérbio que, no contexto, lança dúvidas/hesitações em relação à afirmação “as leis orgânicas sintetizam o que há de mais consensual dentre os diversos pontos de vista”. A sequência correta, então, é V – F – V (alternativa c).",
+        "page": 64
+      }
+    ]
   }
 ]
