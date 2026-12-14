@@ -11276,5 +11276,1611 @@
         "page": 64
       }
     ]
+  },
+  {
+    "id": "da-atos-administrativos",
+    "title": "Atos Administrativos",
+    "subtitle": "Direito Administrativo",
+    "description": "50 questões comentadas sobre Atos Administrativos (Direito Administrativo).",
+    "questions": [
+      {
+        "id": "mat-da-atos-001",
+        "number": 1,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/CESPE/ANM/ESPECIALISTA EM RECURSOS MINERAIS/QUALQUER ÁREA DE FORMAÇÃO/FISCALIZAÇÃO E DISTRIBUIÇÃO DE RECEITAS/2025) Julgue o item a seguir, relativo a atos e poderes administrativos, à organização da administração pública, ao provimento de cargos públicos conforme a Lei n. 8.112/1990 e à proteção de dados pessoais. Ato administrativo praticado, sem vícios, por agente da ANM, poderá ser anulado pela administração pública caso ela o entenda não mais conveniente ou oportuno, haja vista sua prerrogativa de anular os próprios atos a qualquer tempo.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. Se a Administração Pública entender que o ato não é mais conveniente ou oportuno, o que deverá ser feito é a revogação, e não a anulação. A anulação, em sentido oposto, ocorre quando o ato se mostrar ilegal.",
+        "page": 58
+      },
+      {
+        "id": "mat-da-atos-002",
+        "number": 2,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEV UECE",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(CEV UECE/PGE CE/TÉCNICO DE REPRESENTAÇÃO JUDICIAL/DIREITO/2025) São elementos do ato administrativo que podem ser discricionários:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "competência e forma."
+          },
+          {
+            "letter": "B",
+            "text": "competência e objeto."
+          },
+          {
+            "letter": "C",
+            "text": "finalidade e motivo."
+          },
+          {
+            "letter": "D",
+            "text": "forma e finalidade."
+          },
+          {
+            "letter": "E",
+            "text": "motivo e objeto."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Cinco são os elementos dos atos administrativos, a saber: competência, finalidade, forma, motivo e objeto. Destes, a competência, a finalidade e a forma sempre serão vinculados. O motivo e o objeto, por sua vez, são requisitos que podem ou não estar presentes, sendo, por isso mesmo, elementos classificados como discricionários. Juntos, o motivo e o objeto formam o denominado mérito administrativo.",
+        "page": 58
+      },
+      {
+        "id": "mat-da-atos-003",
+        "number": 3,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "SELECON",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(SELECON/PREF SINOP/FISCAL TRIBUTÁRIO/2025) O ato administrativo é composto de elementos que lhe dão validade, entre os quais se insere aquele que define que o ato seja praticado por agente legalmente habilitado para praticá-lo. Esse elemento é denominado:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "objeto"
+          },
+          {
+            "letter": "B",
+            "text": "finalidade"
+          },
+          {
+            "letter": "C",
+            "text": "capacidade"
+          },
+          {
+            "letter": "D",
+            "text": "competência"
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. O elemento que estabelece que o ato deve ser praticado por agente legalmente habilitado para praticá-lo é a competência. A competência pode ser conceituada como o poder, definido em lei, para que um agente público possa praticar determinados atos administrativos.",
+        "page": 58
+      },
+      {
+        "id": "mat-da-atos-004",
+        "number": 4,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "UNESC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(UNESC/FESPORTE/TÉCNICO ADMINISTRATIVO II/2025) Os atos administrativos são instrumentos essenciais para a concretização das atividades da administração pública. Eles possuem requisitos fundamentais que garantem sua validade e eficácia. Analise as afirmações a seguir e marque-as como Verdadeiras (V) ou Falsas (F):\n\n( ) Competência.\n( ) Forma.\n( ) Motivo.\n( ) Finalidade.\n\nApós análise, assinale a alternativa que apresenta a sequência correta dos itens acima, de cima para baixo.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V, V, F, F."
+          },
+          {
+            "letter": "B",
+            "text": "F, F, V, F."
+          },
+          {
+            "letter": "C",
+            "text": "V, F, V, V."
+          },
+          {
+            "letter": "D",
+            "text": "V, V, V, V."
+          },
+          {
+            "letter": "E",
+            "text": "F, F, F, F."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Todos os itens propostos são requisitos ou elementos dos atos administrativos. Além da competência, da forma, do motivo e da finalidade, os atos têm como elemento o objeto. Logo, todos os itens estão corretos.",
+        "page": 58
+      },
+      {
+        "id": "mat-da-atos-005",
+        "number": 5,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/PREF TANGARÁ DA SERRA/ADMINISTRADOR/2025) Uma autoridade administrativa utiliza o poder que lhe foi conferido para um fim diverso daquele previsto na lei, buscando beneficiar interesses pessoais em vez de atender ao interesse público. Esse comportamento caracteriza um desvio de poder que está relacionado a um vício em qual elemento do ato administrativo?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Competência."
+          },
+          {
+            "letter": "B",
+            "text": "Forma."
+          },
+          {
+            "letter": "C",
+            "text": "Motivo."
+          },
+          {
+            "letter": "D",
+            "text": "Finalidade."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Quando o agente público edita um ato com finalidade estranha ao interesse público, estamos diante do desvio de poder, vício que afeta diretamente o requisito finalidade.",
+        "page": 59
+      },
+      {
+        "id": "mat-da-atos-006",
+        "number": 6,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/PREF SANTA ROSA/AGENTE DE CONTROLE INTERNO/2025) São elementos, ou requisitos, de validade dos atos administrativos, EXCETO:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Competência."
+          },
+          {
+            "letter": "B",
+            "text": "Finalidade."
+          },
+          {
+            "letter": "C",
+            "text": "Objeto."
+          },
+          {
+            "letter": "D",
+            "text": "Publicidade."
+          },
+          {
+            "letter": "E",
+            "text": "Motivo."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Cinco são os elementos dos atos administrativos, a saber: competência, finalidade, forma, motivo e objeto. Dentre as alternativas apresentadas, apenas a Letra D (publicidade) não reflete um destes requisitos ou elementos.",
+        "page": 59
+      },
+      {
+        "id": "mat-da-atos-007",
+        "number": 7,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/PREF TANGARÁ DA SERRA/TÉCNICO EM GESTÃO EDUCACIONAL/2025) Meirelles (2018) define que são cinco os requisitos necessários para a formação do ato administrativo. Segundo o autor, entre esses requisitos está aquele que é a condição primeira da validade do ato administrativo, posto que nenhum ato, discricionário ou vinculado, pode ser realizado sem que o agente disponha de poder legal para praticá-lo. Esse requisito é chamado de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Competência."
+          },
+          {
+            "letter": "B",
+            "text": "Finalidade."
+          },
+          {
+            "letter": "C",
+            "text": "Forma."
+          },
+          {
+            "letter": "D",
+            "text": "Motivo."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. O enunciado exige o requisito que é “a condição primeira da validade do ato administrativo, posto que nenhum ato, discricionário ou vinculado, pode ser realizado sem que o agente disponha de poder legal para praticá-lo”. O poder legal para que o agente público possa praticar o ato é a competência. O professor Hely Lopes Meirelles, inclusive, afirma que “Competência – Para a prática do ato administrativo a competência é a condição primeira de sua validade. Nenhum ato – discricionário ou vinculado – pode ser realizado validamente sem que o agente disponha de poder legal para praticá-lo”.",
+        "page": 59
+      },
+      {
+        "id": "mat-da-atos-008",
+        "number": 8,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CESC UFRR",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(CESC UFRR/UFRR/ANALISTA DE TECNOLOGIA DA INFORMAÇÃO/2025) Segundo a análise de elementos dos atos administrativos, há uma lista de elementos habitualmente considerados essenciais, apesar das divergências entre os autores. Com base nas características mencionadas por Celso Antônio Bandeira de Mello, assinale a alternativa que apresenta corretamente os elementos frequentemente reconhecidos como essenciais:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Sujeito, forma, objeto, processo e finalidade."
+          },
+          {
+            "letter": "B",
+            "text": "Sujeito, forma, objeto, motivo e finalidade."
+          },
+          {
+            "letter": "C",
+            "text": "Sujeito, objetivo, objeto, motivação e vontade."
+          },
+          {
+            "letter": "D",
+            "text": "Competência, forma, objetivo, motivo e vontade."
+          },
+          {
+            "letter": "E",
+            "text": "Sujeito, processo, objeto, finalidade e situação."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Conforme verificado, cinco são os elementos dos atos administrativos, a saber: competência, finalidade, forma, motivo e objeto. Especificamente em relação à competência, determinados autores administrativistas optam por chamar de “sujeito”. Com base em tais informações, conseguimos verificar que a Letra B é a resposta para a presente questão.",
+        "page": 60
+      },
+      {
+        "id": "mat-da-atos-009",
+        "number": 9,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/IFFAR/ASSISTENTE EM ADMINISTRAÇÃO/2025) Um servidor de um órgão público recebe a solicitação para aplicar uma penalidade administrativa a um servidor que descumpriu normas internas. Antes de tomar qualquer providência, ele verifica os documentos que comprovam a infração cometida e analisa se há justificativa para a punição. Em outras palavras, ele analisa os pressupostos de fato e de direito que justificam a prática do ato. De acordo com a teoria do Direito Administrativo, a atividade realizada pelo servidor público está relacionada a qual elemento do ato administrativo?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Competência."
+          },
+          {
+            "letter": "B",
+            "text": "Objeto."
+          },
+          {
+            "letter": "C",
+            "text": "Forma."
+          },
+          {
+            "letter": "D",
+            "text": "Motivo."
+          },
+          {
+            "letter": "E",
+            "text": "Finalidade."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Observe que o enunciado nos informa que, no caso apresentado, o servidor “analisa os pressupostos de fato e de direito que justificam a prática do ato”. Tais pressupostos, de acordo com a moderna teoria do Direito Administrativo, correspondem ao requisito motivo. Detalhando melhor, os pressupostos de fato são os acontecimentos concretos que dão ensejo à prática do ato. Já os pressupostos de direito consistem nas normas legais que autorizam a prática do ato.",
+        "page": 60
+      },
+      {
+        "id": "mat-da-atos-010",
+        "number": 10,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/CAU MG/ASSISTENTE DE FISCALIZAÇÃO/2025) Julgue o item seguinte acerca de análise de processos, atos administrativos, requisição e administração direta, indireta e funcional. Forma e objeto são requisitos necessários à formação do ato administrativo: a forma se refere às formalidades indispensáveis à existência do ato, e o objeto é sempre a criação de situações jurídicas concernentes às pessoas ou atividades sujeitas a ações do poder público.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. Forma e objeto realmente são requisitos necessários à formação do ato administrativo. A forma, conforme mencionado pelo enunciado, se refere às formalidades indispensáveis à existência do ato. O objeto, no entanto, é o efeito jurídico imediato do ato, não estando restrito à criação de situações jurídicas concernentes às pessoas ou atividades sujeitas a ações do poder público. O correto é a afirmação de que o objeto pode consistir (trata-se de uma faculdade, não de uma obrigatoriedade) na criação, modificação, extinção ou declaração de direitos e obrigações.",
+        "page": 60
+      },
+      {
+        "id": "mat-da-atos-011",
+        "number": 11,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "VUNESP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(VUNESP/CÂMARA MUNICIPAL DE PRAIA GRANDE/AGENTE DE CONTRATAÇÃO/2025) A área de contratações da Câmara Municipal do Município X instaurou processo administrativo para viabilizar a contratação de cadeiras, que serão utilizadas no Plenário da Casa. Como há alguns parlamentares com comorbidades ortopédicas e para assegurar que os produtos terão alta qualidade e durabilidade, o setor compras entende que as cadeiras precisam possuir características técnicas específicas. Com base na situação hipotética e na teoria do ato administrativo, é correto afirmar que a exposição das razões que justificam a escolha corresponde",
+        "options": [
+          {
+            "letter": "A",
+            "text": "à motivação do ato."
+          },
+          {
+            "letter": "B",
+            "text": "à forma do ato."
+          },
+          {
+            "letter": "C",
+            "text": "ao objeto do ato."
+          },
+          {
+            "letter": "D",
+            "text": "ao motivo do ato."
+          },
+          {
+            "letter": "E",
+            "text": "à finalidade do ato."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. No caso narrado, a exposição das razões que justificam a escolha corresponde à motivação do ato. Basicamente, a motivação é a exteriorização da forma, ou seja, a declaração das razões que levaram à edição do ato.",
+        "page": 60
+      },
+      {
+        "id": "mat-da-atos-012",
+        "number": 12,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/TRF 6/TÉCNICO JUDICIÁRIO/APOIO ESPECIALIZADO/CONTABILIDADE/2025) Acerca da análise e melhoria de processos, da administração direta e indireta, dos atos administrativos e da requisição, julgue o item a seguir. A imperatividade é uma das características do ato administrativo em decorrência do poder da administração pública de executar diretamente os próprios atos.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. A característica do ato administrativo de executar diretamente os próprios atos decorre do atributo da autoexecutoriedade, e não da imperatividade. A imperatividade, por sua vez, consiste na possibilidade da administração criar, unilateralmente, obrigações a terceiros, bem como impor restrições aos administrados independente de ter ocorrido a concordância de tais pessoas.",
+        "page": 61
+      },
+      {
+        "id": "mat-da-atos-013",
+        "number": 13,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "INSTITUTO CONSULPAM",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(INSTITUTO CONSULPAM/CFESS/ASSISTENTE TÉCNICO/TESOURARIA/2025) Após constatar que determinado estabelecimento comercial está situado em área que não admite qualquer edificação, por ser ambientalmente protegida, o agente de fiscalização do órgão ambiental municipal determina sua imediata interdição e consequente demolição, sem passar pelo crivo do Poder Judiciário. Tal situação está relacionada ao seguinte atributo dos atos administrativos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Presunção de legitimidade e veracidade."
+          },
+          {
+            "letter": "B",
+            "text": "Imperatividade."
+          },
+          {
+            "letter": "C",
+            "text": "Tipicidade."
+          },
+          {
+            "letter": "D",
+            "text": "Autoexecutoriedade."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. No caso narrado, o agente de fiscalização do órgão ambiental municipal determinou a imediata interdição e consequente demolição, sem passar pelo crivo do Poder Judiciário. Nesta situação, estamos diante de uma manifestação do atributo da autoexecutoriedade, que confere à administração pública a possibilidade de executar certos atos sem precisar de autorização do Poder Judiciário.",
+        "page": 61
+      },
+      {
+        "id": "mat-da-atos-014",
+        "number": 14,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "UNEB",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(UNEB/CBM BA/OFICIAL/2025) Durante uma fiscalização realizada pelo Corpo de Bombeiros, foi determinado o fechamento temporário de um estabelecimento comercial por descumprir normas de segurança contra incêndios. O proprietário, ao questionar a decisão, foi informado que os atos administrativos possuem atributos que garantem sua validade até prova em contrário. Nesse caso, qual é o atributo do ato administrativo que assegura a presunção de que ele foi emitido em conformidade com a Lei?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Imperatividade."
+          },
+          {
+            "letter": "B",
+            "text": "Coercibilidade."
+          },
+          {
+            "letter": "C",
+            "text": "Autoexecutoriedade."
+          },
+          {
+            "letter": "D",
+            "text": "Discricionariedade."
+          },
+          {
+            "letter": "E",
+            "text": "Presunção de veracidade."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. A presunção de legitimidade ou veracidade é uma das principais garantias que a administração dispõe para a prática de seus atos. Por meio deste atributo, todos os atos editados pela administração pública, até que se prove o contrário, são tidos como legítimos e prontos para produzir todos os efeitos para os quais o ato foi editado.",
+        "page": 61
+      },
+      {
+        "id": "mat-da-atos-015",
+        "number": 15,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/ANM/ESPECIALISTA EM RECURSOS MINERAIS/DIREITO/2025) No que se refere aos atos administrativos e à decadência administrativa, considerando, no que couber, a jurisprudência do STJ acerca dos temas, julgue o item seguinte. A imperatividade é a característica do ato administrativo que autoriza a imediata execução do seu conteúdo, independentemente de prévia submissão da matéria ao Poder Judiciário.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. A imediata execução do conteúdo do ato administrativo, independentemente de prévia submissão da matéria ao Poder Judiciário, decorre da autoexecutoriedade, e não da imperatividade. A imperatividade, em breve síntese, é o atributo que permite que o Poder Público possa impor unilateralmente obrigações aos particulares, independentemente de sua concordância.",
+        "page": 61
+      },
+      {
+        "id": "mat-da-atos-016",
+        "number": 16,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEV UECE",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(CEV UECE/PGE CE/TÉCNICO DE REPRESENTAÇÃO JUDICIAL/ADMINISTRAÇÃO/2025) Os atos administrativos são de cumprimento obrigatório independentemente da vontade do destinatário.\n\nEsta característica, que decorre da supremacia do interesse público sobre o privado, denomina-se",
+        "options": [
+          {
+            "letter": "A",
+            "text": "autoexecutoriedade."
+          },
+          {
+            "letter": "B",
+            "text": "coercibilidade tipificada."
+          },
+          {
+            "letter": "C",
+            "text": "imperatividade."
+          },
+          {
+            "letter": "D",
+            "text": "presunção de legitimidade."
+          },
+          {
+            "letter": "E",
+            "text": "tipicidade."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. É em razão do atributo da imperatividade que os atos administrativos são de cumprimento obrigatório, independentemente da vontade do destinatário. Neste contexto, a imperatividade consiste na possibilidade da administração criar, unilateralmente, obrigações a terceiros, bem como impor restrições aos administrados, independente de ter ocorrido a concordância de tais pessoas.",
+        "page": 62
+      },
+      {
+        "id": "mat-da-atos-017",
+        "number": 17,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "QUADRIX",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(QUADRIX/CRO AL/ANALISTA/RECURSOS HUMANOS/2025) Acerca do poder de polícia da Administração Pública, julgue o item a seguir. A autoexecutoriedade é a possibilidade que tem a Administração de, com os próprios meios, pôr em execução suas decisões, sem precisar recorrer previamente ao Poder Judiciário.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. Cuida-se a autoexecutoriedade de atributo extremamente importante para a eficiência da administração pública. Por meio dele, a administração pode exigir o cumprimento de determinados atos administrativos, por parte de seus administrados, sem a necessidade de recorrer ao Poder Judiciário para exigir tal comportamento. Pode, inclusive, utilizar-se da força, quando tal medida se fizer necessário para que suas ordens sejam obedecidas.",
+        "page": 62
+      },
+      {
+        "id": "mat-da-atos-018",
+        "number": 18,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "OBJETIVA CONCURSOS",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(OBJETIVA CONCURSOS/PREF ARVOREZINHA/AUXILIAR ADMINISTRATIVO/2025) Este atributo diz respeito à necessidade de se respeitar a finalidade específica definida na lei para cada espécie de ato administrativo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Tipicidade."
+          },
+          {
+            "letter": "B",
+            "text": "Imperatividade."
+          },
+          {
+            "letter": "C",
+            "text": "Autoexecutoriedade."
+          },
+          {
+            "letter": "D",
+            "text": "Exigibilidade."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. A tipicidade é atributo do ato administrativo que determina que o ato deve corresponder a uma das figuras definidas previamente pela lei, como aptas a produzir determinados resultados, sendo corolário, portanto, do princípio da legalidade.",
+        "page": 62
+      },
+      {
+        "id": "mat-da-atos-019",
+        "number": 19,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/IF AM/TECNÓLOGO EM GESTÃO PÚBLICA/2025) No âmbito da Administração Pública, entende-se que ocorre o ato administrativo _________________ quando a Administração, diante de um caso concreto, aplica os critérios de conveniência e oportunidade. Contudo, há elementos do ato em que isso não é possível, como no elemento _____________, que diz respeito à premissa de que o objetivo sempre será o interesse público.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "discricionário – objeto"
+          },
+          {
+            "letter": "B",
+            "text": "discricionário – forma"
+          },
+          {
+            "letter": "C",
+            "text": "discricionário – finalidade"
+          },
+          {
+            "letter": "D",
+            "text": "vinculado – finalidade"
+          },
+          {
+            "letter": "E",
+            "text": "vinculado – objeto"
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Quando a Administração, diante de um caso concreto, aplica os critérios de conveniência e oportunidade, o resultado será a edição de um ato discricionário. Nem todos os elementos do ato são discricionários. Neste sentido, a competência, a finalidade e a forma sempre estarão presentes, independente da natureza do ato. O elemento ou requisito que diz respeito à premissa de que o objetivo sempre será o interesse público é a finalidade.",
+        "page": 62
+      },
+      {
+        "id": "mat-da-atos-020",
+        "number": 20,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/EMBRAPA/ANALISTA/ASSESSORIA JURÍDICA/ADVOGADO/2025) Julgue o item a seguir, acerca dos atos administrativos. O atributo da presunção de legitimidade dos atos administrativos refere-se aos fatos alegados pela administração pública, sendo um de seus efeitos a inversão do ônus da prova.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. Parte da doutrina divide o atributo da presunção de legitimidade em dois, sendo eles a presunção de veracidade e a presunção de legitimidade. Por meio da presunção de veracidade, todos os fatos alegados pela administração, para a prática do ato, presumem-se verdadeiros. De acordo com a presunção de legitimidade, os atos editados pela administração são considerados em sintonia com o ordenamento jurídico. Corrigindo a questão, podemos verificar que é o atributo da presunção de veracidade (e não o da presunção de legitimidade) que está relacionado com os refere-se aos fatos alegados pela administração pública.",
+        "page": 62
+      },
+      {
+        "id": "mat-da-atos-021",
+        "number": 21,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FGV/DPE RO/ANALISTA DA DEFENSORIA PÚBLICA/2025) João, proprietário de um pequeno restaurante, que funciona como a única fonte de renda de sua família, compareceu à sede da Defensoria Pública no Município Alfa, no interior do Estado de Rondônia, afirmando que agentes públicos compareceram ao local e o interditaram, em razão da inobservância de normas de higiene e salubridade, sem que existisse qualquer ordem judicial para tanto.\n\nNesse contexto, Matheus, Defensor Público, lhe explicou que a Administração pode, de fato, executar diretamente a sua vontade, independentemente da manifestação do Poder Judiciário.\n\nNesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que o Defensor Público explicou a João o atributo da",
+        "options": [
+          {
+            "letter": "A",
+            "text": "presunção absoluta de legitimidade do ato administrativo."
+          },
+          {
+            "letter": "B",
+            "text": "autoexecutoriedade do ato administrativo."
+          },
+          {
+            "letter": "C",
+            "text": "imperatividade do ato administrativo."
+          },
+          {
+            "letter": "D",
+            "text": "coercibilidade do ato administrativo."
+          },
+          {
+            "letter": "E",
+            "text": "exigibilidade do ato administrativo."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A execução direta da vontade da Administração Pública, independentemente da manifestação do Poder Judiciário, é medida que decorre do princípio da autoexecutoriedade. A professora Di Pietro afirma, inclusive, que “Consiste a autoexecutoriedade em atributo pelo qual o ato administrativo pode ser posto em execução pela própria Administração Pública, sem necessidade de intervenção do Poder Judiciário”.",
+        "page": 63
+      },
+      {
+        "id": "mat-da-atos-022",
+        "number": 22,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/FUB/ADMINISTRADOR/2025) Considerando que o Estado é um conjunto de instituições de decisão e de execução, julgue o item a seguir, acerca da administração direta, indireta, fundacional e dos atos administrativos. A presunção de legalidade é uma das prerrogativas inerentes aos atos administrativos e pode ser desconstituída se um interessado demonstrar a existência de vício de competência, de forma, de motivo, de objeto ou de finalidade.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. A presunção de legitimidade é uma das principais garantias que a administração dispõe para a prática de seus atos. Por meio deste atributo, todos os atos editados pela administração pública, até que se prove o contrário, são tidos como legítimos e prontos para produzir todos os efeitos para os quais o ato foi editado. Esta presunção, no entanto, não é absoluta, sendo admitida prova em contrário. Por isso mesmo, costuma-se afirmar que se trata de uma presunção relativa, também conhecida como juris tantum (que admite prova em contrário), e que, com a edição do ato administrativo, ocorre a inversão do ônus da prova, cabendo ao particular que se sentir lesado provar à administração que o ato editado causa a ele alguma espécie de dano ou prejuízo.",
+        "page": 63
+      },
+      {
+        "id": "mat-da-atos-023",
+        "number": 23,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/IFFAR/ASSISTENTE EM ADMINISTRAÇÃO/2025) Um cidadão recebe uma notificação da prefeitura determinando a remoção de uma construção irregular em um espaço público. Mesmo sem concordar com a decisão, ele é obrigado a cumprir a ordem, pois o ato foi emitido pela administração pública dentro de sua competência legal, sem necessidade de consentimento prévio do administrado. O atributo do ato administrativo presente nessa situação é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Veracidade."
+          },
+          {
+            "letter": "B",
+            "text": "Presunção de legitimidade."
+          },
+          {
+            "letter": "C",
+            "text": "Tipicidade."
+          },
+          {
+            "letter": "D",
+            "text": "Discricionariedade."
+          },
+          {
+            "letter": "E",
+            "text": "Imperatividade."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. No caso concreto apresentado, estamos diante de uma medida adotada pelo Poder Público e que deve ser observada pelo particular. Mesmo sem concordar com a decisão, ele é obrigado a cumprir a ordem, pois o ato foi emitido pela administração pública dentro de sua competência legal, sem necessidade de consentimento prévio do administrado. E essa obrigatoriedade de concordância decorre do atributo da imperatividade.",
+        "page": 63
+      },
+      {
+        "id": "mat-da-atos-024",
+        "number": 24,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/PREF ARATIBA/FISCAL FAZENDÁRIO/2025) Conforme a lição de Celso Spitzcovsky (2022): “enquanto os particulares, para a defesa de seus direitos, necessitam bater às portas do Poder Judiciário a fim de evitar a caracterização do crime de exercício arbitrário das próprias razões, a Administração Pública pode executar sozinha seus próprios atos, sem passar pelo crivo prévio do Judiciário”. Trata-se do atributo denominado:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Imperatividade."
+          },
+          {
+            "letter": "B",
+            "text": "Presunção de legitimidade."
+          },
+          {
+            "letter": "C",
+            "text": "Autoexecutoriedade."
+          },
+          {
+            "letter": "D",
+            "text": "Tipicidade."
+          },
+          {
+            "letter": "E",
+            "text": "Coercibilidade."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. O enunciado afirma que a “Administração Pública pode executar sozinha seus próprios atos, sem passar pelo crivo prévio do Judiciário”. Aqui, temos uma manifestação direta do atributo da autoexecutoriedade.",
+        "page": 63
+      },
+      {
+        "id": "mat-da-atos-025",
+        "number": 25,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "QUADRIX",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(QUADRIX/CRC SP/ANALISTA ADMINISTRATIVO/2025) Acerca dos atributos dos atos administrativos, julgue o item a seguir. A presunção de veracidade e legitimidade do ato administrativo é absoluta, uma vez que a lei não concede margem de atuação para o agente público, sendo, portanto, incontestável perante o Poder Judiciário.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. A presunção de veracidade e legitimidade do ato administrativo não é absoluta, mas sim relativa, admitindo prova em contrário. Por isso mesmo, costuma-se afirmar que se trata de uma presunção conhecida como juris tantum (que admite prova em contrário), e que, com a edição do ato administrativo, ocorre a inversão do ônus da prova, cabendo ao particular que se sentir lesado provar à administração que o ato editado causa a ele alguma espécie de dano ou prejuízo.",
+        "page": 64
+      },
+      {
+        "id": "mat-da-atos-026",
+        "number": 26,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PREF CARAGUATATUBA/ADVOGADO/2024) Ao estudar direito administrativo para concurso público, Elizabeth verificou que a doutrina administrativista distingue o ato administrativo do fato administrativo, de modo que concluiu, corretamente, que é exemplo desse último",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a sanção de demissão."
+          },
+          {
+            "letter": "B",
+            "text": "a multa administrativa."
+          },
+          {
+            "letter": "C",
+            "text": "a licença profissional."
+          },
+          {
+            "letter": "D",
+            "text": "o Decreto editado para a fiel execução da lei."
+          },
+          {
+            "letter": "E",
+            "text": "a desapropriação indireta."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Os atos administrativos não manifestações unilaterais de vontade da Administração Pública. Os fatos administrativos, por sua vez, são realizações materiais e concretas da administração, podendo ser alcançados tanto por meio da edição de atos administrativos quanto pela realização de eventos alheios à vontade do Poder Público. Analisando as alternativas, é possível verificar que a aplicação da sanção de demissão ou de uma multa administrativa (Letras A e B, respectivamente), são manifestações diretas da Administração Pública. Logo, são classificadas como atos administrativos. Na Letra C, temos a concessão de uma licença, que igualmente implica na manifestação de vontade do Poder Público, algo que também ocorre ao editar um decreto destinado a executar uma lei (Letra D). A única situação em que o fato administrativo está configurado é na Letra E (desapropriação indireta). Nesta modalidade de desapropriação, o Poder Público se apropria de bem particular sem a observância do procedimento legal para desapropriação. Logo, estamos diante de algo que, ainda que gere efeitos jurídicos, não decorre de um ato administrativo, ou seja, da vontade administrativa.",
+        "page": 64
+      },
+      {
+        "id": "mat-da-atos-027",
+        "number": 27,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PREF CARAGUATATUBA/ADVOGADO/2024) A sociedade Alfa pleiteou um ato discricionário perante a Administração Pública Municipal, de modo que cabe ao órgão competente analisar da conveniência e oportunidade para fins de deferimento do pedido formulado, no âmbito do mérito administrativo.\n\nDiante dessa situação hipotética, é correto afirmar que os elementos do ato administrativo que integram o respectivo mérito são",
+        "options": [
+          {
+            "letter": "A",
+            "text": "competência e finalidade."
+          },
+          {
+            "letter": "B",
+            "text": "motivo e objeto."
+          },
+          {
+            "letter": "C",
+            "text": "forma e objeto."
+          },
+          {
+            "letter": "D",
+            "text": "competência e motivo."
+          },
+          {
+            "letter": "E",
+            "text": "finalidade e forma."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Os elementos do ato administrativo que integram o respectivo mérito são o motivo e o objeto. É por meio destes dois requisitos que o Poder Público consegue analisar, quando for o caso, a conveniência e a oportunidade do ato administrativo.",
+        "page": 64
+      },
+      {
+        "id": "mat-da-atos-028",
+        "number": 28,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CÂMARA MUNICIPAL DE SÃO PAULO/PROCURADOR LEGISLATIVO/2024) Imagine uma situação em que a lei exija a exposição dos fatos e fundamentos jurídicos para certa decisão administrativa, enquanto aspecto não essencial ao ato administrativo correspondente. Caso a autoridade competente não cumpra a aludida determinação, em situação em que as respectivas razões existam, sejam verdadeiras e congruentes com o ato, é correto afirmar que a mencionada ausência de motivação caracteriza vício no elemento",
+        "options": [
+          {
+            "letter": "A",
+            "text": "motivo, que é passível de convalidação."
+          },
+          {
+            "letter": "B",
+            "text": "finalidade, que não é passível de convalidação."
+          },
+          {
+            "letter": "C",
+            "text": "competência, que não é passível de convalidação."
+          },
+          {
+            "letter": "D",
+            "text": "forma, que é passível de convalidação."
+          },
+          {
+            "letter": "E",
+            "text": "objeto, que é passível de convalidação."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. A exposição dos fatos e fundamentos jurídicos para certa decisão administrativa ocorre com a motivação, que está relacionada com o requisito “forma”. E como estamos diante de um ato em que a exposição é aspecto não essencial ao ato administrativo correspondente, a ausência de motivação, no caso, pode ser objeto de convalidação.",
+        "page": 64
+      },
+      {
+        "id": "mat-da-atos-029",
+        "number": 29,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PC SC/PSICÓLOGO/2024) Existem elementos do ato administrativo que são vinculados, mesmo nas situações em que o ato é discricionário, de modo a viabilizar, inclusive, o controle jurisdicional de legalidade a ser exercido nesse último caso. Entre tais elementos vinculados, destacam-se",
+        "options": [
+          {
+            "letter": "A",
+            "text": "competência e finalidade."
+          },
+          {
+            "letter": "B",
+            "text": "motivo e objeto."
+          },
+          {
+            "letter": "C",
+            "text": "objeto e competência."
+          },
+          {
+            "letter": "D",
+            "text": "finalidade e motivo."
+          },
+          {
+            "letter": "E",
+            "text": "competência e motivo."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Dentre os cinco elementos dos atos administrativos (competência, finalidade, forma, motivo e objeto), dois deles são classificados como discricionários, a saber: motivo e objeto. Os outros três (competência, finalidade, forma) são classificados como vinculados, uma vez que sempre estarão presentes nos atos administrativos. Analisando as alternativas propostas, é possível verificar que a Letra A é a que estabelece, corretamente, dois dos elementos vinculados dos atos administrativos.",
+        "page": 65
+      },
+      {
+        "id": "mat-da-atos-030",
+        "number": 30,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TJ MS/ANALISTA JUDICIÁRIO/2024) Em decorrência de razões de interesse público, certa autoridade administrativa, no regular exercício de suas atribuições, promoveu a remoção do servidor Aurélio, calcada em critérios objetivos, válidos e idôneos à realização do ato, considerando, ainda, a premente necessidade de servidores na lotação de destino, mas não formalizou, prontamente, a devida motivação de tal ato. Aurélio tem conhecimento de que não houve favoritismos ou perseguições, pois, de acordo com as regras estabelecidas, ele era, realmente, o servidor que poderia ser removido na aludida situação, mas está inconformado com o mencionado ato, pois estava satisfeito no local em que trabalhava, de modo que pretende suscitar que a ausência de justificativa caracteriza defeito insanável do ato administrativo.\n\nNesse contexto, a ausência de motivação na aludida remoção corresponde a vício no elemento:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "forma;"
+          },
+          {
+            "letter": "B",
+            "text": "motivo;"
+          },
+          {
+            "letter": "C",
+            "text": "objeto;"
+          },
+          {
+            "letter": "D",
+            "text": "competência;"
+          },
+          {
+            "letter": "E",
+            "text": "finalidade."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Para fins de prova, toda e qualquer questão que mencione a ausência de motivação deve ser respondida com base no vício no elemento ou requisito “forma”. Logo, a Letra A é a resposta da questão.",
+        "page": 65
+      },
+      {
+        "id": "mat-da-atos-031",
+        "number": 31,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/ADAB/FISCAL ESTADUAL AGROPECUÁRIO/DEFESA SANITÁRIA E INSPEÇÃO ANIMAL/2024) Após o recebimento de diversas denúncias anônimas, agentes públicos compareceram à farmácia XYZ e verificaram a comercialização de medicamentos falsificados. Com efeito, os fiscais apreenderam os remédios oferecidos aos consumidores em inobservância aos regramentos legais aplicáveis à espécie, para proteger a saúde das pessoas, de forma a atender o interesse público primário.\n\nNesse cenário, o atendimento do interesse público primário, consubstanciado na proteção da saúde das pessoas, caracteriza o seguinte elemento do ato administrativo de apreensão dos medicamentos falsificados:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Competência."
+          },
+          {
+            "letter": "B",
+            "text": "Finalidade."
+          },
+          {
+            "letter": "C",
+            "text": "Motivo."
+          },
+          {
+            "letter": "D",
+            "text": "Objeto."
+          },
+          {
+            "letter": "E",
+            "text": "Forma."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Duas são as finalidades dos atos administrativos, sendo elas:\n\na) finalidade geral (mediata), que é aquela que norteia toda a administração pública em todas as suas atividades. Tal finalidade pode ser definida como a obrigação que os entes públicos possuem de garantir o bem estar da população, não estando restrita a uma determinada manifestação ou ato, mas sim a todas as atividades do Poder Público.\n\nb) finalidade específica (imediata), que é aquela que o ato administrativo deseja alcançar. Tal finalidade está diretamente relacionada com um ato específico editado pela administração pública. No caso apresentado, a finalidade imediata do ato foi a de destruir os medicamentos que estavam vencidos. Já a finalidade mediata é a de proteger a saúde das pessoas, atendendo com isso ao interesse público primário.",
+        "page": 65
+      },
+      {
+        "id": "mat-da-atos-032",
+        "number": 32,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PM RJ/OFICIAL/2024) João, agente público, realiza fiscalização de rotina em diversos estabelecimentos comerciais, apreendendo dezenas de quilos de alimentos vencidos, inclusive em um restaurante muito famoso no município do Rio de Janeiro. Ao final do dia, João concede uma entrevista a um grande veículo de comunicação, afirmando que a atuação do Poder Público visou à proteção do interesse público primário.\n\nSegundo os entendimentos doutrinário e jurisprudencial dominantes, é correto afirmar que o atendimento do interesse público consiste no(na):",
+        "options": [
+          {
+            "letter": "A",
+            "text": "motivação do ato administrativo;"
+          },
+          {
+            "letter": "B",
+            "text": "finalidade do ato administrativo;"
+          },
+          {
+            "letter": "C",
+            "text": "motivo do ato administrativo;"
+          },
+          {
+            "letter": "D",
+            "text": "forma do ato administrativo;"
+          },
+          {
+            "letter": "E",
+            "text": "objeto do ato administrativo."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Sempre que uma questão exigir o conhecimento do requisito do ato administrativo que é responsável pelo atendimento do interesse público, devemos responder com a “finalidade”. E isso ocorre na medida em que a finalidade de todo e qualquer ato administrativo, em última análise, é a de preservar o bem estar da coletividade.",
+        "page": 66
+      },
+      {
+        "id": "mat-da-atos-033",
+        "number": 33,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PM RJ/SOLDADO/2024) Diversas pessoas, insatisfeitas com a crise econômica vivenciada no Estado Alfa, resolveram fechar ruas para protestar contra o governo. Após horas de manifestação pacífica, a passeata se tornou violenta, com a depredação do patrimônio público. Em assim sendo, dezenas de policiais militares foram convocados, pondo fim aos eventos.\n\nConsiderando o entendimento doutrinário e jurisprudencial dominantes, os policiais militares puderam interromper a passeata, mesmo sem a manifestação do Poder Judiciário, em razão da:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "presunção relativa de veracidade dos atos administrativos;"
+          },
+          {
+            "letter": "B",
+            "text": "autoexecutoriedade dos atos administrativos;"
+          },
+          {
+            "letter": "C",
+            "text": "imperatividade dos atos administrativos;"
+          },
+          {
+            "letter": "D",
+            "text": "coercibilidade dos atos administrativos;"
+          },
+          {
+            "letter": "E",
+            "text": "exigibilidade dos atos administrativos."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Na medida em que os policiais militares puderam interromper a passeata, mesmo sem a manifestação do Poder Judiciário, estamos diante da utilização do atributo da autoexecutoriedade dos atos administrativos. Através deste atributo, as medidas adotadas pela Administração Pública podem ser colocadas em prática de forma célere e eficiente, sem a necessidade de prévia manifestação do Poder Judiciário.",
+        "page": 66
+      },
+      {
+        "id": "mat-da-atos-034",
+        "number": 34,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TJ AP/TÉCNICO JUDICIÁRIO/2024) Ao verificar que certos dados relativos à sociedade Alfa constantes de determinado banco de dados de órgão integrante da Administração Pública não são condizentes com a realidade, seus representantes foram informados de que caberia à sociedade o ônus de demonstrar eventual equívoco atinente a tais informações, em decorrência de certo atributo dos atos administrativos. Nessa situação hipotética, o aludido atributo é o da:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "imperatividade;"
+          },
+          {
+            "letter": "B",
+            "text": "autoexecutoriedade;"
+          },
+          {
+            "letter": "C",
+            "text": "heteroexecutoriedade;"
+          },
+          {
+            "letter": "D",
+            "text": "presunção de veracidade;"
+          },
+          {
+            "letter": "E",
+            "text": "indisponibilidade do interesse público."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. A presunção de legitimidade é uma das principais garantias que a administração dispõe para a prática de seus atos. Por meio deste atributo, todos os atos editados pela administração pública, até que se prove o contrário, são tidos como legítimos e prontos para produzir todos os efeitos para os quais o ato foi editado. Esta presunção, no entanto, não é absoluta, sendo admitida prova em contrário. Por isso mesmo, costuma-se afirmar que se trata de uma presunção relativa, também conhecida como juris tantum (que admite prova em contrário), e que, com a edição do ato administrativo, ocorre a inversão do ônus da prova, cabendo ao particular que se sentir lesado provar à administração que o ato editado causa a ele alguma espécie de dano ou prejuízo. Na situação descrita, a inversão do ônus da prova é medida decorrente do atributo da presunção de legitimidade.",
+        "page": 67
+      },
+      {
+        "id": "mat-da-atos-035",
+        "number": 35,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/ALEP/ADVOGADO/2024) Após explicar em que consiste a imperatividade, Cláudia foi instada a exemplificar uma situação em que o ato administrativo não é dotado de tal atributo, mesmo que realizado em consonância com o ordenamento jurídico, à luz da juridicidade.\n\nDiante dessa situação hipotética, Claudia citou corretamente",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a aplicação de uma multa."
+          },
+          {
+            "letter": "B",
+            "text": "o embargo de uma obra."
+          },
+          {
+            "letter": "C",
+            "text": "a elaboração de parecer."
+          },
+          {
+            "letter": "D",
+            "text": "a edição de um Decreto."
+          },
+          {
+            "letter": "E",
+            "text": "a determinação de uma limitação administrativa."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A imperatividade consiste na possibilidade da administração criar, unilateralmente, obrigações a terceiros, bem como impor restrições aos administrados, independente de ter ocorrido a concordância de tais pessoas. Todas as situações mencionadas nas alternativas, com exceção da Letra C, são exemplos de atos que contam com o atributo da imperatividade. O parecer, por sua vez, é um exemplo de ato enunciativo, ou seja, um ato que apenas expressa uma opinião ou que certifica um fato no âmbito da Administração Pública.",
+        "page": 67
+      },
+      {
+        "id": "mat-da-atos-036",
+        "number": 36,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TRF 1/AGENTE DA POLÍCIA JUDICIAL/2024) Caso verifiquem que determinada manifestação de pessoas está se tornando violenta, de modo a colocar em perigo o patrimônio público e a segurança dos indivíduos, as autoridades competentes têm o poder-dever de atuar para debelar tal situação, sem a necessidade de intervenção judicial, com base em determinado atributo do poder de polícia.\n\nO mencionado atributo é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a heteroexecutoriedade, que corresponde à possibilidade de impor obrigações aos particulares pela manifestação da própria vontade;"
+          },
+          {
+            "letter": "B",
+            "text": "a exigibilidade, que significa a viabilidade de impor aos administrados a realização de determinadas condutas;"
+          },
+          {
+            "letter": "C",
+            "text": "a autoexecutoriedade, que implica a possibilidade de uso da força e imposição de medida por determinação administrativa;"
+          },
+          {
+            "letter": "D",
+            "text": "a coercibilidade, que implica instrumentos firmados em decorrência do livre acordo de vontade entre as partes;"
+          },
+          {
+            "letter": "E",
+            "text": "a consensualidade, que resulta na possibilidade de levar a efeito os seus próprios atos sem a necessidade de intervenção judicial."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A possibilidade das autoridades competentes debelarem uma manifestação violenta sem a necessidade de prévia manifestação do Poder Judiciário decorre do atributo da autoexecutoriedade. Sendo necessário, o atributo autoriza a utilização da força e a imposição de medida por determinação administrativa. Neste caso, o que é levado em conta é o bem estar da coletividade.",
+        "page": 67
+      },
+      {
+        "id": "mat-da-atos-037",
+        "number": 37,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CÂMARA MUNICIPAL DE SÃO PAULO/CONSULTOR LEGISLATIVO/2024) A concessão de licença para dirigir veículos automotores caracteriza-se como",
+        "options": [
+          {
+            "letter": "A",
+            "text": "ato administrativo unilateral e discricionário."
+          },
+          {
+            "letter": "B",
+            "text": "ato administrativo unilateral e vinculado."
+          },
+          {
+            "letter": "C",
+            "text": "ato administrativo bilateral e discricionário."
+          },
+          {
+            "letter": "D",
+            "text": "ato administrativo bilateral e vinculado."
+          },
+          {
+            "letter": "E",
+            "text": "ato administrativo composto e discricionário."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A licença pode ser definida como o ato administrativo vinculado e definitivo, cuja função é conferir direitos ao particular que preencheu todos os requisitos legais. Além disso, a licença, por ser um ato administrativo, é dotada de unilateralidade, ou seja, decorrente, apenas, da manifestação de vontade da Administração Pública.",
+        "page": 68
+      },
+      {
+        "id": "mat-da-atos-038",
+        "number": 38,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PM RJ/SOLDADO/2024) Caio, grande apreciador de armas de fogo, perguntou ao seu irmão, policial militar, quais procedimentos deveria adotar para possuir um revólver, de forma regular, em seu domicílio. O agente da lei, então, explicou, detalhadamente, o caminho que deveria ser percorrido por Caio. Após a observância de todas as formalidades legais, a Administração Pública editou um ato administrativo, manifestando a concordância com o pedido formulado por Caio, autorizando-o a ter a posse de uma arma de fogo em seu domicílio.\n\nConsiderando o entendimento doutrinário e jurisprudencial dominantes, está-se diante de um ato administrativo (de):",
+        "options": [
+          {
+            "letter": "A",
+            "text": "enunciativo;"
+          },
+          {
+            "letter": "B",
+            "text": "ordinatório;"
+          },
+          {
+            "letter": "C",
+            "text": "normativo;"
+          },
+          {
+            "letter": "D",
+            "text": "controle;"
+          },
+          {
+            "letter": "E",
+            "text": "negocial."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. No caso detalhado, a Administração Pública editou um ato administrativo, manifestando a concordância com o pedido formulado por Caio, autorizando-o a ter a posse de uma arma de fogo em seu domicílio. Nesta situação, estamos diante do ato administrativo de autorização, que é classificado pela doutrina como negocial. Apenas complementando, a autorização é um ato unilateral, discricionário e precário, por meio do qual a administração pública possibilita ao particular o exercício de determinada atividade ou serviço ou a utilização de determinados bens.",
+        "page": 68
+      },
+      {
+        "id": "mat-da-atos-039",
+        "number": 39,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/PF/DELEGADO/2025) No que diz respeito aos atos administrativos, julgue o item seguinte. Em decorrência dos atributos da presunção de legitimidade e da imperatividade, o ato administrativo cria obrigações aos administrados desde a sua expedição, produzindo normalmente os seus efeitos, até que — se for o caso — seja anulado pela própria administração pública, de ofício ou por provocação, ou pelo Poder Judiciário.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. Conforme afirmado, em decorrência dos atributos da presunção de legitimidade e da imperatividade, o ato administrativo cria obrigações aos administrados desde a sua expedição. Posteriormente, em caso de ilegalidade, o ato deve ser anulado, medida que pode ocorrer pela Administração Pública que editou o ato (de ofício), ou pelo Poder Judiciário (exigindo-se, neste caso, a provocação por parte da parte interessada).",
+        "page": 68
+      },
+      {
+        "id": "mat-da-atos-040",
+        "number": 40,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "INSTITUTO CONSULPAM",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(INSTITUTO CONSULPAM/CFESS/ASSISTENTE TÉCNICO/TESOURARIA/2025) Sobre a revogação e a anulação de atos administrativos, assinale a alternativa CORRETA:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A revogação é a declaração de nulidade de um ato administrativo que contém vícios de legalidade."
+          },
+          {
+            "letter": "B",
+            "text": "A revogação só pode ser realizada quando o ato administrativo é inválido ou ilegal."
+          },
+          {
+            "letter": "C",
+            "text": "A revogação ocorre quando o ato é válido, mas, segundo critério discricionário da administração, tornou-se inoportuno ou inconveniente."
+          },
+          {
+            "letter": "D",
+            "text": "O Poder Judiciário pode tanto anular como revogar um ato administrativo."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. a) Errada. A declaração de nulidade de um ato administrativo que contém vícios de legalidade ocorre com a anulação, e não com a revogação.\n\nb) Errada. Se o ato administrativo é inválido ou ilegal, o que deve ocorrer é a anulação.\n\nc) Certa. Na revogação, estamos diante de um ato válido e sem ilegalidade, mas que, segundo critérios discricionários da administração, tornou-se inoportuno ou inconveniente, devendo, por isso mesmo, ser retirado do universo jurídico.\n\nd) Errada. O Poder Judiciário pode apenas anular atos administrativos. A revogação somente pode ser realizada pela Administração Pública que o editou.",
+        "page": 68
+      },
+      {
+        "id": "mat-da-atos-041",
+        "number": 41,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "INSTITUTO DARWIN",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(INSTITUTO DARWIN/PREF SANTA CRUZ DO CAPIBARIBE/GUARDA MUNICIPAL/2025) Após a expedição do Ato Administrativo X, diversos guardas municipais se sentiram prejudicados e resolveram se socorrer do Poder Judiciário. No processo judicial, após inúmeros recursos, o caso restou decidido definitivamente no sentido de que o Ato Administrativo X tinha sido ilegal, por não ter concedido prazo para a defesa administrativa dos guardas municipais. Nesse caso, é correto afirmar que",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o Ato Administrativo X tem que ser anulado pela Administração."
+          },
+          {
+            "letter": "B",
+            "text": "o Ato Administrativo X tem que ser revogado pela Administração."
+          },
+          {
+            "letter": "C",
+            "text": "a Administração deverá reconhecer a prescrição do Ato Administrativo X."
+          },
+          {
+            "letter": "D",
+            "text": "a Administração, após juízo de conveniência e oportunidade, poderá reabrir o prazo para a defesa administrativa dos guardas municipais, invalidando o Ato Administrativo X."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. a) Certa. Considerando que estamos diante de um ato ilegal, a anulação deverá ser realizada.\n\nb) Errada. A revogação não está relacionada com a ilegalidade, mas sim com um juízo de conveniência e oportunidade da Administração Pública.\n\nc) Errada. Não há que se falar em prescrição na situação mencionada, uma vez que o ato deve ser anulado.\n\nd) Errada. O juízo de conveniência e oportunidade é utilizado na revogação, e não em situações de ilegalidade, como no caso apresentado pela questão.",
+        "page": 69
+      },
+      {
+        "id": "mat-da-atos-042",
+        "number": 42,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CEBRASPE/ICMBIO/ANALISTA AMBIENTAL/2025) Caio, servidor público federal, mantinha sob sua chefia imediata sua irmã Maria, que ocupava cargo de confiança. O chefe da repartição, ao tomar conhecimento da situação, instaurou processo administrativo disciplinar para apurar a conduta de Caio, concedendo-lhe ampla defesa e contraditório. Ao final do processo, o chefe da repartição proferiu decisão aplicando a Caio pena disciplinar de advertência, tendo indicado os pressupostos de fato, porém deixado de indicar os pressupostos de direito que ensejaram a sua decisão. Caio interpôs recurso contra a decisão citada, requerendo a sua nulidade tanto por ausência de competência do chefe de repartição quanto por ausência de motivação explícita do ato por este praticado. A partir da situação hipotética apresentada, julgue o item a seguir. A anulação do ato administrativo, conforme foi requerido por Caio, é uma forma de desfazer um ato válido, mas que não é mais conveniente, útil ou oportuno para a administração pública.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. A anulação do ato administrativo, conforme foi requerido por Caio, deve estar fundamentada em razões de ilegalidade. O desfazimento de um ato válido, mas que não é mais conveniente, útil ou oportuno para a administração pública, ocorre com a revogação.",
+        "page": 69
+      },
+      {
+        "id": "mat-da-atos-043",
+        "number": 43,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FUNDATEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FUNDATEC/PREF TANGARÁ DA SERRA/ADMINISTRADOR/2025) Uma prefeitura concede uma licença para o funcionamento de uma casa de shows, desde que o estabelecimento cumpra condições estabelecidas pela legislação municipal, como isolamento acústico adequado e limite máximo de público. Após uma fiscalização, é constatado que a casa de shows descumpriu essas condições, resultando em excessivo barulho e perturbação à vizinhança. Em razão disso, a administração pública decide extinguir a licença anteriormente concedida. Essa situação exemplifica qual forma de extinção do ato administrativo?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Convalidação."
+          },
+          {
+            "letter": "B",
+            "text": "Revogação."
+          },
+          {
+            "letter": "C",
+            "text": "Caducidade."
+          },
+          {
+            "letter": "D",
+            "text": "Cassação."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. O enunciado nos informa que foi constatado que a casa de shows descumpriu determinadas condições, resultando em excessivo barulho e perturbação à vizinhança. Em razão disso, a administração pública decide extinguir a licença anteriormente concedida. Nesta situação, estamos diante da forma de extinção denominada cassação, que, em breve síntese, ocorre quando o beneficiário deixa de atender aos requisitos com os quais anteriormente tinha se obrigado.",
+        "page": 69
+      },
+      {
+        "id": "mat-da-atos-044",
+        "number": 44,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TRF 1/TÉCNICO JUDICIÁRIO/2024) Os atos ordinatórios podem ser compreendidos como aqueles que são editados no exercício do poder hierárquico com o objetivo de disciplinar as relações internas da Administração Pública.\n\nNo âmbito de tal espécie de ato administrativo, é correto indicar como exemplo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "as autorizações;"
+          },
+          {
+            "letter": "B",
+            "text": "os pareceres;"
+          },
+          {
+            "letter": "C",
+            "text": "os avisos;"
+          },
+          {
+            "letter": "D",
+            "text": "as demissões;"
+          },
+          {
+            "letter": "E",
+            "text": "as multas."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Atos ordinatórios nada mais são do que manifestações internas da administração quando da utilização do seu poder hierárquico. Como principais exemplos de atos administrativos ordinatórios, temos as instruções internas, as circulares, os avisos, as portarias, os memorandos e os ofícios.",
+        "page": 70
+      },
+      {
+        "id": "mat-da-atos-045",
+        "number": 45,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PC SC/DELEGADO/2024) Ao realizar a atividade de controle administrativo, a autoridade competente observou as seguintes situações:\n\nI. a sociedade Alfa após obter o regular deferimento de certo ato administrativo praticou infração que deve importar em sua extinção;\n\nII. certo ato discricionário regularmente deferido à sociedade Beta, sem vícios, não mais atende ao interesse público;\n\nIII. determinado ato vinculado deferido em benefício da sociedade Ômega possui vício sanável de competência.\n\nAponte a opção que correlaciona adequadamente a situação descrita à providência a ser adotada pela Administração Pública.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I-cassação; II-revogação; III-convalidação."
+          },
+          {
+            "letter": "B",
+            "text": "I-anulação; II-revogação; III-anulação."
+          },
+          {
+            "letter": "C",
+            "text": "I-revogação; II-anulação; III-convalidação."
+          },
+          {
+            "letter": "D",
+            "text": "I-cassação; II-anulação; III-revogação."
+          },
+          {
+            "letter": "E",
+            "text": "I-anulação; II-convalidação; III-revogação."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. I – Na medida em que a sociedade Alfa praticou infração, a extinção deve ocorrer por meio da cassação. A cassação ocorre quando o beneficiário deixa de atender aos requisitos com os quais anteriormente tinha se obrigado. A cassação é, na imensa maioria das vezes, considerada uma sanção pela doutrina, devido ao seu caráter de desfazimento com base em um não cumprimento de obrigação pelo particular.\n\nII – Considerando que estamos diante de um ato discricionário sem vícios, bem como que este não mais atende ao interesse público, a extinção deverá ocorrer mediante a revogação.\n\nIII – Se o ato possui vício sanável de competência, a medida que deve ser adotada é a convalidação.",
+        "page": 70
+      },
+      {
+        "id": "mat-da-atos-046",
+        "number": 46,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PREF SÃO JOSÉ DOS CAMPOS/AUDITOR TRIBUTÁRIO MUNICIPAL/2024) A Administração Pública do Município Alfa editou ato administrativo proibindo os servidores públicos de se ausentarem da municipalidade, mesmo durante os períodos de folga. Ao tomar ciência dos fatos, João, Vereador, juntou diversas pessoas para que todos protestassem, em conjunto, contra o ato da Prefeitura.\n\nNesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que a Administração Pública poderá",
+        "options": [
+          {
+            "letter": "A",
+            "text": "revogar o ato administrativo, em razão do seu caráter inconveniente e inoportuno, sem prejuízo da possibilidade de revogação pelo Poder Judiciário."
+          },
+          {
+            "letter": "B",
+            "text": "anular o ato administrativo, em razão do seu caráter inconveniente e inoportuno, vedada a intervenção do Poder Judiciário."
+          },
+          {
+            "letter": "C",
+            "text": "revogar o ato administrativo, em razão da sua ilegalidade, sem prejuízo da possibilidade de revogação pelo Poder Judiciário."
+          },
+          {
+            "letter": "D",
+            "text": "anular o ato administrativo, em razão da sua ilegalidade, sem prejuízo da possibilidade de anulação pelo Poder Judiciário."
+          },
+          {
+            "letter": "E",
+            "text": "anular o ato administrativo, em razão da sua ilegalidade, vedada a intervenção do Poder Judiciário."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. O ato que proibiu os servidores públicos de se ausentarem da municipalidade, mesmo durante os períodos de folga, é ilegal, uma vez que toda e qualquer pessoa é livre para deslocar-se pelo território nacional. Logo, o ato editado deverá ser extinto mediante a anulação, medida que pode ser adotada tanto pela Administração Pública (autotutela), quanto pelo Poder Judiciário (desde que provocado). Analisando as alternativas, observa-se que a Letra D é a resposta, de forma que a Administração Pública poderá anular o ato administrativo, em razão da sua ilegalidade, sem prejuízo da possibilidade de anulação pelo Poder Judiciário.",
+        "page": 70
+      },
+      {
+        "id": "mat-da-atos-047",
+        "number": 47,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CÂMARA DOS DEPUTADOS/CONSULTOR LEGISLATIVO/2024) No exercício de suas atribuições relacionadas ao controle interno, Mirela, servidora estável da Câmara dos Deputados, foi questionada acerca da eventual possibilidade de revogação nas seguintes hipóteses:\n\nI. deferimento de certo ato administrativo vinculado;\n\nII. ato precluso em determinado processo administrativo;\n\nIII. ato administrativo cujo prazo já expirou.\n\nNesse contexto, Mirela respondeu corretamente que são irrevogáveis as situações constantes em",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I, II e III."
+          },
+          {
+            "letter": "B",
+            "text": "II e III, apenas."
+          },
+          {
+            "letter": "C",
+            "text": "I, apenas."
+          },
+          {
+            "letter": "D",
+            "text": "I e II, apenas."
+          },
+          {
+            "letter": "E",
+            "text": "I e III, apenas."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. A doutrina identifica uma série de situações em que os atos administrativos não podem ser revogados, sendo elas:\n\na) os atos vinculados, pois a revogação está relacionada com o mérito administrativo; (Item I)\n\nb) os atos já consumados, uma vez que se os efeitos para os quais o ato administrativo foi editado já se esgotaram, não há como revogar o que ocorreu no passado; (Item III)\n\nc) os atos que já geraram direito adquirido;\n\nd) os atos que integram um procedimento administrativo, pois a cada nova fase do procedimento o ato anterior deixa de produzir efeitos; (Item II)\n\ne) os atos denominados como “meros atos administrativos”, que apenas declaram situações que já existem, como a certidão. Logo, todas as situações mencionadas pela questão são hipóteses de atos administrativos irrevogáveis.",
+        "page": 71
+      },
+      {
+        "id": "mat-da-atos-048",
+        "number": 48,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/TJ AP/ANALISTA JUDICIÁRIO/2024) A autoridade competente no âmbito da atividade de controle sugeriu a revogação de todos os atos administrativos que não mais atendam ao interesse público, mas foi indagada acerca da existência de atos que não seriam passíveis de tal modalidade de extinção.\n\nDiante dessa situação hipotética, é correto afirmar que:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "todos os atos administrativos são passíveis de revogação;"
+          },
+          {
+            "letter": "B",
+            "text": "apenas os atos vinculados são passíveis de revogação;"
+          },
+          {
+            "letter": "C",
+            "text": "nenhum ato administrativo é passível de revogação;"
+          },
+          {
+            "letter": "D",
+            "text": "somente os atos discricionários são passíveis de revogação;"
+          },
+          {
+            "letter": "E",
+            "text": "apenas os atos administrativos que já exauriram os seus efeitos não podem ser revogados."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. A revogação é a forma de extinção do ato administrativo pautada na conveniência e na oportunidade. Na revogação, não qualquer tipo de vício, sendo que o motivo da extinção é o interesse da Administração Pública. Consequentemente, apenas os atos discricionários podem ser revogados, uma vez que é nestes atos que há o denominado “mérito administrativo”.",
+        "page": 71
+      },
+      {
+        "id": "mat-da-atos-049",
+        "number": 49,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/CM FORTALEZA/ANALISTA DE GESTÃO DE PESSOAS/2024) Após a publicação de um edital de concurso público para a contratação de novos funcionários, a prefeitura de um município brasileiro se viu diante de um imprevisto: a região foi acometida por um estado de calamidade pública devido a chuvas intensas e inesperadas. Diante dessa situação, a administração municipal passou a reconsiderar a viabilidade de prosseguir com a realização do concurso.\n\nNo caso apresentado, é correto afirmar que a prefeitura",
+        "options": [
+          {
+            "letter": "A",
+            "text": "pode revogar o concurso, em respeito ao princípio da autotutela."
+          },
+          {
+            "letter": "B",
+            "text": "pode anular o concurso, em respeito ao princípio da tutela."
+          },
+          {
+            "letter": "C",
+            "text": "pode adiar o concurso, em respeito ao princípio da impessoalidade."
+          },
+          {
+            "letter": "D",
+            "text": "não pode realizar o concurso, em respeito do princípio da publicidade."
+          },
+          {
+            "letter": "E",
+            "text": "deve realizar o concurso na data estipulada, em função do princípio da razoabilidade."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Na situação narrada, a região onde o concurso seria realizado foi acometida por um estado de calamidade pública devido a chuvas intensas e inesperadas. Neste caso, a Administração Pública, pautada na conveniência, na oportunidade e no interesse público, poderá revogar o edital. A revogação é medida que apenas pode ser realizada pela Administração que editou o ato, sendo decorrência do princípio da autotutela.",
+        "page": 71
+      },
+      {
+        "id": "mat-da-atos-050",
+        "number": 50,
+        "disciplineId": "mat-da-atos-administrativos",
+        "discipline": "Direito Administrativo",
+        "bloco": "Bloco III",
+        "topic": "Atos Administrativos",
+        "banca": "FGV",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(FGV/MINC/ATIVIDADES TÉCNICAS DE SUPORTE/2024) Em observância às formalidades legais, a autoridade administrativa competente, no âmbito do Ministério da Cultura, editou um ato administrativo válido, em contemplação a um pedido formulado pelo artista Caio. Contudo, após alguns meses, o referido ato administrativo foi extinto, pois Caio passou a descumprir, reiteradamente, as condições fixadas pela Administração Pública.\n\nNesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que o ato administrativo foi extinto em razão da",
+        "options": [
+          {
+            "letter": "A",
+            "text": "caducidade."
+          },
+          {
+            "letter": "B",
+            "text": "revogação."
+          },
+          {
+            "letter": "C",
+            "text": "anulação."
+          },
+          {
+            "letter": "D",
+            "text": "cassação."
+          },
+          {
+            "letter": "E",
+            "text": "recusa."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Na medida em que Caio passou a descumprir, reiteradamente, as condições fixadas pela Administração Pública, o ato deve ser extinto com base na cassação. A cassação pode ser entendida como a extinção do ato administrativo que ocorre quando o beneficiário deixa de atender aos requisitos com os quais anteriormente tinha se obrigado. A cassação é, na imensa maioria das vezes, considerada uma sanção pela doutrina, devido ao seu caráter de desfazimento com base em um não cumprimento de obrigação pelo particular.",
+        "page": 72
+      }
+    ]
   }
 ]
