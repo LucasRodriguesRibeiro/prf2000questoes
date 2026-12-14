@@ -8697,5 +8697,737 @@
         "comment": "O examinador misturou o conteúdo do art. 1º com o conteúdo do art. 2º, caput. Até aí, tudo bem. Entretanto, a assertiva torna-se claramente incorreta ao afirmar que a extração de informações com retenção do documento, em caráter excepcional, deve se submeter ao prazo de dez dias, quando, na verdade, esse prazo é de até cinco dias (art. 2º, caput, da Lei n. 5.553/1968)."
       }
     ]
+  },
+  {
+    "id": "ctb-disposicoes-preliminares-snt",
+    "title": "Disposições Preliminares e Sistema Nacional de Trânsito",
+    "subtitle": "Código de Trânsito Brasileiro",
+    "description": "20 questões comentadas (2025) sobre Disposições Preliminares e Sistema Nacional de Trânsito (CTB — Prof. Daniel Barbosa).",
+    "questions": [
+      {
+        "id": "mat-ctb-dpsnt-001",
+        "number": 1,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "IGEDUC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(IGEDUC/PREFEITURA DE FLORES-PE/AGENTE MUNICIPAL DE TRÂNSITO/2025) Durante operação educativa em uma via municipal, o Agente de Trânsito de determinado município percebe a necessidade de implantar nova sinalização de pedestres próxima a uma escola. Considerando o art. 24 do Código de Trânsito Brasileiro (CTB), assinale a alternativa CORRETA.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A atuação municipal se restringe à fiscalização de estacionamentos e parada de veículos."
+          },
+          {
+            "letter": "B",
+            "text": "O município depende de autorização do DENATRAN para alterar qualquer sinalização viária."
+          },
+          {
+            "letter": "C",
+            "text": "Essa competência é exclusiva do órgão estadual de trânsito, cabendo ao município apenas executar ordens superiores."
+          },
+          {
+            "letter": "D",
+            "text": "Compete ao órgão executivo de trânsito municipal planejar, projetar, regulamentar e operar o trânsito de veículos, pedestres e animais, promovendo o desenvolvimento da circulação e segurança."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. CTB — Art. 24: Compete aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição: II – planejar, projetar, regulamentar e operar o trânsito de veículos, de pedestres e de animais e promover o desenvolvimento, temporário ou definitivo, da circulação, da segurança e das áreas de proteção de ciclistas.",
+        "page": 16
+      },
+      {
+        "id": "mat-ctb-dpsnt-002",
+        "number": 2,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "UECE-CEV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(UECE-CEV/PREFEITURA DE TAUÁ-CE/AGENTE DE TRÂNSITO/2025) Segundo o Código de Trânsito Brasileiro, compete aos Conselhos Estaduais de Trânsito:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "aprovar, complementar ou alterar os dispositivos de sinalização e os dispositivos e equipamentos de trânsito."
+          },
+          {
+            "letter": "B",
+            "text": "avocar, para análise e soluções, processos sobre conflitos de competência ou circunscrição, ou, quando necessário, unificar as decisões administrativas."
+          },
+          {
+            "letter": "C",
+            "text": "estabelecer as diretrizes do regimento das Juntas Administrativas de Recursos de Infrações."
+          },
+          {
+            "letter": "D",
+            "text": "acompanhar e coordenar as atividades de administração, educação, engenharia, fiscalização, policiamento ostensivo de trânsito, formação de condutores, registro e licenciamento de veículos."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. CTB — Art. 14: Compete aos Conselhos Estaduais de Trânsito – CETRAN e ao Conselho de Trânsito do Distrito Federal – CONTRANDIFE: VIII – acompanhar e coordenar as atividades de administração, educação, engenharia, fiscalização, policiamento ostensivo de trânsito, formação de condutores, registro e licenciamento de veículos, articulando os órgãos do Sistema no Estado, reportando-se ao CONTRAN. As demais alternativas (A, B e C) são competências do CONTRAN (art. 12).",
+        "page": 16
+      },
+      {
+        "id": "mat-ctb-dpsnt-003",
+        "number": 3,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "ISET",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(ISET/PREFEITURA DE JAGUAQUARA-BA/AGENTE DE TRÂNSITO/2025) O Conselho Nacional de Trânsito (CONTRAN) editou atos normativos disciplinando padrões técnicos, mas foi questionado judicialmente quanto à sua competência para julgamento de recursos. Com base no CTB, assinale a alternativa correta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O CONTRAN julga recursos em última instância."
+          },
+          {
+            "letter": "B",
+            "text": "O CONTRAN julga apenas recursos criminais."
+          },
+          {
+            "letter": "C",
+            "text": "O CONTRAN substitui as JARI."
+          },
+          {
+            "letter": "D",
+            "text": "O CONTRAN apenas executa fiscalizações."
+          },
+          {
+            "letter": "E",
+            "text": "O CONTRAN não possui competência recursal."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. O CONTRAN é o coordenador do Sistema e órgão máximo normativo e consultivo, mas não integra o sistema recursal previsto no CTB (os recursos de penalidades são julgados pelas JARI em 1ª instância e pelos CETRAN/CONTRANDIFE ou colegiado especial em 2ª instância).",
+        "page": 16
+      },
+      {
+        "id": "mat-ctb-dpsnt-004",
+        "number": 4,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "ISET",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(ISET/PREFEITURA DE JAGUAQUARA-BA/AGENTE DE TRÂNSITO/2025) Um Município de pequeno porte, que nunca formalizou sua integração ao Sistema Nacional de Trânsito, passou a autuar condutores por infrações de circulação e aplicar multas diretamente aos motoristas, arrecadando os valores aos cofres municipais. Considerando o CTB, assinale a alternativa correta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A atuação é válida, pois o poder de polícia é inerente ao Município."
+          },
+          {
+            "letter": "B",
+            "text": "O Município pode fiscalizar, mas não arrecadar."
+          },
+          {
+            "letter": "C",
+            "text": "O Município pode apenas aplicar advertências."
+          },
+          {
+            "letter": "D",
+            "text": "O Município pode autuar se houver convênio com o Estado."
+          },
+          {
+            "letter": "E",
+            "text": "O Município não pode exercer nenhuma competência de trânsito sem integração ao SNT."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito do material: Letra D. CTB — Art. 24, VI e § 2º: Para exercer as competências estabelecidas no art. 24, os Municípios deverão integrar-se ao Sistema Nacional de Trânsito, por meio de órgão ou entidade executivos de trânsito ou diretamente por meio da prefeitura municipal (art. 333 do CTB). Observação: o art. 25 do CTB permite convênios entre órgãos/entidades executivos do SNT, mas atenção à redação literal do art. 24, § 2º (que respaldaria a letra E; mantido o gabarito oficial do caderno).",
+        "page": 17
+      },
+      {
+        "id": "mat-ctb-dpsnt-005",
+        "number": 5,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "ISET",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(ISET/PREFEITURA DE JAGUAQUARA-BA/AGENTE DE TRÂNSITO/2025) O Sistema Nacional de Trânsito (SNT) constitui a base organizacional da política de trânsito no país. Durante auditoria realizada por órgão de controle, questionou-se a natureza jurídica do SNT e sua composição federativa. À luz do Código de Trânsito Brasileiro, assinale a alternativa correta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O SNT é um conjunto articulado de órgãos e entidades da União, Estados, DF e Municípios."
+          },
+          {
+            "letter": "B",
+            "text": "O SNT é uma autarquia especial vinculada ao Ministério dos Transportes."
+          },
+          {
+            "letter": "C",
+            "text": "O SNT é órgão exclusivo da União."
+          },
+          {
+            "letter": "D",
+            "text": "O SNT é uma fundação pública de direito privado."
+          },
+          {
+            "letter": "E",
+            "text": "O SNT é órgão subordinado exclusivamente ao CONTRAN."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. CTB — Art. 5º: O Sistema Nacional de Trânsito é o conjunto de órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios que tem por finalidade o exercício das atividades de planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e de recursos e aplicação de penalidades.",
+        "page": 17
+      },
+      {
+        "id": "mat-ctb-dpsnt-006",
+        "number": 6,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "FACET CONCURSOS",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FACET CONCURSOS/PREFEITURA DE MONTEIRO-PB/AGENTE MUNICIPAL DE TRÂNSITO E TRANSPORTE/2025) A Política Nacional de Trânsito, delineada no CTB e reforçada pela Constituição, articula preservação da vida, proteção ambiental e eficiência da circulação. A doutrina das políticas públicas sustenta que tais princípios impõem deveres positivos ao Estado, obrigando órgãos do SNT a atuar de forma coordenada. A jurisprudência do STF reconhece a proteção da vida no trânsito como direito fundamental de eficácia imediata. Considerando esse quadro, qual proposição está correta?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A finalidade primordial do trânsito é garantir eficiência logística, cabendo à proteção da vida apenas função acessória, sem dever institucional de formulação de políticas públicas específicas."
+          },
+          {
+            "letter": "B",
+            "text": "A preservação da vida constitui diretriz essencial, impondo aos órgãos do SNT o dever de implementar ações integradas de engenharia, fiscalização, educação e atendimento emergencial como núcleo da Política Nacional de Trânsito."
+          },
+          {
+            "letter": "C",
+            "text": "A competência para campanhas educativas pertence exclusivamente a órgãos federais, sendo vedada a atuação de municípios na promoção de segurança viária em espaço urbano."
+          },
+          {
+            "letter": "D",
+            "text": "A preservação da vida é responsabilidade apenas dos indivíduos, não havendo corresponsabilidade institucional dos órgãos públicos quanto à segurança no trânsito."
+          },
+          {
+            "letter": "E",
+            "text": "A Política Nacional de Trânsito prioriza exclusivamente transporte de cargas, subordinando a proteção da saúde e da vida a critérios econômicos de circulação rodoviária."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. CTB — Art. 1º, § 5º: Os órgãos e entidades de trânsito pertencentes ao Sistema Nacional de Trânsito darão prioridade em suas ações à defesa da vida, nela incluída a preservação da saúde e do meio-ambiente.",
+        "page": 17
+      },
+      {
+        "id": "mat-ctb-dpsnt-007",
+        "number": 7,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "CEV-URCA",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(CEV-URCA/PREFEITURA DE MAURITI-CE/AGENTE DE TRÂNSITO/2025) De acordo com o art. 7º do Código de Trânsito Brasileiro (CTB), o Sistema Nacional de Trânsito é composto por diversos órgãos e entidades com funções normativas, consultivas, executivas e fiscalizadoras. Com base nessa informação, assinale a alternativa que apresenta um órgão que NÃO integra o Sistema Nacional de Trânsito:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Conselho Nacional de Trânsito (CONTRAN)."
+          },
+          {
+            "letter": "B",
+            "text": "Polícia Rodoviária Federal."
+          },
+          {
+            "letter": "C",
+            "text": "Conselhos Estaduais de Trânsito (CETRAN) e Conselho de Trânsito do Distrito Federal (CONTRANDIFE)."
+          },
+          {
+            "letter": "D",
+            "text": "Agência Nacional de Transporte Urbano (ANTU)."
+          },
+          {
+            "letter": "E",
+            "text": "Juntas Administrativas de Recursos de Infrações (JARI)."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. CTB — Art. 7º: Compõem o SNT: I – CONTRAN; II – CETRAN e CONTRANDIFE; III – órgãos e entidades executivos de trânsito da União, Estados, DF e Municípios; IV – órgãos e entidades executivos rodoviários da União, Estados, DF e Municípios; V – Polícia Rodoviária Federal; VI – Polícias Militares dos Estados e do DF; VII – JARI. A \"Agência Nacional de Transporte Urbano (ANTU)\" não integra o SNT.",
+        "page": 18
+      },
+      {
+        "id": "mat-ctb-dpsnt-008",
+        "number": 8,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "CEV-URCA",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(CEV-URCA/PREFEITURA DE MAURITI-CE/AGENTE DE TRÂNSITO/2025) Assinale a alternativa que apresenta corretamente um dos objetivos básicos do Sistema Nacional de Trânsito:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "estabelecer somente diretrizes voltadas à segurança viária, sem considerar a fluidez, o conforto ou a defesa ambiental."
+          },
+          {
+            "letter": "B",
+            "text": "estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento."
+          },
+          {
+            "letter": "C",
+            "text": "elaborar planos e programas voltados exclusivamente à redução de acidentes e à punição de condutores infratores, não permeando outras áreas."
+          },
+          {
+            "letter": "D",
+            "text": "responsável por elaborar formas de arrecadação de multas e taxas de licenciamento, como forma de manutenção do sistema viário nacional, sem outra finalidade."
+          },
+          {
+            "letter": "E",
+            "text": "estabelecer diretrizes de trânsito voltadas apenas à circulação de veículos automotores, desconsiderando pedestres e ciclistas."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. CTB — Art. 6º: São objetivos básicos do Sistema Nacional de Trânsito: I – estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento; II – fixar, mediante normas e procedimentos, a padronização de critérios técnicos, financeiros e administrativos para a execução das atividades de trânsito; III – estabelecer a sistemática de fluxos permanentes de informações entre os seus diversos órgãos e entidades.",
+        "page": 18
+      },
+      {
+        "id": "mat-ctb-dpsnt-009",
+        "number": 9,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "EDUCA",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(EDUCA/PREFEITURA DE BREJO DO CRUZ-PB/TRATORISTA/2025) De acordo com o art. 21 do Código de Trânsito Brasileiro, compete aos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios, no âmbito de sua circunscrição, entre outros, EXCETO:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Arrecadar valores provenientes de estada e remoção de veículos e objetos, e escolta de veículos de cargas superdimensionadas ou perigosas;"
+          },
+          {
+            "letter": "B",
+            "text": "Implantar, manter e operar o sistema de sinalização, os dispositivos e os equipamentos de controle viário;"
+          },
+          {
+            "letter": "C",
+            "text": "Credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível."
+          },
+          {
+            "letter": "D",
+            "text": "Estabelecer, em conjunto com os órgãos de policiamento ostensivo de trânsito, as respectivas diretrizes para o policiamento ostensivo de trânsito."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível compete à Polícia Rodoviária Federal (art. 20, V, CTB) e aos órgãos executivos de trânsito dos Municípios (art. 24, XI), não constando no art. 21 (executivos rodoviários).",
+        "page": 18
+      },
+      {
+        "id": "mat-ctb-dpsnt-010",
+        "number": 10,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "QUADRIX",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(QUADRIX/FUNDAÇÃO DO ABC/MOTORISTA/2025) O Sistema Nacional de Trânsito é o conjunto de órgãos e entidades da União, dos estados, do Distrito Federal e dos municípios que tem por finalidade o exercício das atividades de planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e de recursos e aplicação de penalidades. Com base nessas informações e nas disposições legais acerca desse sistema, assinale a opção correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Os membros do Contran são nomeados pelos governadores dos estados."
+          },
+          {
+            "letter": "B",
+            "text": "O Centran será presidido pelo ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito da União."
+          },
+          {
+            "letter": "C",
+            "text": "O Contrandife é um órgão normatizador do Sistema Municipal de Trânsito, cuja principal competência é decidir, em última instância, os recursos interpostos pelos infratores."
+          },
+          {
+            "letter": "D",
+            "text": "As Juntas Administrativas de Recursos de Infrações são órgãos normativos, consultivos e coordenadores subordinados ao Contran."
+          },
+          {
+            "letter": "E",
+            "text": "As polícias militares dos estados e do Distrito Federal compõem o Sistema Nacional de Trânsito."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. a) Errada: membros dos CETRAN e CONTRANDIFE são nomeados pelos governadores (art. 15, § 1º). b) Errada: o CONTRAN (e não o CETRAN) é presidido pelo Ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito da União (art. 10, § 3º-A). c) Errada: o CONTRANDIFE é órgão normativo, consultivo e coordenador do DF (art. 7º, II). d) Errada: CETRAN e CONTRANDIFE são órgãos normativos, consultivos e coordenadores; JARI são órgãos colegiados julgadores de recursos. e) Certa: art. 7º, VI, CTB — as Polícias Militares dos Estados e do Distrito Federal compõem o SNT.",
+        "page": 19
+      },
+      {
+        "id": "mat-ctb-dpsnt-011",
+        "number": 11,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "AVANÇA SP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(AVANÇA SP/PREFEITURA DE ITAPECERICA DA SERRA-SP/ENGENHEIRO DE TRÁFEGO/2025) De acordo com o Código de Trânsito Brasileiro, cabe a um órgão estabelecer as normas e regulamentos a serem adotados em todo o território nacional quando da implementação das soluções adotadas pela Engenharia de Tráfego, assim como padrões a serem praticados por todos os órgãos e entidades do Sistema Nacional de Trânsito. Esse órgão é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Departamento Nacional de Infraestrutura de Transportes (DNIT)."
+          },
+          {
+            "letter": "B",
+            "text": "Conselho Nacional de Trânsito (CONTRAN)."
+          },
+          {
+            "letter": "C",
+            "text": "Departamento Nacional de Trânsito (DENATRAN)."
+          },
+          {
+            "letter": "D",
+            "text": "Polícia Rodoviária Federal (PRF)."
+          },
+          {
+            "letter": "E",
+            "text": "Ministério dos Transportes."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. CTB — Art. 91: O CONTRAN estabelecerá as normas e regulamentos a serem adotados em todo o território nacional quando da implementação das soluções adotadas pela Engenharia de Tráfego, assim como padrões a serem praticados por todos os órgãos e entidades do Sistema Nacional de Trânsito.",
+        "page": 19
+      },
+      {
+        "id": "mat-ctb-dpsnt-012",
+        "number": 12,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "IBPTEC",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(IBPTEC/PREFEITURA DE SÃO SEBASTIÃO DO PASSÉ-BA/AGENTE DE TRÂNSITO E TRANSPORTE/2025) Conforme o Código de Trânsito Brasileiro, indique a alternativa que apresenta corretamente a sigla do órgão máximo normativo e consultivo do Sistema Nacional de Trânsito:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "DENATRAN"
+          },
+          {
+            "letter": "B",
+            "text": "DPRF"
+          },
+          {
+            "letter": "C",
+            "text": "DETRAN"
+          },
+          {
+            "letter": "D",
+            "text": "CONTRAN"
+          },
+          {
+            "letter": "E",
+            "text": "SENATRAN"
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. CTB — Art. 7º, I: Compõe o SNT o Conselho Nacional de Trânsito – CONTRAN, coordenador do Sistema e órgão máximo normativo e consultivo.",
+        "page": 19
+      },
+      {
+        "id": "mat-ctb-dpsnt-013",
+        "number": 13,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "MARANATHA",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(MARANATHA/PREFEITURA DE NOVA OLÍMPIA-PR/MOTORISTA/2025) Comprovada, por meio de sindicância, a deficiência técnica ou administrativa ou a prática constante de atos de improbidade contra a fé pública, contra o patrimônio ou contra a administração pública, o órgão executivo de trânsito da União, mediante aprovação do CONTRAN, assumirá diretamente ou por delegação, a execução total ou parcial das atividades do órgão executivo de trânsito estadual que tenha motivado a investigação, até que as irregularidades sejam:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Pagas."
+          },
+          {
+            "letter": "B",
+            "text": "Ignoradas."
+          },
+          {
+            "letter": "C",
+            "text": "Exoneradas."
+          },
+          {
+            "letter": "D",
+            "text": "Sanadas."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. CTB — Art. 19, § 1º: Comprovada, por meio de sindicância, a deficiência técnica ou administrativa ou a prática constante de atos de improbidade contra a fé pública, contra o patrimônio ou contra a administração pública, o órgão executivo de trânsito da União, mediante aprovação do CONTRAN, assumirá diretamente ou por delegação, a execução total ou parcial das atividades do órgão executivo de trânsito estadual que tenha motivado a investigação, até que as irregularidades sejam sanadas.",
+        "page": 20
+      },
+      {
+        "id": "mat-ctb-dpsnt-014",
+        "number": 14,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "CONSULPAM",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(CONSULPAM/PREFEITURA DE ITAPOÁ-SC/OPERADOR DE MÁQUINAS PESADAS E AUTOMATIZADAS/2025) Os órgãos e entidades executivos do SNT poderão celebrar convênio delegando as atividades, previstas no art. 25 do CTB, com vistas à maior:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Eficiência e à segurança para os usuários da via."
+          },
+          {
+            "letter": "B",
+            "text": "Sustentabilidade e à segurança para os usuários da via."
+          },
+          {
+            "letter": "C",
+            "text": "Rendimento e à segurança para os usuários da via."
+          },
+          {
+            "letter": "D",
+            "text": "Economicidade e à segurança para os usuários da via."
+          },
+          {
+            "letter": "E",
+            "text": "Urbanização e à segurança para os usuários da via."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. CTB — Art. 25: Os órgãos e entidades executivos do Sistema Nacional de Trânsito poderão celebrar convênio delegando as atividades previstas neste Código, com vistas à maior eficiência e à segurança para os usuários da via.",
+        "page": 20
+      },
+      {
+        "id": "mat-ctb-dpsnt-015",
+        "number": 15,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "AVANÇA SP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(AVANÇA SP/FUNDAÇÃO DE SAÚDE DE RIO CLARO-SP/MOTORISTA/2025) Sobre o mandato dos membros do CETRAN e do CONTRANDIFE, conforme o Código de Trânsito Brasileiro, assinale a alternativa correta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O mandato dos membros do CETRAN e do CONTRANDIFE é de quatro anos, sem possibilidade de recondução."
+          },
+          {
+            "letter": "B",
+            "text": "O mandato dos membros do CETRAN e do CONTRANDIFE é de dois anos, admitida a recondução."
+          },
+          {
+            "letter": "C",
+            "text": "O mandato dos membros do CETRAN e do CONTRANDIFE é indefinido e pode ser renovado a qualquer momento."
+          },
+          {
+            "letter": "D",
+            "text": "O mandato dos membros do CETRAN é de dois anos, enquanto o do CONTRANDIFE é de cinco anos."
+          },
+          {
+            "letter": "E",
+            "text": "Não há um prazo definido para o mandato dos membros do CETRAN e do CONTRANDIFE."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. CTB — Art. 15, § 3º: O mandato dos membros do CETRAN e do CONTRANDIFE é de dois anos, admitida a recondução.",
+        "page": 20
+      },
+      {
+        "id": "mat-ctb-dpsnt-016",
+        "number": 16,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "AVANÇA SP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(AVANÇA SP/FUNDAÇÃO DE SAÚDE DE RIO CLARO-SP/MOTORISTA/2025) De acordo com o Código de Trânsito Brasileiro, assinale a alternativa correta. Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais:\n\nI – efetuar levantamento dos locais de sinistros de trânsito e dos serviços de atendimento, socorro e salvamento de vítimas.\nII – implementar as medidas da Política Nacional de Segurança e Educação de Trânsito.\nIII – criar Câmaras Temáticas.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Apenas os itens I e II estão corretos."
+          },
+          {
+            "letter": "B",
+            "text": "Apenas o item III está correto."
+          },
+          {
+            "letter": "C",
+            "text": "Apenas o item II está correto."
+          },
+          {
+            "letter": "D",
+            "text": "Apenas os itens I e III estão corretos."
+          },
+          {
+            "letter": "E",
+            "text": "Todos os itens estão corretos."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. CTB — Art. 20: Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais: IV – efetuar levantamento dos locais de sinistros de trânsito e dos serviços de atendimento, socorro e salvamento de vítimas; VIII – implementar as medidas da Política Nacional de Segurança e Educação de Trânsito. Já a criação de Câmaras Temáticas (item III) é competência do CONTRAN (art. 12, IV, CTB).",
+        "page": 20
+      },
+      {
+        "id": "mat-ctb-dpsnt-017",
+        "number": 17,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "AVANÇA SP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(AVANÇA SP/FUNDAÇÃO DE SAÚDE DE RIO CLARO-SP/MOTORISTA/2025) Sobre a nomeação dos presidentes dos CETRAN e do CONTRANDIFE, conforme o Código de Trânsito Brasileiro, assinale a alternativa correta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Os presidentes dos CETRAN e do CONTRANDIFE são eleitos pela população."
+          },
+          {
+            "letter": "B",
+            "text": "Os presidentes dos CETRAN e do CONTRANDIFE devem ter experiência comprovada em áreas relacionadas à saúde."
+          },
+          {
+            "letter": "C",
+            "text": "Os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelos Governadores dos Estados e do Distrito Federal, respectivamente, e deverão ter reconhecida experiência em matéria de trânsito."
+          },
+          {
+            "letter": "D",
+            "text": "Os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelo DETRAN, e deverão ter reconhecida experiência em matéria de trânsito."
+          },
+          {
+            "letter": "E",
+            "text": "Os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelo Presidente da República, e deverão ter reconhecida experiência em matéria de trânsito."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. CTB — Art. 15: Os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelos Governadores dos Estados e do Distrito Federal, respectivamente, e deverão ter reconhecida experiência em matéria de trânsito.",
+        "page": 21
+      },
+      {
+        "id": "mat-ctb-dpsnt-018",
+        "number": 18,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "FGV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PREFEITURA DE NITERÓI-RJ/AGENTE DA AUTORIDADE DE TRÂNSITO/2025) O órgão coordenador do Sistema Nacional de Trânsito e que se constitui na entidade máximo normativa e consultiva desse sistema é o/a:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "CENTRADIFE."
+          },
+          {
+            "letter": "B",
+            "text": "CONTRAN."
+          },
+          {
+            "letter": "C",
+            "text": "CETRAN."
+          },
+          {
+            "letter": "D",
+            "text": "DETRAN."
+          },
+          {
+            "letter": "E",
+            "text": "DNIT."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. CTB — Art. 7º, I: O Conselho Nacional de Trânsito – CONTRAN é o coordenador do Sistema Nacional de Trânsito e órgão máximo normativo e consultivo.",
+        "page": 21
+      },
+      {
+        "id": "mat-ctb-dpsnt-019",
+        "number": 19,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "FGV",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(FGV/PREFEITURA DE NITERÓI-RJ/TÉCNICO DE SEGURANÇA DO TRABALHO/2025) Avalie, com base na Lei Federal n. 9.503/1997, que institui o Código de Trânsito Brasileiro, se são objetivos básicos do Sistema Nacional de Trânsito:\n\nI – Estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento.\nII – Fixar, mediante normas e procedimentos, a padronização de critérios técnicos, financeiros e administrativos para a execução das atividades de trânsito.\nIII – Estabelecer a sistemática de fluxos permanentes de informações entre os seus diversos órgãos e entidades, a fim de facilitar o processo decisório e a integração do Sistema.\n\nEstá correto o que se afirma em:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I, apenas."
+          },
+          {
+            "letter": "B",
+            "text": "I e II, apenas."
+          },
+          {
+            "letter": "C",
+            "text": "I e III, apenas."
+          },
+          {
+            "letter": "D",
+            "text": "II e III, apenas."
+          },
+          {
+            "letter": "E",
+            "text": "I, II e III."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Todos os três itens reproduzem literalmente os incisos I, II e III do art. 6º do CTB, que estabelecem os objetivos básicos do Sistema Nacional de Trânsito.",
+        "page": 21
+      },
+      {
+        "id": "mat-ctb-dpsnt-020",
+        "number": 20,
+        "disciplineId": "mat-ctb-disposicoes-preliminares-snt",
+        "discipline": "Código de Trânsito Brasileiro",
+        "bloco": "Bloco II",
+        "topic": "Disposições Preliminares e Sistema Nacional de Trânsito",
+        "banca": "AVANÇA SP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(AVANÇA SP/PREFEITURA DE CERQUILHO-SP/TRATORISTA/2025) O processo de habilitação e as normas relativas à aprendizagem para conduzir veículos automotores e à autorização para conduzir ciclomotores serão regulamentados por qual órgão?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Contran"
+          },
+          {
+            "letter": "B",
+            "text": "Ministério da Agricultura"
+          },
+          {
+            "letter": "C",
+            "text": "INSS"
+          },
+          {
+            "letter": "D",
+            "text": "Banco Central"
+          },
+          {
+            "letter": "E",
+            "text": "Instituto Nacional de Meteorologia"
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. CTB — Art. 12: Compete ao CONTRAN: X – normatizar os procedimentos sobre a aprendizagem, habilitação, expedição de documentos de condutores, e registro e licenciamento de veículos.",
+        "page": 22
+      }
+    ]
   }
 ]
