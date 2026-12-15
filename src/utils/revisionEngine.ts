@@ -144,6 +144,9 @@ export function normalizeCanonicalTopic(topic: string): string {
   if (s === 'Disposições Preliminares e Sistema Nacional de Trânsito') {
     return 'Disposições Preliminares e Sistema Nacional de Trânsito (SNT)';
   }
+  if (s === 'Princípios Fundamentais') {
+    return 'Princípios Fundamentais e Teoria da Constituição';
+  }
   return s;
 }
 

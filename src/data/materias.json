@@ -12882,5 +12882,2200 @@
         "page": 72
       }
     ]
+  },
+  {
+    "id": "dc-principios-fundamentais",
+    "title": "Princípios Fundamentais",
+    "subtitle": "Direito Constitucional",
+    "description": "67 questões comentadas sobre Princípios Fundamentais da CF/88 (Direito Constitucional).",
+    "questions": [
+      {
+        "id": "mat-dc-pf-001",
+        "number": 1,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. NAZARÉ DA MATA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/PREFEITURA DE NAZARÉ DA MATA/AGENTE COMUNITÁRIO DE SAÚDE) Assinale a única alternativa que NÃO apresenta um dos fundamentos da República Federativa do Brasil.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Prevalência dos direitos humanos."
+          },
+          {
+            "letter": "B",
+            "text": "Soberania."
+          },
+          {
+            "letter": "C",
+            "text": "Dignidade da pessoa humana."
+          },
+          {
+            "letter": "D",
+            "text": "Pluralismo político."
+          },
+          {
+            "letter": "E",
+            "text": "Os valores sociais do trabalho e da livre iniciativa."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. a) Errada. Prevalência dos direitos humanos. A prevalência dos direitos humanos não é um fundamento (art. 1º), mas sim um princípio que rege as relações internacionais da República Federativa do Brasil, previsto expressamente no art. 4º, II, da CF/88.\n\nb) Certa. Soberania. (CORRETA): Trata-se do fundamento constante no art. 1º, I, da CF/88.\n\nc) Certa. Dignidade da pessoa humana. Trata-se do fundamento constante no art. 1º, III, da CF/88.\n\nd) Certa. Pluralismo político. Trata-se do fundamento constante no art. 1º, V, da CF/88.\n\ne) Certa. Os valores sociais do trabalho e da livre iniciativa. Trata-se do fundamento constante no art. 1º, IV, da CF/88.",
+        "page": 43
+      },
+      {
+        "id": "mat-dc-pf-002",
+        "number": 2,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE ITAÍ",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/PREFEITURA DE ITAÍ/PROFESSOR DE EDUCAÇÃO BÁSICA) Com base na Constituição da República Federativa do Brasil de 1988, assinale a sequência correta quanto às afirmativas verdadeiras (V) e falsas (F). A República Federativa do Brasil rege-se nas suas relações internacionais a partir de princípios, como:\n\n( ) Independência nacional.\n( ) Igualdade entre os Estados.\n( ) Prevalência dos direitos humanos.\n( ) Intervenção.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V, V, V, F."
+          },
+          {
+            "letter": "B",
+            "text": "F, V, V, V."
+          },
+          {
+            "letter": "C",
+            "text": "V, F, V, F."
+          },
+          {
+            "letter": "D",
+            "text": "V, V, F, F."
+          },
+          {
+            "letter": "E",
+            "text": "F, F, V, V."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. (V) Independência nacional: verdadeiro. É princípio das relações internacionais expressamente previsto no art. 4º, I, da CF/88.\n\n(V) Igualdade entre os Estados: verdadeiro. Princípio previsto no art. 4º, V, da CF/88.\n\n(V) Prevalência dos direitos humanos: verdadeiro. Princípio constante do art. 4º, II, da CF/88.\n\n(F) Intervenção: falso. O princípio adotado pelo Brasil nas relações internacionais é o da não intervenção (art. 4º, IV, da CF/88).",
+        "page": 43
+      },
+      {
+        "id": "mat-dc-pf-003",
+        "number": 3,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CONCURSO",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/PESQUISADOR EM CIÊNCIAS APLICADAS E POLÍTICAS PÚBLICAS/ÁREA: CICLO DE POLÍTICAS PÚBLICAS) Um cidadão entra com um mandado de segurança alegando que o Estado não está respeitando os princípios fundamentais da República ao negar-lhe assistência jurídica gratuita. De acordo com a Constituição Federal, analise as assertivas abaixo e julgue-as em Verdadeiras (V) ou Falsas (F):\n\n( ) A República Federativa do Brasil tem como fundamento a dignidade da pessoa humana.\n( ) A prevalência dos direitos humanos é um princípio que rege o Brasil nas suas relações internacionais.\n\n( ) A assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos é um dever do Estado.\n\n( ) É livre a manifestação do pensamento, sendo permitido o anonimato em casos de denúncia política. Qual alternativa preenche, CORRETAMENTE, de cima para baixo, os parênteses acima?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V – V – V – F."
+          },
+          {
+            "letter": "B",
+            "text": "V – F – V – V."
+          },
+          {
+            "letter": "C",
+            "text": "F – V – F – V."
+          },
+          {
+            "letter": "D",
+            "text": "V – V – F – V."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. (V) A República Federativa do Brasil tem como fundamento a dignidade da pessoa humana: verdadeiro. Conforme preceitua o art. 1º, III, da CF/88.\n\n(V) A prevalência dos direitos humanos é um princípio que rege o Brasil em suas relações internacionais: verdadeiro. Redação exata do art. 4º, II, da CF/88.\n\n(V) A assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos é um dever do Estado: verdadeiro. Prevista entre os direitos fundamentais no art. 5º, LXXIV, da CF/88.\n\n(F) É livre a manifestação do pensamento, sendo vedado o anonimato: falso. O art. 5º, IV, garante a livre manifestação do pensamento, contudo veda o anonimato, sem qualquer exceção para denúncias de natureza política.",
+        "page": 43
+      },
+      {
+        "id": "mat-dc-pf-004",
+        "number": 4,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. SÃO JOSÉ DO CAMPESTRE",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/PREFEITURA DE SÃO JOSÉ DO CAMPESTRE/FARMACÊUTICO) A Constituição Federal estabelece os fundamentos da República Federativa do Brasil e assegura direitos e garantias fundamentais. Considerando o texto constitucional, sem considerar jurisprudência ou doutrina, analise as afirmativas a seguir e preencha as lacunas utilizando “V” para verdadeiras e “F” para as falsas:\n\n( ) A dignidade da pessoa humana constitui fundamento da República Federativa do Brasil.\n( ) O poder emana do povo e é exercido exclusivamente por meio de representantes eleitos.\n( ) Todos são iguais perante a lei, sem distinção de qualquer natureza.\n\nAssinale a alternativa que contém a sequência CORRETA, de cima para baixo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "F, F, V."
+          },
+          {
+            "letter": "B",
+            "text": "V, V, F."
+          },
+          {
+            "letter": "C",
+            "text": "F, V, V."
+          },
+          {
+            "letter": "D",
+            "text": "V, F, V."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. (V) A dignidade da pessoa humana constitui fundamento da República Federativa do Brasil: verdadeiro (art. 1º, III, da CF/88).\n\n(F) O poder emana do povo e é exercido exclusivamente por meio de representantes eleitos: falso. O parágrafo único do art. 1º prevê a democracia participativa: “Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos desta Constituição” (ex.: plebiscito, referendo e iniciativa popular).\n\n(V) Todos são iguais perante a lei, sem distinção de qualquer natureza: verdadeiro. Corresponde à cabeça do art. 5º da CF/88.",
+        "page": 44
+      },
+      {
+        "id": "mat-dc-pf-005",
+        "number": 5,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. PORTO AMAZONAS",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/PREFEITURA DE PORTO AMAZONAS/PSICÓLOGO) Os Princípios Fundamentais da Constituição Federal de 1988, previstos nos arts. 1º a 4º, exercem função estruturante no ordenamento jurídico brasileiro, servindo como critérios de interpretação, integração e controle da atuação estatal. Em nível mais aprofundado, tais princípios também orientam a solução de conflitos entre normas constitucionais e a definição de limites materiais às escolhas políticas do legislador e do administrador público. Considerando a interpretação sistemática dos Princípios Fundamentais e sua aplicação na ordem constitucional brasileira,\n\nassinale a alternativa CORRETA.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Os valores sociais do trabalho e da livre iniciativa revelam a adoção de um modelo constitucional que busca compatibilizar a economia de mercado com a promoção da justiça social, limitando tanto a atuação estatal quanto a iniciativa privada."
+          },
+          {
+            "letter": "B",
+            "text": "O princípio da prevalência dos direitos humanos, previsto no art. 4º da Constituição Federal, possui aplicação exclusivamente externa, não irradiando efeitos sobre a interpretação interna dos direitos fundamentais."
+          },
+          {
+            "letter": "C",
+            "text": "O princípio da dignidade da pessoa humana, embora seja fundamento da República, não pode ser utilizado isoladamente como parâmetro de controle de constitucionalidade, por carecer de densidade normativa suficiente."
+          },
+          {
+            "letter": "D",
+            "text": "O pluralismo político restringe-se à organização partidária, não alcançando manifestações sociais, ideológicas ou culturais alheias ao sistema eleitoral."
+          },
+          {
+            "letter": "E",
+            "text": "A soberania, enquanto fundamento da República Federativa do Brasil, impede a internalização de normas internacionais que restrinjam a atuação do Estado em matérias internas."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. a) Certa. A Constituição consagra a valorização do trabalho humano e a livre iniciativa (Art. 1º, IV), buscando conciliar o desenvolvimento econômico com a justiça social, delimitando tanto o poder de intervenção estatal quanto os abusos do mercado.\n\nb) Errada. O princípio irradia seus efeitos internamente de forma contínua, servindo de vetor hermenêutico para a aplicação e interpretação dos direitos fundamentais da própria Constituição.\n\nc) Errada. É dotado de eficácia jurídica plena e densidade normativa, podendo e devendo atuar como parâmetro para o controle de constitucionalidade de leis e atos normativos.\n\nd) Errada. O pluralismo político abrange não apenas a pluralidade partidária (que é o pluripartidarismo), mas a liberdade de ideias, ideologias, convicções religiosas, culturais e políticas na sociedade.\n\ne) Errada. O Estado brasileiro se submete voluntariamente ao Direito Internacional (como à jurisdição do Tribunal Penal Internacional – Art. 5º, § 4º).",
+        "page": 44
+      },
+      {
+        "id": "mat-dc-pf-006",
+        "number": 6,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE AQUIRAZ",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/PREFEITURA DE AQUIRAZ/GUARDA MUNICIPAL) O art. 4º da Constituição Federal define como o Brasil deve se comportar em suas relações com outros países. Além dos princípios gerais, seu parágrafo único estabelece um objetivo específico para a atuação do país no âmbito regional De acordo com esse dispositivo, assinale a alternativa CORRETA.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O Brasil deve se aliar preferencialmente a potências econômicas da América do Norte e da Europa, buscando acordos comerciais mais vantajosos."
+          },
+          {
+            "letter": "B",
+            "text": "O Brasil deve manter uma política de isolamento em relação aos países vizinhos, a fim de proteger sua soberania e seu mercado interno."
+          },
+          {
+            "letter": "C",
+            "text": "O Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+          },
+          {
+            "letter": "D",
+            "text": "O Brasil tem o dever de liderar uma aliança militar com os países da América do Sul para garantir a defesa do continente contra ameaças externas."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Transcrição exata do parágrafo único do art. 4º da CF/88: “A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações.”",
+        "page": 45
+      },
+      {
+        "id": "mat-dc-pf-007",
+        "number": 7,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "INVESTIGADOR DE POLÍCIA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/INVESTIGADOR DE POLÍCIA) Sobre os princípios fundamentais da Constituição Federal de 1988 marque a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A República Federativa do Brasil se fundamenta na centralização do poder político, considerando o presidencialismo brasileiro."
+          },
+          {
+            "letter": "B",
+            "text": "O texto constitucional prioriza a liberdade econômica e não contempla os valores sociais do trabalho, tratados no âmbito infraconstitucional."
+          },
+          {
+            "letter": "C",
+            "text": "O pluralismo político está entre os fundamentos da República Federativa do Brasil."
+          },
+          {
+            "letter": "D",
+            "text": "Todo o poder emana do povo, que o exerce por meio de representantes eleitos sendo indelegável a delegação."
+          },
+          {
+            "letter": "E",
+            "text": "A dignidade da pessoa humana e a prevalência do capital em face do social são fundamentos da República Federativa do Brasil."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. a) Errada. O Brasil adota a forma de Estado federativa, marcada pela descentralização política entre a União, os estados, o DF e os municípios (art. 1º).\n\nb) Errada. Os valores sociais do trabalho são expressamente colocados lado a lado com a livre iniciativa como fundamento da República (art. 1º, IV).\n\nc) Certa. Previsto expressamente no art. 1º, V, da CF/88.\n\nd) Errada. O texto confunde os termos e desconsidera o exercício direto do poder (art. 1º, parágrafo único).\n\ne) Errada. A Constituição não prevê a “prevalência do capital”, fundamentando-se nos valores sociais do trabalho.",
+        "page": 45
+      },
+      {
+        "id": "mat-dc-pf-008",
+        "number": 8,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CÂMARA DE GOIÂNIA",
+        "year": 2026,
+        "type": "multipla_escolha",
+        "statement": "(2026/CÂMARA DE GOIÂNIA/ANALISTA TÉCNICO LEGISLATIVO) De acordo com o art. 1º da Constituição Federal de 1988, a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como um de seus fundamentos",
+        "options": [
+          {
+            "letter": "A",
+            "text": "os valores sociais do trabalho e da livre iniciativa."
+          },
+          {
+            "letter": "B",
+            "text": "a cooperação entre os povos para o progresso da humanidade."
+          },
+          {
+            "letter": "C",
+            "text": "a defesa da paz."
+          },
+          {
+            "letter": "D",
+            "text": "a independência nacional."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. a) Certa. É um dos fundamentos descritos no art. 1º, IV, da CF/88.\n\nb) Errada. Trata-se de um princípio das relações internacionais (Art. 4º, IX).\n\nc) Errada. Trata-se de um princípio das relações internacionais (Art. 4º, VI).\n\nd) Errada. Trata-se de um princípio das relações internacionais (Art. 4º, I).",
+        "page": 45
+      },
+      {
+        "id": "mat-dc-pf-009",
+        "number": 9,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CRECI RO",
+        "year": 2026,
+        "type": "certo_errado",
+        "statement": "(2026/CRECI RO/ADVOGADO) O preâmbulo da Constituição Federal de 1988 se caracteriza por ser um princípio fundamental que, embora não tenha força normativa cogente, deve nortear o intérprete na análise de seu texto.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. Segundo o entendimento consolidado do Supremo Tribunal Federal, o preâmbulo da Constituição não possui força normativa, não constitui norma de observância obrigatória, não serve de parâmetro para o controle de constitucionalidade e não é considerado princípio fundamental. Trata-se de uma carta de intenções políticas e ideológicas, sem valor jurídico cogente.",
+        "page": 46
+      },
+      {
+        "id": "mat-dc-pf-010",
+        "number": 10,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CRP 16",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CRP 16/ADVOGADO/2025) A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. Trata-se da cópia fiel do parágrafo único do art. 4º da CF/88.",
+        "page": 46
+      },
+      {
+        "id": "mat-dc-pf-011",
+        "number": 11,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CORE SP",
+        "year": 2025,
+        "type": "multipla_escolha",
+        "statement": "(CORE SP/ASSISTENTE JURÍDICO/2025) “Ainda que nos documentos internacionais assumam a forma das primeiras declarações, nos ordenamentos nacionais integram as constituições, adquirindo o caráter concreto de normas jurídicas positivas constitucionais, por isso, subjetivando-se em direito particular de cada povo.” Com base na doutrina e na Constituição Federal de 1988, assinale a opção correta, a respeito dos princípios que regem as relações internacionais do Estado brasileiro.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A supremacia do interesse nacional sobre os direitos humanos é um princípio constitucional das relações internacionais do Brasil."
+          },
+          {
+            "letter": "B",
+            "text": "A concessão de asilo político é vedada pela Constituição Federal de 1988, por representar ingerência em assuntos internos de outros Estados."
+          },
+          {
+            "letter": "C",
+            "text": "A Constituição Federal de 1988 determina que o Brasil deve manter neutralidade absoluta em conflitos internacionais, independentemente de sua natureza."
+          },
+          {
+            "letter": "D",
+            "text": "A Constituição Federal de 1988 prevê que o Brasil deve buscar a integração econômica, política, social e cultural dos povos de todo o continente americano."
+          },
+          {
+            "letter": "E",
+            "text": "A cooperação entre os povos para o progresso da humanidade, prevista na Constituição Federal de 1988, impõe ao Brasil o dever de atuar em fóruns internacionais com vistas à promoção do desenvolvimento sustentável e à redução das desigualdades globais."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. a) Errada. A prevalência dos direitos humanos é um princípio regente das relações internacionais (art. 4º, II). Não há supremacia do interesse nacional sobre os direitos humanos no texto constitucional.\n\nb) Errada. A concessão de asilo político é um princípio expresso regente das relações internacionais brasileiras (art. 4º, X).\n\nc) Errada. A CF prevê a não intervenção e a solução pacífica dos conflitos (art. 4º, IV e VII), mas não existe imposição de neutralidade absoluta.\n\nd) Errada. O foco constitucional de integração é a América Latina (art. 4º, parágrafo único), e não todo o continente americano.\n\ne) Certa. A alternativa E concretiza o art. 4º, IX da CF/88 (cooperação entre os povos para o progresso da humanidade), conectando o mandamento constitucional aos compromissos modernos e supranacionais de sustentabilidade e redução das desigualdades globais.",
+        "page": 46
+      },
+      {
+        "id": "mat-dc-pf-012",
+        "number": 12,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CEBRASPE",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(CESPE/CEBRASPE/TJ PA/ANALISTA JUDICIÁRIO/ÁREA DIREITO/2025) Os princípios fundamentais que regem o Brasil nas relações internacionais previstos na CF constituem meras diretrizes programáticas sem eficácia normativa, não vinculando juridicamente os poderes estatais internos em suas respectivas competências funcionais.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. As normas constitucionais, mesmo as programáticas e de princípios fundamentais, possuem eficácia jurídica (vinculatividade). Elas não são meros conselhos. Servem como vetor interpretativo obrigatório para o legislador e o gestor público, limitando a atuação do Estado e vinculando os poderes públicos internos.",
+        "page": 46
+      },
+      {
+        "id": "mat-dc-pf-013",
+        "number": 13,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "TJ PA",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(TJ PA/OFICIAL DE JUSTIÇA AVALIADOR/2025) O princípio da dignidade da pessoa humana, além de assumir a condição de valor-fonte que conforma o ordenamento constitucional, pode operar simultaneamente como regra constitucional, conforme exemplifica a vedação à tortura e aos tratamentos desumanos e degradantes.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. A questão explora a dupla dimensão normativa da dignidade da pessoa humana. Além de atuar como vetor axiologicamente aberto (princípio-matriz/valor-fonte no art. 1º, III, da CF/88), a dignidade se densifica e ganha aplicação direta e objetiva como regra constitucional em vedações expressas, como a proibição da tortura e de tratamento desumano/degradante (art. 5º, III, da CF/88).",
+        "page": 46
+      },
+      {
+        "id": "mat-dc-pf-014",
+        "number": 14,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "TJ PA",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(TJ PA/ANALISTA JUDICIÁRIO/ÁREA DIREITO/2025) O princípio republicano, embora tradicionalmente caracterizado pela eletividade, temporariedade dos mandatos e responsabilidade dos governantes, opera como estrutura político-organizatória que garante as liberdades fundamentais e assegura o controle do poder, realizando o equilíbrio entre liberdade e ordem na concretização do bem comum através do governo para o povo, diferentemente do paradigma democrático do governo pelo povo.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. A República, como forma de governo, foca na gestão da res publica (coisa pública), na eletividade, temporariedade, responsabilidade governamental e limitação do poder contra a tirania (governo para o povo e controle de abusos). Por seu turno, a Democracia foca na titularidade e no exercício da soberania popular (governo pelo povo — art. 1º, parágrafo único).",
+        "page": 47
+      },
+      {
+        "id": "mat-dc-pf-015",
+        "number": 15,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "TRF 6",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(TRF 6/ANALISTA JUDICIÁRIO/ÁREA: ADMINISTRATIVA/2025) São fundamentos da República Federativa do Brasil, entre outros, a soberania, os valores econômicos do trabalho e da livre iniciativa e o repúdio ao terrorismo e ao racismo.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. São Fundamentos (art. 1º: SO-CI-VAL-PLU): Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho e da livre iniciativa, Pluralismo político. A questão trocou “sociais” por “econômicos”. Além disso, o repúdio ao terrorismo e ao racismo é um princípio das relações internacionais (art. 4º, VIII) e não fundamento da República.",
+        "page": 47
+      },
+      {
+        "id": "mat-dc-pf-016",
+        "number": 16,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "TJ PA",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(TJ PA/ANALISTA JUDICIÁRIO/ÁREA DIREITO/2025) A dignidade da pessoa humana, embora seja um fundamento do Estado democrático de direito brasileiro, não integra o rol das cláusulas pétreas, razão por que pode ser objeto de supressão textual mediante emenda constitucional, desde que respeitado o procedimento qualificado.",
+        "answer": "ERRADO",
+        "comment": "Gabarito: ERRADO. A dignidade da pessoa humana (art. 1º, III) é o cerne do ordenamento constitucional brasileiro e o núcleo duro dos direitos e garantias individuais (art. 60, § 4º, IV). Tentar suprimir o princípio da dignidade da pessoa humana por meio de PEC violaria frontalmente a limitação material explícita (cláusula pétrea) da CF/88, sendo flagrantemente inconstitucional.",
+        "page": 47
+      },
+      {
+        "id": "mat-dc-pf-017",
+        "number": 17,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "TJ PA",
+        "year": 2025,
+        "type": "certo_errado",
+        "statement": "(TJ PA/OFICIAL DE JUSTIÇA AVALIADOR/2025) A cidadania, na condição de princípio fundamental, não se caracteriza meramente pelo status jurídico de um indivíduo de ser cidadão e fruir direitos políticos, pois o Estado democrático pressupõe uma concepção de cidadania ativa e responsável, em sintonia com a dignidade da pessoa humana.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. A questão aborda o conceito amplo de cidadania. A cidadania, nesse conceito alargado, vai muito além do mero direito de votar e ser votado. Trata-se da participação ativa do indivíduo nos negócios da sociedade, do controle social do Estado e do exercício amplo de direitos fundamentais em conformidade com a dignidade humana.",
+        "page": 47
+      },
+      {
+        "id": "mat-dc-pf-018",
+        "number": 18,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CORE-MG",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS DE MINAS GERAIS/ ADVOGADO) O Art. 1º da Constituição de 1988 declara que a República Federativa do Brasil se constitui em um Estado Democrático de Direito. O Estado de Direito pode ser identificado, dentre outros, pelos seguintes fundamentos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Dignidade da pessoa humana, cidadania e garantia dos direitos sociais."
+          },
+          {
+            "letter": "B",
+            "text": "Igualdade jurídica, concentração de poder e controle de constitucionalidade das leis."
+          },
+          {
+            "letter": "C",
+            "text": "Supremacia da legalidade, sistema horizontal de normas jurídicas e separação de poderes."
+          },
+          {
+            "letter": "D",
+            "text": "Legalidade ampla e administrativa, separação de poderes e estabelecimento dos direitos e garantias fundamentais."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Analisando os fundamentos do Estado Democrático de Direito, a alternativa D descreve com precisão suas importantes características, quais sejam, a legalidade (incluindo a administrativa), a separação dos poderes e o respeito aos direitos e garantias fundamentais, elementos centrais desse conceito.",
+        "page": 47
+      },
+      {
+        "id": "mat-dc-pf-019",
+        "number": 19,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "TJ-ALAGOAS",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/TRIBUNAL DE JUSTIÇA DE ALAGOAS/TITULAR DE SERVIÇOS NOTARIAIS E REGISTRAIS – PROVIMENTO) Segundo o art. 3º da Constituição Federal, constitui um dos objetivos fundamentais da República Federativa do Brasil:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a prevalência dos direitos humanos."
+          },
+          {
+            "letter": "B",
+            "text": "a dignidade da pessoa humana."
+          },
+          {
+            "letter": "C",
+            "text": "a independência nacional."
+          },
+          {
+            "letter": "D",
+            "text": "a garantia do desenvolvimento nacional."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Segundo o artigo 3º da Constituição Federal de 1988, os objetivos fundamentais da República Federativa do Brasil incluem: I – construir uma sociedade livre, justa e solidária; II – garantir o desenvolvimento nacional; III – erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; IV – promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+        "page": 47
+      },
+      {
+        "id": "mat-dc-pf-020",
+        "number": 20,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PG-USP",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/Procuradoria Geral da Universidade de São Paulo/Procurador) “A República Federativa do Brasil, formada pela união indissolúvel dos Estados, Municípios e Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos: I – soberania; II – cidadania; III- a dignidade da pessoa humana; IV – os valores sociais do trabalho e da livre iniciativa; V – o pluralismo político”. Artigo 1º, caput, da Constituição Federal de 1988. Assim,",
+        "options": [
+          {
+            "letter": "A",
+            "text": "cidadania constitui o liame jurídico entre o indivíduo e o Estado, fundamentado no princípio democrático."
+          },
+          {
+            "letter": "B",
+            "text": "o princípio federativo designa um modo de exercício do poder político baseado na pluralidade de Estados e Municípios existentes em um dado território."
+          },
+          {
+            "letter": "C",
+            "text": "é característica da Federação Brasileira o direito de secessão, à vista da autonomia constitucionalmente conferida à União, aos Estados, ao Distrito Federal e aos Municípios (art. 18, CF/1988)."
+          },
+          {
+            "letter": "D",
+            "text": "uma das características do governo republicano é a sua base democrática, embora não se possa afirmar que os seus fundamentos sejam os mesmos do Estado Democrático, porque este não constitui um regime mas uma forma de governo."
+          },
+          {
+            "letter": "E",
+            "text": "os trabalhos da Assembleia Nacional Constituinte se desenvolveram ao longo de 20 meses, durante os anos de 1987 e 1988, ao fim dos quais, com a promulgação da Constituição, encerrou-se a fase que se entende por República Nova."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. A cidadania é de fato o vínculo jurídico-político que liga o indivíduo ao Estado, permitindo-lhe participar no exercício do poder (por meio do voto, por exemplo) e gozar de direitos e deveres civis e políticos. Este conceito está fundamentado no princípio democrático, que é um dos pilares do Estado Democrático de Direito.",
+        "page": 48
+      },
+      {
+        "id": "mat-dc-pf-021",
+        "number": 21,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE JAGUARIAÍVA",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/PREFEITURA DE JAGUARIAÍVA/ADVOGADO) Os fundamentos da República Federativa do Brasil são os pilares do ordenamento jurídico. Corresponde a um dos fundamentos da República Federativa do Brasil:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A prevalência dos direitos humanos."
+          },
+          {
+            "letter": "B",
+            "text": "A autodeterminação dos povos."
+          },
+          {
+            "letter": "C",
+            "text": "A erradicação da pobreza."
+          },
+          {
+            "letter": "D",
+            "text": "O pluralismo político."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. Os fundamentos da República Federativa do Brasil estão estabelecidos no artigo 1º da Constituição Federal de 1988, são eles: I – a soberania; II – a cidadania; III – a dignidade da pessoa humana; IV – os valores sociais do trabalho e da livre iniciativa; V – o pluralismo político.",
+        "page": 48
+      },
+      {
+        "id": "mat-dc-pf-022",
+        "number": 22,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. QUATRO PONTES",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/PREFEITURA DE QUATRO PONTES – PR/PROCURADOR JURÍDICO) A Constituição Federal Brasileira vigente estabelece que a República Federativa do Brasil é formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal. Nesse sentido, é CORRETO afirmar ser um dos princípios da República Federativa do Brasil que regem suas relações internacionais.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Constituir uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "B",
+            "text": "Solução pacífica dos conflitos."
+          },
+          {
+            "letter": "C",
+            "text": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          },
+          {
+            "letter": "D",
+            "text": "Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Segundo o art. 4º, da CF/1988, a República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios: I – independência nacional; II – prevalência dos direitos humanos; III – autodeterminação dos povos; IV – não intervenção; V – igualdade entre os Estados; VI – defesa da paz; VII – solução pacífica dos conflitos; VIII – repúdio ao terrorismo e ao racismo; IX – cooperação entre os povos para o progresso da humanidade; X – concessão de asilo político.",
+        "page": 48
+      },
+      {
+        "id": "mat-dc-pf-023",
+        "number": 23,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "TJ-SANTA CATARINA",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/TRIBUNAL DE JUSTIÇA DE SANTA CATARINA/TITULAR DE SERVIÇOS NOTARIAIS E REGISTRAIS – PROVIMENTO) Em relação ao preâmbulo da CF e aos princípios fundamentais nela estabelecidos, assinale a opção correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O preâmbulo da CF tem natureza normativa semelhante à do seu corpo principal e, consequentemente, pode ser utilizado como paradigma para o controle de constitucionalidade."
+          },
+          {
+            "letter": "B",
+            "text": "O Brasil adota a república como sistema de governo, caracterizada pelo caráter eletivo, representativo e transitório dos detentores do poder político e pela responsabilidade dos governantes."
+          },
+          {
+            "letter": "C",
+            "text": "O preâmbulo da CF é norma de repetição obrigatória para todos os estados da Federação."
+          },
+          {
+            "letter": "D",
+            "text": "A dignidade da pessoa humana constitui princípio das relações internacionais."
+          },
+          {
+            "letter": "E",
+            "text": "Em prol da formação de uma comunidade latino-americana de nações, a República Federativa do Brasil deve buscar a integração econômica, política, social e cultural dos povos da América Latina."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Conforme o art. 4º, da CF/1988, “a República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações”.",
+        "page": 49
+      },
+      {
+        "id": "mat-dc-pf-024",
+        "number": 24,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CÂMARA DE GUAMIRANGA",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/CÂMARA DE GUAMIRANGA – PR/ADVOGADO) Adentrando no Direito Constitucional, com base no artigo 1º da nossa Carta Maior, assinale a alternativa a qual não se trata de um princípio fundamental elencado em tal artigo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Dignidade da pessoa humana."
+          },
+          {
+            "letter": "B",
+            "text": "Cidadania."
+          },
+          {
+            "letter": "C",
+            "text": "Legalidade."
+          },
+          {
+            "letter": "D",
+            "text": "Pluralismo político."
+          },
+          {
+            "letter": "E",
+            "text": "Valores sociais do trabalho e da livre iniciativa."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. O único princípio que não se encontra previsto no art. 1º, da CF/1988, é a legalidade.",
+        "page": 49
+      },
+      {
+        "id": "mat-dc-pf-025",
+        "number": 25,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CÂMARA DE SAPUCAIA",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/CÂMARA DE SAPUCAIA – RJ/PROCURADOR JURÍDICO) No final do ano de 2022, o IBGE – Instituto Brasileiro de Geografia e Estatística divulgou a “SÍNTESE DE INDICADORES SOCIAIS – UMA ANÁLISE DAS CONDIÇÕES DE VIDA DA POPULAÇÃO BRASILEIRA”. Por meio dessa publicação foi possível identificar que o número de brasileiros vivendo abaixo da linha da pobreza aumentou nos últimos anos. Considerando este problema social, erradicar a pobreza é, nos termos da Constituição da República Federativa do Brasil de 1988:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Fundamento da República Federativa do Brasil"
+          },
+          {
+            "letter": "B",
+            "text": "Objetivo fundamental da República Federativa do Brasil"
+          },
+          {
+            "letter": "C",
+            "text": "Princípio da República Federativa do Brasil"
+          },
+          {
+            "letter": "D",
+            "text": "Norma sem eficácia"
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A erradicação da pobreza, nos termos da Constituição da República Federativa do Brasil de 1988, é considerada um dos objetivos fundamentais da República Federativa do Brasil, expressamente mencionado no artigo 3º, inciso III.",
+        "page": 49
+      },
+      {
+        "id": "mat-dc-pf-026",
+        "number": 26,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. FORMOSA DO SUL",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/PREFEITURA DE FORMOSA DO SUL – SC/PROCURADOR) De acordo com a Constituição da República Federativa do Brasil, constituem objetivos fundamentais, EXCETO:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Construir uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "B",
+            "text": "Garantir o desenvolvimento nacional."
+          },
+          {
+            "letter": "C",
+            "text": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          },
+          {
+            "letter": "D",
+            "text": "Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          },
+          {
+            "letter": "E",
+            "text": "Conceder Asilo Político."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Os objetivos fundamentais da República Federativa do Brasil estão estabelecidos no artigo 3º, da Constituição Federal de 1988. Eles incluem: I – Construir uma sociedade livre, justa e solidária; II – Garantir o desenvolvimento nacional; III – Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; IV – Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+        "page": 50
+      },
+      {
+        "id": "mat-dc-pf-027",
+        "number": 27,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. BORDA DA MATA",
+        "year": 2023,
+        "type": "multipla_escolha",
+        "statement": "(2023/PREFEITURA DE BORDA DA MATA – MG/PROCURADOR MUNICIPAL) A República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "construir uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "B",
+            "text": "garantir o desenvolvimento nacional."
+          },
+          {
+            "letter": "C",
+            "text": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          },
+          {
+            "letter": "D",
+            "text": "promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          },
+          {
+            "letter": "E",
+            "text": "Prevalência dos direitos humanos."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. A prevalência dos direitos humanos está explicitamente mencionada como um dos princípios que regem as relações internacionais da República Federativa do Brasil, conforme o artigo 4º, II, da Constituição Federal.",
+        "page": 50
+      },
+      {
+        "id": "mat-dc-pf-028",
+        "number": 28,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE TURUÇU",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE TURUÇU – RS/ELETRICISTA) Em relação aos objetivos fundamentais da República Federativa do Brasil, segundo a Constituição Federal, avaliar se as afirmativas são certas (C) ou erradas (E) e assinalar a sequência correspondente.\n\n( ) Aumentar a pobreza, marginalização e disseminar as desigualdades sociais e regionais.\n( ) Construir uma sociedade livre, justa e solidária.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "E – E."
+          },
+          {
+            "letter": "B",
+            "text": "C – E."
+          },
+          {
+            "letter": "C",
+            "text": "E – C."
+          },
+          {
+            "letter": "D",
+            "text": "C – C."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A questão refere-se aos objetivos fundamentais da República Federativa do Brasil, previstos no art. 3º da Constituição Federal de 1988. Vamos avaliar as afirmativas: Afirmativa 1: Aumentar a pobreza, marginalização e disseminar as desigualdades sociais e regionais. Errada (E). A Constituição Federal, no art. 3º, inciso III, estabelece como objetivo fundamental “erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais”, ou seja, o texto constitucional é contrário ao aumento da pobreza e da desigualdade. Afirmativa 2: Construir uma sociedade livre, justa e solidária. Certa (C). Essa afirmativa reflete exatamente o disposto no art. 3º, inciso I da Constituição Federal, que estabelece como objetivo da República Federativa do Brasil “construir uma sociedade livre, justa e solidária”. Portanto, a sequência correta é E – C.",
+        "page": 50
+      },
+      {
+        "id": "mat-dc-pf-029",
+        "number": 29,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "MINISTÉRIO PÚBLICO DE GOIÁS",
+        "year": 2024,
+        "type": "certo_errado",
+        "statement": "(2024/MINISTÉRIO PÚBLICO DE GOIÁS/ANALISTA – ÁREA: INFORMÁTICA) A República Federativa do Brasil tem como um de seus fundamentos o pluralismo político e rege-se, nas suas relações internacionais, pelos princípios da independência nacional e da igualdade entre os Estados.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. A afirmativa está correta. Vamos analisar com base na Constituição Federal: A Constituição Federal estabelece no art. 1º, inciso V, que a República Federativa do Brasil tem como um de seus fundamentos o pluralismo político. Isso significa que o Brasil valoriza e garante a diversidade de opiniões, ideologias e participação política, como forma de fortalecimento da democracia. No art. 4º, incisos I e V, a Constituição Federal define que a República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios: Inciso I: independência nacional; Inciso V: igualdade entre os Estados.",
+        "page": 50
+      },
+      {
+        "id": "mat-dc-pf-030",
+        "number": 30,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE BELO JARDIM",
+        "year": 2024,
+        "type": "certo_errado",
+        "statement": "(2024/PREFEITURA DE BELO JARDIM – PE/GUARDA MUNICIPAL) A Constituição Federal de 1988 estabelece que a República Federativa do Brasil tem como um de seus fundamentos a dignidade da pessoa humana, refletindo o compromisso do país com os direitos fundamentais.",
+        "answer": "CERTO",
+        "comment": "Gabarito: CERTO. A Constituição Federal de 1988, no art. 1º, inciso III, estabelece a dignidade da pessoa humana como um dos fundamentos da República Federativa do Brasil. Esse princípio reflete o compromisso do Estado brasileiro com os direitos fundamentais e com o respeito à condição humana, garantindo que todos os cidadãos sejam tratados com respeito e tenham acesso aos direitos básicos que asseguram uma vida digna.",
+        "page": 50
+      },
+      {
+        "id": "mat-dc-pf-031",
+        "number": 31,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE VILA VELHA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE VILA VELHA – ES/AGENTE COMBATE À ENDEMIAS) Segundo a Constituição Federal (1988), a República Federativa do Brasil constitui-se em Estado Democrático de Direito e tem como fundamentos:\n\nI. liberdade.\n\nII. cidadania.\n\nIII. tolerância religiosa.\n\nIV. valores sociais do trabalho e da livre iniciativa.\n\nV. pluralismo de ideias.\n\nEstão corretas as afirmativas:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "II e IV, apenas."
+          },
+          {
+            "letter": "B",
+            "text": "I, II e III, apenas."
+          },
+          {
+            "letter": "C",
+            "text": "IV e V, apenas."
+          },
+          {
+            "letter": "D",
+            "text": "III e IV, apenas."
+          },
+          {
+            "letter": "E",
+            "text": "I e III, apenas."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. De acordo com a Constituição Federal de 1988, os fundamentos da República Federativa do Brasil estão expressos no art. 1º, e são os seguintes: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. Agora, vamos analisar as afirmativas:\n\nI. Liberdade: a liberdade é um direito fundamental garantido pela Constituição, mas não está listada como fundamento no art. 1º.\n\nII. Cidadania: correta. a cidadania é um dos fundamentos, conforme art. 1º, inciso II.\n\nIII. Tolerância religiosa: embora a liberdade religiosa seja garantida pela Constituição (art. 5º, VI), a “tolerância religiosa” não é listada como fundamento no art. 1º.\n\nIV. Valores sociais do trabalho e da livre iniciativa: correta. É um dos fundamentos, conforme art. 1º, inciso IV.\n\nV. Pluralismo de ideias: sendo fiel a texto expresso pela Constituição Federal, o fundamento mencionado no art. 1º, inciso V é o pluralismo político. Portanto, as afirmativas corretas são II e IV, sendo a resposta correta a alternativa A.",
+        "page": 51
+      },
+      {
+        "id": "mat-dc-pf-032",
+        "number": 32,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "EMATER-DF",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/EMPRESA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL DO DISTRITO FEDERAL/ TÉCNICO – ÁREA DIREITO) De acordo com o art. 3º da Constituição Federal de 1988, um dos objetivos fundamentais da República é",
+        "options": [
+          {
+            "letter": "A",
+            "text": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          },
+          {
+            "letter": "B",
+            "text": "promover o desenvolvimento sustentável."
+          },
+          {
+            "letter": "C",
+            "text": "colaborar com a solução pacífica dos conflitos internacionais."
+          },
+          {
+            "letter": "D",
+            "text": "garantir a independência nacional."
+          },
+          {
+            "letter": "E",
+            "text": "assegurar a livre concorrência."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. De acordo com o art. 3º da Constituição Federal de 1988, um dos objetivos fundamentais da República Federativa do Brasil é “erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.” Este objetivo está expressamente previsto no art. 3º, inciso III, que determina a erradicação da pobreza, a redução das desigualdades e o combate à marginalização como parte dos objetivos fundamentais da República. As outras opções mencionam princípios ou garantias que constam em outros artigos da Constituição, mas não como objetivos fundamentais, conforme o art. 3º.",
+        "page": 51
+      },
+      {
+        "id": "mat-dc-pf-033",
+        "number": 33,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "AMPASS-PE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/AUTARQUIA MUNICIPAL DA PREVIDÊNCIA E ASSISTÊNCIA À SAÚDE DOS SERVIDORES – PE/ASSISTENTE DE PREVIDÊNCIA – ÁREA: ASSISTÊNCIA À SAÚDE) Observando o que dispõe a Constituição da República Federativa do Brasil de 1988 acerca dos princípios fundamentais,\n\nassinale a alternativa correta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e o Ministério Público"
+          },
+          {
+            "letter": "B",
+            "text": "Garantir o desenvolvimento nacional é um dos fundamentos da República Federativa do Brasil"
+          },
+          {
+            "letter": "C",
+            "text": "A República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelo princípio da cidadania"
+          },
+          {
+            "letter": "D",
+            "text": "Promover os valores sociais e da livre iniciativa é um dos objetivos fundamentais da República Federativa do Brasil"
+          },
+          {
+            "letter": "E",
+            "text": "A República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelo princípio da concessão de asilo político"
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. a) Errada. São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e o Ministério Público. Errada. Os Poderes da União são Legislativo, Executivo e Judiciário, conforme o art. 2º da Constituição Federal. O Ministério Público não é um Poder, embora tenha autonomia e seja uma função essencial à justiça.\n\nb) Errada. Garantir o desenvolvimento nacional é um dos fundamentos da República Federativa do Brasil. Errada. Garantir o desenvolvimento nacional é um dos objetivos fundamentais da República, conforme art. 3º, inciso II, e não um fundamento. Os fundamentos da República estão no art. 1º e incluem soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, e pluralismo político.\n\nc) Errada. A República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelo princípio da cidadania. Errada. A cidadania é um fundamento da República Federativa do Brasil, conforme o art. 1º, inciso II, mas não é princípio que rege as relações internacionais. Os princípios que regem as relações internacionais estão no art. 4º e incluem, por exemplo, a autodeterminação dos povos, a não intervenção e a cooperação entre os povos.\n\nd) Errada. Promover os valores sociais do trabalho e da livre iniciativa é um dos objetivos fundamentais da República Federativa do Brasil. Errada. Promover os valores sociais do trabalho e da livre iniciativa é um dos fundamentos da República, conforme o art. 1º, inciso IV, e não um dos objetivos fundamentais (que estão no art. 3º).\n\ne) Certa. A República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelo princípio da concessão de asilo político. Correta. A concessão de asilo político é, de fato, um dos princípios que regem as relações internacionais da República Federativa do Brasil, conforme o art. 4º, inciso X da Constituição.",
+        "page": 51
+      },
+      {
+        "id": "mat-dc-pf-034",
+        "number": 34,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "AMPASS-PE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/AUTARQUIA MUNICIPAL DA PREVIDÊNCIA E ASSISTÊNCIA À SAÚDE DOS SERVIDORES – PE/ANALISTA DE PREVIDÊNCIA E ASSISTÊNCIA À SAÚDE – ÁREA ADMINISTRATIVA) Observando o que dispõe a Constituição da República Federativa do Brasil de 1988 acerca dos princípios fundamentais, assinale a alternativa incorreta.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos, entre outros, os valores sociais do trabalho e da livre iniciativa"
+          },
+          {
+            "letter": "B",
+            "text": "Entre os objetivos fundamentais da República Federativa do Brasil está erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais"
+          },
+          {
+            "letter": "C",
+            "text": "A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações"
+          },
+          {
+            "letter": "D",
+            "text": "A República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelo princípio da não intervenção"
+          },
+          {
+            "letter": "E",
+            "text": "Constituem objetivos fundamentais da República Federativa do Brasil, entre outros, promover o pluralismo político"
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. a) Certa. A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos, entre outros, os valores sociais do trabalho e da livre iniciativa. Correta. De acordo com o art. 1º, a República Federativa do Brasil é constituída pela união indissolúvel dos Estados, Municípios e do Distrito Federal, formando um Estado Democrático de Direito, e tem como um de seus fundamentos os valores sociais do trabalho e da livre iniciativa (art. 1º, inciso IV).\n\nb) Certa. Entre os objetivos fundamentais da República Federativa do Brasil está erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. Correta. O art. 3º, inciso III da Constituição Federal estabelece que um dos objetivos fundamentais da República é erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.\n\nc) Certa. A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações. Correta. De acordo com o art. 4º, parágrafo único, a República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações.\n\nd) Certa. A República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelo princípio da não intervenção. Correta. O art. 4º, inciso IV estabelece que a República Federativa do Brasil rege-se, nas suas relações internacionais, pelo princípio da não intervenção.\n\ne) Errada. Constituem objetivos fundamentais da República Federativa do Brasil, entre outros, promover o pluralismo político. Incorreta. Promover o pluralismo político não é um objetivo fundamental, mas sim um fundamento da República, conforme o art. 1º, inciso V. Os objetivos fundamentais estão listados no art. 3º, e o pluralismo político não é um deles.",
+        "page": 52
+      },
+      {
+        "id": "mat-dc-pf-035",
+        "number": 35,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE ALPESTRE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE ALPESTRE – RS/ASSISTENTE SOCIAL) Em relação aos Poderes da União, de acordo com a Constituição Federal, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n\n( ) Legislativo.\n( ) Judiciário.\n( ) Monárquico.\n( ) Parlamentar.\n\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V – F – F – V."
+          },
+          {
+            "letter": "B",
+            "text": "F – V – V – F."
+          },
+          {
+            "letter": "C",
+            "text": "V – F – F – F."
+          },
+          {
+            "letter": "D",
+            "text": "V – V – F – F."
+          },
+          {
+            "letter": "E",
+            "text": "F – F – V – V."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. De acordo com a Constituição Federal de 1988, no art. 2º, os Poderes da União são independentes e harmônicos entre si e são o Legislativo, o Executivo e o Judiciário. Não existem os poderes “Monárquico” ou “Parlamentar” como Poderes da União.",
+        "page": 52
+      },
+      {
+        "id": "mat-dc-pf-036",
+        "number": 36,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE ALPESTRE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE ALPESTRE – RS/ASSISTENTE SOCIAL) Segundo a Constituição Federal, em relação aos princípios que regem as relações internacionais, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n\n( ) Autodeterminação dos povos.\n( ) Pluralismo político.\n( ) Concessão de asilo.\n( ) Solução pacífica dos conflitos.\n\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V – F – F – V."
+          },
+          {
+            "letter": "B",
+            "text": "F – V – V – F."
+          },
+          {
+            "letter": "C",
+            "text": "F – V – F – V."
+          },
+          {
+            "letter": "D",
+            "text": "V – V – F – F."
+          },
+          {
+            "letter": "E",
+            "text": "V – F – V – V."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. O art. 4º, da Constituição Federal de 1988, lista os princípios que regem as relações internacionais da República Federativa do Brasil. Vamos analisar as assertivas: Autodeterminação dos povos: verdadeiro (V). A autodeterminação dos povos é um princípio que rege as relações internacionais do Brasil, conforme o art. 4º, inciso III. Pluralismo político: falso (F). O pluralismo político é um fundamento da República Federativa do Brasil, conforme o art. 1º, inciso V, mas não é um princípio das relações internacionais. Concessão de asilo: verdadeiro (V). A concessão de asilo político é um princípio das relações internacionais, conforme o art. 4º, inciso X. Solução pacífica dos conflitos: verdadeiro (V). A solução pacífica dos conflitos é um princípio das relações internacionais, conforme o art. 4º, inciso VII.",
+        "page": 52
+      },
+      {
+        "id": "mat-dc-pf-037",
+        "number": 37,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE ALPESTRE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE ALPESTRE – RS/BORRACHEIRO) Conforme a Constituição Federal, a República Federativa do Brasil tem como fundamento:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A dignidade da pessoa humana."
+          },
+          {
+            "letter": "B",
+            "text": "Aumentar os direitos trabalhistas."
+          },
+          {
+            "letter": "C",
+            "text": "Difundir a internet."
+          },
+          {
+            "letter": "D",
+            "text": "Retirar a população do campo."
+          },
+          {
+            "letter": "E",
+            "text": "Fomentar o exercício físico."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. De acordo com a Constituição Federal de 1988, no art. 1º, inciso III, um dos fundamentos da República Federativa do Brasil é a dignidade da pessoa humana. Esse princípio é um dos pilares do Estado Democrático de Direito, que busca assegurar o respeito aos direitos fundamentais e à valorização do ser humano. As outras alternativas não estão relacionadas aos fundamentos da República Federativa do Brasil.",
+        "page": 53
+      },
+      {
+        "id": "mat-dc-pf-038",
+        "number": 38,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE PAULO BENTO",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE PAULO BENTO – RS/TÉCNICO EM ENFERMAGEM) Sobre os Princípios Fundamentais previstos na Constituição Federal, analise as assertivas abaixo e assinale a alternativa correta.\n\nI. A conquista de novos territórios constitui um dos objetivos fundamentais da República Federativa do Brasil.\n\nII. Garantir o desenvolvimento nacional constitui um dos objetivos fundamentais da República Federativa do Brasil.\n\nIII. O pluralismo político é um dos fundamentos da República Federativa do Brasil.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Todas as assertivas estão corretas."
+          },
+          {
+            "letter": "B",
+            "text": "Todas as assertivas estão incorretas."
+          },
+          {
+            "letter": "C",
+            "text": "Apenas a assertiva I está correta."
+          },
+          {
+            "letter": "D",
+            "text": "Apenas a assertiva II está correta."
+          },
+          {
+            "letter": "E",
+            "text": "Apenas as assertivas II e III estão corretas."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. I. A conquista de novos territórios constitui um dos objetivos fundamentais da República Federativa do Brasil. Incorreta. A Constituição Federal não menciona a conquista de novos territórios como objetivo fundamental da República. Na verdade, o Brasil rege-se pelo princípio da não intervenção e da resolução pacífica de conflitos em suas relações internacionais (art. 4º).\n\nII. Garantir o desenvolvimento nacional constitui um dos objetivos fundamentais da República Federativa do Brasil. Correta. O art. 3º, inciso II, da Constituição Federal, estabelece como um dos objetivos fundamentais da República garantir o desenvolvimento nacional.\n\nIII. O pluralismo político é um dos fundamentos da República Federativa do Brasil. Correta. O art. 1º, inciso V, da Constituição Federal, define o pluralismo político como um dos fundamentos da República. Portanto, a resposta correta é a alternativa E: Apenas as assertivas II e III estão corretas.",
+        "page": 53
+      },
+      {
+        "id": "mat-dc-pf-039",
+        "number": 39,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE PATO BRAGADO",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE PATO BRAGADO – PR/PROFESSOR) Conforme a Constituição Federal, assinalar a alternativa que preenche a lacuna abaixo CORRETAMENTE: A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade ____________________ de nações.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "anglo-estadunidense"
+          },
+          {
+            "letter": "B",
+            "text": "latino-americana"
+          },
+          {
+            "letter": "C",
+            "text": "sul-africano"
+          },
+          {
+            "letter": "D",
+            "text": "bielo-russo"
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. De acordo com a Constituição Federal de 1988, no art. 4º, parágrafo único, a República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações.",
+        "page": 53
+      },
+      {
+        "id": "mat-dc-pf-040",
+        "number": 40,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE FLORAÍ",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE FLORAÍ – PR/EDUCADOR SOCIAL) A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como um dos fundamentos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Construir uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "B",
+            "text": "Os valores sociais do trabalho e da livre iniciativa."
+          },
+          {
+            "letter": "C",
+            "text": "Garantir o desenvolvimento nacional."
+          },
+          {
+            "letter": "D",
+            "text": "Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          },
+          {
+            "letter": "E",
+            "text": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Os valores sociais do trabalho e da livre iniciativa são fundamentos da República Federativa do Brasil. As outras opções listadas são objetivos ou princípios previstos em outros artigos da Constituição, mas não como fundamentos.",
+        "page": 54
+      },
+      {
+        "id": "mat-dc-pf-041",
+        "number": 41,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "MP-AMAZONAS",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/MINISTÉRIO PÚBLICO DO AMAZONAS/AGENTE DE APOIO – ÁREA: ADMINISTRATIVA) A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como um de seus fundamentos",
+        "options": [
+          {
+            "letter": "A",
+            "text": "repúdio ao racismo."
+          },
+          {
+            "letter": "B",
+            "text": "igualdade entre os entes federados."
+          },
+          {
+            "letter": "C",
+            "text": "pluralismo político."
+          },
+          {
+            "letter": "D",
+            "text": "independência nacional."
+          },
+          {
+            "letter": "E",
+            "text": "não intervenção."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A República Federativa do Brasil, conforme o art. 1º, inciso V, da Constituição Federal de 1988, tem como um de seus fundamentos o pluralismo político. As outras opções mencionam princípios que se aplicam em diferentes contextos, como nas relações internacionais (art. 4º), mas não são fundamentos da República.",
+        "page": 54
+      },
+      {
+        "id": "mat-dc-pf-042",
+        "number": 42,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. SANTO AUGUSTO",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE SANTO AUGUSTO – RS/RECEPCIONISTA) De acordo com a Constituição Federal, a República Federativa do Brasil tem como fundamentos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O pluralismo político e a dignidade da pessoa humana."
+          },
+          {
+            "letter": "B",
+            "text": "Aumentar os direitos políticos e criminais."
+          },
+          {
+            "letter": "C",
+            "text": "Aumentar as lavouras de fumo e fomentar o uso de cigarro."
+          },
+          {
+            "letter": "D",
+            "text": "Retirar a população das pequenas cidades e do campo."
+          },
+          {
+            "letter": "E",
+            "text": "Difundir o uso de internet e o consumo de carne."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. De acordo com a Constituição Federal de 1988, os fundamentos da República Federativa do Brasil estão listados no art. 1º e incluem, entre outros, o pluralismo político e a dignidade da pessoa humana.",
+        "page": 54
+      },
+      {
+        "id": "mat-dc-pf-043",
+        "number": 43,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. SANTO AUGUSTO",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE SANTO AUGUSTO – RS/TÉCNICO EM RECURSOS HUMANOS) Analise as assertivas abaixo sobre os princípios que regem as relações internacionais e assinale V, se verdadeiras, ou F, se falsas.\n\n( ) Autodeterminação dos povos.\n( ) Concessão de asilo político.\n( ) Participação nos lucros das empresas não sediadas no país.\n( ) Solução pacífica dos conflitos.\n\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V – F – F – V."
+          },
+          {
+            "letter": "B",
+            "text": "F – V – V – F."
+          },
+          {
+            "letter": "C",
+            "text": "V – V – F – V."
+          },
+          {
+            "letter": "D",
+            "text": "V – V – F – F."
+          },
+          {
+            "letter": "E",
+            "text": "F – F – V – F."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Vamos analisar as assertivas sobre os princípios que regem as relações internacionais, de acordo com a Constituição Federal de 1988: Autodeterminação dos povos: verdadeiro (V). Este é um princípio que rege as relações internacionais, conforme o art. 4º, inciso III. Concessão de asilo político: verdadeiro (V). A concessão de asilo político é também um princípio das relações internacionais, conforme o art. 4º, inciso X. Participação nos lucros das empresas não sediadas no país: falso (F). Este não é um princípio que rege as relações internacionais segundo a Constituição. Solução pacífica dos conflitos: Verdadeiro (V). Este princípio está previsto no art. 4º, inciso VII da Constituição. A ordem correta é: V – V – F – V.",
+        "page": 54
+      },
+      {
+        "id": "mat-dc-pf-044",
+        "number": 44,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "UFCSPA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/UNIVERSIDADE FEDERAL DE CIÊNCIAS DA SAÚDE DE PORTO ALEGRE/ASSISTENTE DE ALUNOS) Considerando os Princípios Fundamentais previstos na Constituição Federal de 1988, analise as assertivas abaixo e assinale a alternativa correta.\n\nI. São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.\n\nII. Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos dessa Constituição.\n\nIII. A República Federativa do Brasil rege-se nas suas relações internacionais pelo princípio da independência nacional.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Todas as assertivas estão corretas."
+          },
+          {
+            "letter": "B",
+            "text": "Todas as assertivas estão incorretas."
+          },
+          {
+            "letter": "C",
+            "text": "Apenas a assertiva I está correta."
+          },
+          {
+            "letter": "D",
+            "text": "Apenas a assertiva II está correta."
+          },
+          {
+            "letter": "E",
+            "text": "Apenas as assertivas I e III estão corretas."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. I. São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. Correta. Esta afirmação está de acordo com o art. 2º, da Constituição Federal, que estabelece a independência e a harmonia entre os três poderes.\n\nII. Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos dessa Constituição. Correta. Esta afirmação está de acordo com o art. 1º, parágrafo único, da Constituição Federal, que afirma que todo o poder emana do povo.\n\nIII. A República Federativa do Brasil rege-se nas suas relações internacionais pelo princípio da independência nacional. Correta. A independência nacional é um dos princípios que regem as relações internacionais, presentes no art. 4º, da CF/1988. Com isso, todas as assertivas são corretas.",
+        "page": 55
+      },
+      {
+        "id": "mat-dc-pf-045",
+        "number": 45,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "DNIT",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES/ANALISTA ADMINISTRATIVO – ÁREA ADMINISTRAÇÃO) A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito. Assinale a opção que compreende fundamentos da Constituição da República Federativa do Brasil de 1988.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Os valores sociais do trabalho e da livre iniciativa."
+          },
+          {
+            "letter": "B",
+            "text": "A construção de uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "C",
+            "text": "A garantia do desenvolvimento nacional."
+          },
+          {
+            "letter": "D",
+            "text": "A erradicação da pobreza."
+          },
+          {
+            "letter": "E",
+            "text": "A promoção do bem de todos."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Os fundamentos da República Federativa do Brasil estão elencados no art. 1º, da Constituição Federal de 1988. Entre os fundamentos mencionados, destaca-se os valores sociais do trabalho e da livre iniciativa. Essa opção é um dos fundamentos explicitamente mencionado no art. 1º, inciso IV. As outras opções são objetivos da República Federativa do Brasil, presentes no art. 3º, da CF/1988.",
+        "page": 55
+      },
+      {
+        "id": "mat-dc-pf-046",
+        "number": 46,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "DNIT",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES/ANALISTA ADMINISTRATIVO – ÁREA ADMINISTRAÇÃO) Os objetivos fundamentais da Constituição da República Federativa do Brasil de 1988 delineiam a essência dos propósitos norteadores da nação. Assinale a opção que compreende objetivo fundamental da Constituição da República Federativa do Brasil de 1988.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Promover a soberania."
+          },
+          {
+            "letter": "B",
+            "text": "Garantir o desenvolvimento nacional."
+          },
+          {
+            "letter": "C",
+            "text": "Engajar o pluralismo político."
+          },
+          {
+            "letter": "D",
+            "text": "Assegurar a dignidade da pessoa humana."
+          },
+          {
+            "letter": "E",
+            "text": "Fomentar a cidadania."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Os objetivos fundamentais da República Federativa do Brasil estão dispostos no art. 3º da Constituição Federal de 1988. Dentre as opções apresentadas, a que se alinha a um dos objetivos fundamentais da Constituição é “garantir o desenvolvimento nacional”, mencionado no art. 3º, inciso II. As outras opções são relevantes, mas não estão explicitamente listadas como objetivos fundamentais na Constituição.",
+        "page": 55
+      },
+      {
+        "id": "mat-dc-pf-047",
+        "number": 47,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "DNIT",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES/ANALISTA ADMINISTRATIVO – ÁREA ADMINISTRAÇÃO) Os princípios das relações internacionais presentes na Constituição da República Federativa do Brasil de 1988 refletem o compromisso do país com a cooperação pacífica, a autodeterminação dos povos, a não intervenção e a defesa da paz. Com relação aos princípios das relações internacionais, analise os itens a seguir.\n\nI. A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina.\n\nII. A República Federativa do Brasil orienta suas relações internacionais pelo princípio da redução das desigualdades regionais.\n\nIII. A República Federativa do Brasil rege-se nas suas relações internacionais pelo princípio da concessão de asilo político.\n\nEstá correto o que se afirma em",
+        "options": [
+          {
+            "letter": "A",
+            "text": "I, II e III."
+          },
+          {
+            "letter": "B",
+            "text": "I e II, apenas."
+          },
+          {
+            "letter": "C",
+            "text": "I e III, apenas."
+          },
+          {
+            "letter": "D",
+            "text": "II e III, apenas."
+          },
+          {
+            "letter": "E",
+            "text": "III, apenas."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Vamos analisar cada uma das assertivas em relação aos princípios das relações internacionais conforme estabelecido na Constituição Federal de 1988:\n\nI. A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina. Correta. Essa afirmação está em conformidade com o art. 4º, parágrafo único, da Constituição, que menciona a busca pela integração dos povos da América Latina.\n\nII. A República Federativa do Brasil orienta suas relações internacionais pelo princípio da redução das desigualdades regionais. Incorreta. Embora a redução das desigualdades regionais seja um objetivo da política nacional, não é um princípio explícito nas relações internacionais conforme o art. 4º.\n\nIII. A República Federativa do Brasil rege-se nas suas relações internacionais pelo princípio da concessão de asilo político. Correta. Esta afirmação é verdadeira e está conforme o art. 4º, inciso X, que menciona a concessão de asilo como um princípio das relações internacionais. Com isso, as afirmações corretas são I e III.",
+        "page": 56
+      },
+      {
+        "id": "mat-dc-pf-048",
+        "number": 48,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE CANGUÇU",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE CANGUÇU – RS/AUXILIAR EM SAÚDE BUCAL) De acordo com a Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios:\n\nI. Intervenção.\n\nII. Dependência nacional.\n\nIII. Prevalência dos direitos humanos.\n\nEstá(ão) CORRETO(S):",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Somente o item I."
+          },
+          {
+            "letter": "B",
+            "text": "Somente o item III."
+          },
+          {
+            "letter": "C",
+            "text": "Somente os itens I e II."
+          },
+          {
+            "letter": "D",
+            "text": "Todos os itens."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. Vamos analisar os itens listados em relação aos princípios que regem as relações internacionais da República Federativa do Brasil, conforme estabelecido no art. 4º, da Constituição Federal de 1988:\n\nI. Intervenção. Incorreto. O princípio da intervenção não é um princípio que rege as relações internacionais do Brasil. Na verdade, a Constituição menciona a não intervenção como um princípio.\n\nII. Dependência nacional. Incorreto. A dependência nacional também não é mencionada como um princípio nas relações internacionais. O Brasil busca a independência nacional, não a dependência.\n\nIII. Prevalência dos direitos humanos. Correto. A prevalência dos direitos humanos é, de fato, um princípio que orienta as relações internacionais do Brasil, conforme o art. 4º, inciso II. Dessa forma, apenas o item III está correto.",
+        "page": 56
+      },
+      {
+        "id": "mat-dc-pf-049",
+        "number": 49,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. CAPIVARI DO SUL",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE CAPIVARI DO SUL – RS/AUXILIAR DE SERVIÇOS GERAIS) Com base na Constituição Federal, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n\n( ) Todo poder emana do povo.\n( ) É objetivo fundamental da República construir uma sociedade justa.\n( ) Não constitui objetivo fundamental da República erradicar a marginalização.\n\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "V – V – F."
+          },
+          {
+            "letter": "B",
+            "text": "F – V – F."
+          },
+          {
+            "letter": "C",
+            "text": "V – F – V."
+          },
+          {
+            "letter": "D",
+            "text": "F – V – V."
+          },
+          {
+            "letter": "E",
+            "text": "V – F – F."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Vamos analisar cada uma das assertivas com base na Constituição Federal de 1988: Todo poder emana do povo. Verdadeira (V). Esta afirmação está de acordo com o art. 1º, parágrafo único, que diz que todo poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente. É objetivo fundamental da República construir uma sociedade justa. Verdadeira (V). Esta afirmação é correta, pois a construção de uma sociedade justa é um dos objetivos fundamentais da República, conforme o art. 3º. Não constitui objetivo fundamental da República erradicar a marginalização. Falsa (F). Esta afirmativa é incorreta, pois a erradicação da marginalização é, de fato, um dos objetivos fundamentais, conforme mencionado no art. 3º, inciso III, que fala sobre erradicar a pobreza e a marginalização. A ordem correta de preenchimento dos parênteses é: V – V – F.",
+        "page": 57
+      },
+      {
+        "id": "mat-dc-pf-050",
+        "number": 50,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CÂMARA DE ANÁPOLIS",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/CÂMARA DE ANÁPOLIS – GO/ASSISTENTE ADMINISTRATIVO) O artigo 1º da Constituição Federal de 1988 prevê os fundamentos da República Federativa do Brasil, que se constitui em Estado Democrático de Direito. São fundamentos previstos no dispositivo constitucional:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a soberania, a cidadania e a autodeterminação dos povos."
+          },
+          {
+            "letter": "B",
+            "text": "a independência, a solução pacífica de conflitos e o pluralismo político."
+          },
+          {
+            "letter": "C",
+            "text": "a dignidade da pessoa humana, a soberania e a cidadania."
+          },
+          {
+            "letter": "D",
+            "text": "a não intervenção, a livre iniciativa e a soberania."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. O artigo 1º da Constituição Federal de 1988 estabelece os fundamentos da República Federativa do Brasil, que são: a dignidade da pessoa humana, a cidadania, a soberania, a pluralidade política. Dentre as opções apresentadas, a que melhor reflete os fundamentos previstos no art. 1º é: C. a dignidade da pessoa humana, a soberania e a cidadania. As outras opções incluem termos que não estão expressamente listados como fundamentos da República.",
+        "page": 57
+      },
+      {
+        "id": "mat-dc-pf-051",
+        "number": 51,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. PALMEIRAS DE GOIÁS",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE PALMEIRAS DE GOIÁS – GO/ANALISTA ADMINISTRATIVO) A Constituição Federal de 1988 elenca os princípios que regem as relações internacionais do Brasil, tais relações são as formas como Estados soberanos interagem entre si e com outros atores dentro do Sistema Internacional, fixando os parâmetros de atuação. A República Federativa do Brasil rege-se nas suas relações internacionais, dentre outros, pelo princípio de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Dependência internacional."
+          },
+          {
+            "letter": "B",
+            "text": "Independência entre os Estados."
+          },
+          {
+            "letter": "C",
+            "text": "Cooperação entre os povos para o progresso da humanidade."
+          },
+          {
+            "letter": "D",
+            "text": "Intervenção."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A Constituição Federal de 1988 estabelece no artigo 4º os princípios que regem as relações internacionais da República Federativa do Brasil. Entre os princípios mencionados, destaca-se: C. Cooperação entre os povos para o progresso da humanidade. As outras opções estão incorretas:\n\na) Errada. Dependência internacional. Este não é um princípio mencionado na Constituição; o Brasil busca a independência nacional.\n\nb) Errada. Independência entre os Estados. A Constituição menciona a independência nacional, mas não de forma direta como “independência entre os Estados.”\n\nd) Errada. Intervenção. A Constituição enfatiza o princípio da não intervenção, não a intervenção.",
+        "page": 57
+      },
+      {
+        "id": "mat-dc-pf-052",
+        "number": 52,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE IRAÍ",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE IRAÍ – RS/AUDITOR FISCAL DA RECEITA MUNICIPAL) De acordo com a Constituição Federal de 1988, nas suas relações internacionais, o Brasil é orientado pelo princípio do repúdio ao:\n\nI. Racismo.\n\nII. Terrorismo.\n\nIII. Tabagismo.\n\nQuais estão corretas?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Apenas II."
+          },
+          {
+            "letter": "B",
+            "text": "Apenas I e II."
+          },
+          {
+            "letter": "C",
+            "text": "Apenas I e III."
+          },
+          {
+            "letter": "D",
+            "text": "Apenas II e III."
+          },
+          {
+            "letter": "E",
+            "text": "I, II e III."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. De acordo com a Constituição Federal de 1988, nas suas relações internacionais, o Brasil é orientado pelo princípio do repúdio ao racismo e ao terrorismo, conforme mencionado no art. 4º. Portanto, as assertivas corretas são apenas I e II.",
+        "page": 57
+      },
+      {
+        "id": "mat-dc-pf-053",
+        "number": 53,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE IBIRAPUITÃ",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE IBIRAPUITÃ – RS/COZINHEIRO) Conforme a Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios, EXCETO:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Cooperação entre os povos para o progresso da humanidade."
+          },
+          {
+            "letter": "B",
+            "text": "Independência nacional."
+          },
+          {
+            "letter": "C",
+            "text": "Prevalência dos direitos humanos."
+          },
+          {
+            "letter": "D",
+            "text": "Invasão em outros países."
+          },
+          {
+            "letter": "E",
+            "text": "Solução pacífica dos conflitos."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. De acordo com a Constituição Federal de 1988, os princípios que regem as relações internacionais da República Federativa do Brasil estão dispostos no artigo 4º. Invasão em outros países não é aceito e vai contra a orientação da Constituição Federal, que preconiza a não intervenção e a solução pacífica dos conflitos. As demais assertivas possuem amparo no art. 4º, da CF/1988.",
+        "page": 58
+      },
+      {
+        "id": "mat-dc-pf-054",
+        "number": 54,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE SÃO LUDGERO",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE SÃO LUDGERO – SC/PROCURADOR JURÍDICO) Na forma de governo do tipo república, o país é representado por um Chefe de Estado, eleito pelos cidadãos, que exerce a sua função durante um tempo limitado. Conforme previsão expressa na Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Prevalência do desenvolvimento nacional."
+          },
+          {
+            "letter": "B",
+            "text": "Independência internacional."
+          },
+          {
+            "letter": "C",
+            "text": "Igualdade entre os Estados."
+          },
+          {
+            "letter": "D",
+            "text": "Igualdade entre os povos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. De acordo com a Constituição Federal de 1988, os princípios que regem as relações internacionais da República Federativa do Brasil estão especificados no artigo 4º. Vamos analisar as opções:\n\na) Errada. Prevalência do desenvolvimento nacional. Embora garantir o desenvolvimento nacional seja um objetivo fundamental (art. 3º, II), não consta como princípio das relações internacionais no art. 4º.\n\nb) Errada. Independência internacional. O princípio previsto no art. 4º, I, é a independência nacional.\n\nc) Certa. Igualdade entre os Estados. Está expressamente previsto no art. 4º, V, da CF/1988 (igualdade entre os Estados nacionais na ordem internacional).\n\nd) Errada. Igualdade entre os povos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. A alternativa mistura e distorce o objetivo fundamental do art. 3º, IV (promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação), que não integra o rol do art. 4º.",
+        "page": 58
+      },
+      {
+        "id": "mat-dc-pf-055",
+        "number": 55,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PM-PE",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/POLÍCIA MILITAR DO PERNAMBUCO/SOLDADO DA POLÍCIA MILITAR) Conforme previsto nos quatro primeiros artigos da Constituição da República Federativa do Brasil,\n\nassinale a alternativa INCORRETA.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Os valores sociais do trabalho e da livre iniciativa são fundamentos da República Federativa do Brasil."
+          },
+          {
+            "letter": "B",
+            "text": "São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário."
+          },
+          {
+            "letter": "C",
+            "text": "Constituem objetivos fundamentais da República Federativa do Brasil a autodeterminação dos povos e a cooperação entre os povos para o progresso da humanidade."
+          },
+          {
+            "letter": "D",
+            "text": "Construir uma sociedade livre, justa e solidária, bem como garantir o desenvolvimento nacional são objetivos fundamentais da República Federativa do Brasil."
+          },
+          {
+            "letter": "E",
+            "text": "A não intervenção, a igualdade entre os Estados, a defesa da paz e a solução pacífica dos conflitos são alguns dos princípios pelos quais a República Federativa do Brasil se rege nas suas relações internacionais."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Vamos analisar as alternativas apresentadas de acordo com os quatro primeiros artigos da Constituição da República Federativa do Brasil.\n\na) Certa. Os valores sociais do trabalho e da livre iniciativa são fundamentos da República Federativa do Brasil. Correta. Este é um dos fundamentos previstos no artigo 1º.\n\nb) Certa. São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. Correta. Isso está previsto no artigo 2º da Constituição.\n\nc) Errada. Constituem objetivos fundamentais da República Federativa do Brasil a autodeterminação dos povos e a cooperação entre os povos para o progresso da humanidade. Incorreta. Embora a autodeterminação dos povos e a cooperação entre os povos sejam importantes princípios que regem as relações internacionais, elas não estão entre os objetivos fundamentais da República, que estão listados no artigo 3º.\n\nd) Certa. Construir uma sociedade livre, justa e solidária, bem como garantir o desenvolvimento nacional são objetivos fundamentais da República Federativa do Brasil. Correta. Esses são objetivos previstos no artigo 3º.\n\ne) Certa. A não intervenção, a igualdade entre os Estados, a defesa da paz e a solução pacífica dos conflitos são alguns dos princípios pelos quais a República Federativa do Brasil se rege nas suas relações internacionais. Correta. Esses princípios estão descritos no artigo 4º.",
+        "page": 58
+      },
+      {
+        "id": "mat-dc-pf-056",
+        "number": 56,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "ITAIPU",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/USINA HIDRELÉTRICA DE ITAIPU/AGENTE DE SEGURANÇA) Conforme a Constituição Federal de 1988, os fundamentos da República Federativa do Brasil incluem",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a solução pacífica dos conflitos."
+          },
+          {
+            "letter": "B",
+            "text": "a pluralidade partidária."
+          },
+          {
+            "letter": "C",
+            "text": "a civilidade."
+          },
+          {
+            "letter": "D",
+            "text": "dignidade da pessoa humana."
+          },
+          {
+            "letter": "E",
+            "text": "os valores legais das normas jurídicas e sociais."
+          }
+        ],
+        "answer": "D",
+        "comment": "Gabarito: Letra D. De acordo com a Constituição Federal de 1988, os fundamentos da República Federativa do Brasil estão previstos no artigo 1º. Vamos analisar as opções apresentadas:\n\na) Errada. A solução pacífica dos conflitos. Incorreta. Este é um princípio que rege as relações internacionais do Brasil, mas não é um fundamento da República.\n\nb) Errada. A pluralidade partidária. Incorreta. A pluralidade partidária é importante para o sistema democrático, mas não está entre os fundamentos listados no artigo 1º.\n\nc) Errada. A civilidade. Incorreta. Embora a civilidade seja um valor importante, não é explicitamente mencionada como um fundamento da República na Constituição.\n\nd) Certa. A dignidade da pessoa humana. Correta. Este é um dos fundamentos previstos no artigo 1º da Constituição.\n\ne) Errada. Os valores legais das normas jurídicas e sociais. Incorreta. Esta expressão não reflete um fundamento específico da República conforme estabelecido na Constituição. Portanto, a opção correta que reflete os fundamentos da República Federativa do Brasil é D",
+        "page": 59
+      },
+      {
+        "id": "mat-dc-pf-057",
+        "number": 57,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. LARANJAL PAULISTA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE LARANJAL PAULISTA – SP/BOMBEIRO MUNICIPAL) Constituem objetivos fundamentais da República Federativa do Brasil. Exceto:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "construir uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "B",
+            "text": "garantir o desenvolvimento nacional."
+          },
+          {
+            "letter": "C",
+            "text": "prevalência dos direitos humanos."
+          },
+          {
+            "letter": "D",
+            "text": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          },
+          {
+            "letter": "E",
+            "text": "promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. Para responder a esta pergunta, vamos analisar as opções em relação aos objetivos fundamentais da República Federativa do Brasil, conforme disposto no artigo 3º da Constituição Federal de 1988.\n\na) Certa. Construir uma sociedade livre, justa e solidária. Correta. Este é um dos objetivos fundamentais mencionados no artigo 3º.\n\nb) Certa. Garantir o desenvolvimento nacional. Correta. Também é um objetivo fundamental previsto no artigo 3º.\n\nc) Errada. Prevalência dos direitos humanos. Incorreta. Embora a prevalência dos direitos humanos seja um princípio importante, não está explicitamente listada como um objetivo fundamental no artigo 3º.\n\nd) Certa. Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. Correta. Este é um dos objetivos fundamentais listados no artigo 3º.\n\ne) Certa. Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. Correta. Este também é um objetivo fundamental conforme o artigo 3º. Portanto, a opção que não constitui um objetivo fundamental da República Federativa do Brasil é C.",
+        "page": 59
+      },
+      {
+        "id": "mat-dc-pf-058",
+        "number": 58,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. LARANJAL PAULISTA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE LARANJAL PAULISTA – SP/BOMBEIRO MUNICIPAL) A República Federativa do Brasil rege-se nas suas relações internacionais por alguns princípios. Analise as afirmativas abaixo atribuindo (V) para verdadeira e (F) para falsa, e em seguida assinale a alternativa com a sequência correta. De acordo com a Constituição Federal Art. 4º. São princípios:\n\n( ) erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais;\n( ) autodeterminação dos povos e garantir o desenvolvimento nacional.\n( ) repúdio ao terrorismo e ao racismo bem como construir uma sociedade livre, justa e solidária.\n\n( ) solução pacífica dos conflitos e igualdade entre os Estados.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "F – F – F – V"
+          },
+          {
+            "letter": "B",
+            "text": "V – F – V – V"
+          },
+          {
+            "letter": "C",
+            "text": "F – F – V – V"
+          },
+          {
+            "letter": "D",
+            "text": "V – V -F – F"
+          },
+          {
+            "letter": "E",
+            "text": "F – V – F – V"
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. Vamos analisar as afirmações com base no artigo 4º, da Constituição Federal de 1988, que trata dos princípios que regem as relações internacionais da República Federativa do Brasil: Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais: falso (F). Este é um objetivo fundamental da República Federativa do Brasil, previsto no artigo 3º, não um princípio que rege as relações internacionais. Autodeterminação dos povos e garantir o desenvolvimento nacional: falso (F). A autodeterminação dos povos é um princípio das relações internacionais, mas garantir o desenvolvimento nacional é um objetivo fundamental previsto no artigo 3º, não um princípio de relações internacionais. Repúdio ao terrorismo e ao racismo, bem como construir uma sociedade livre, justa e solidária: falso (F). O repúdio ao terrorismo e ao racismo é um princípio das relações internacionais, mas construir uma sociedade livre, justa e solidária é um objetivo fundamental previsto no artigo 3º, não um princípio das relações internacionais. Solução pacífica dos conflitos e igualdade entre os Estados: verdadeiro (V). Esses são princípios expressamente previstos no artigo 4º. Agora, com base na análise, a sequência correta é: F – F – F – V. Portanto, a alternativa correta é A.",
+        "page": 59
+      },
+      {
+        "id": "mat-dc-pf-059",
+        "number": 59,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. SERRA DA RAIZ",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE SERRA DA RAIZ – PB/TÉCNICO EM SAÚDE BUCAL) Assinale a ÚNICA alternativa que NÃO apresenta um dos objetivos fundamentais da República Federativa do Brasil previstos na Constituição Federal de 1988.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Construir uma sociedade livre, justa e solidária;"
+          },
+          {
+            "letter": "B",
+            "text": "Garantir o desenvolvimento nacional;"
+          },
+          {
+            "letter": "C",
+            "text": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais;"
+          },
+          {
+            "letter": "D",
+            "text": "Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          },
+          {
+            "letter": "E",
+            "text": "Cooperação entre os povos para o progresso da humanidade."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. Vamos analisar as alternativas com base nos objetivos fundamentais da República Federativa do Brasil, previstos no artigo 3º da Constituição Federal de 1988:\n\na) Certa. Construir uma sociedade livre, justa e solidária. Correta. Este é um dos objetivos fundamentais, conforme o artigo 3º, inciso I.\n\nb) Certa. Garantir o desenvolvimento nacional. Correta. Este objetivo está previsto no artigo 3º, inciso II.\n\nc) Certa. Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. Correta. Está previsto no artigo 3º, inciso III.\n\nd) Certa. Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. Correta. Está previsto no artigo 3º, inciso IV.\n\ne) Errada. Cooperação entre os povos para o progresso da humanidade. Incorreta. Este não é um objetivo fundamental, mas sim um princípio das relações internacionais, previsto no artigo 4º, inciso IX. Portanto, a alternativa que não apresenta um dos objetivos fundamentais da República Federativa do Brasil é E.",
+        "page": 60
+      },
+      {
+        "id": "mat-dc-pf-060",
+        "number": 60,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. SERRA DA RAIZ",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE SERRA DA RAIZ – PB/PSICOPEDAGOGO) A cidadania está prevista na Constituição Federal de 1988 como um dos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "objetivos fundamentais da República Federativa do Brasil."
+          },
+          {
+            "letter": "B",
+            "text": "princípios que regem a República Federativa do Brasil em suas relações internacionais."
+          },
+          {
+            "letter": "C",
+            "text": "direitos sociais."
+          },
+          {
+            "letter": "D",
+            "text": "direitos da ordem econômica."
+          },
+          {
+            "letter": "E",
+            "text": "fundamentos da República Federativa do Brasil."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. A cidadania é prevista na Constituição Federal de 1988 como um dos fundamentos da República Federativa do Brasil, conforme estabelece o artigo 1º, inciso II.",
+        "page": 60
+      },
+      {
+        "id": "mat-dc-pf-061",
+        "number": 61,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. PALMEIRA DOS ÍNDIOS",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE PALMEIRA DOS ÍNDIOS – AL/ANALISTA DE COMPRAS – ÁREA: CONTRATOS E LICITAÇÕES) Analise as informações a seguir:\n\nI. De acordo com a Constituição Federal, a dignidade da pessoa humana e o pluralismo político são fundamentos da República Federativa do Brasil.\n\nII. Segundo a Constituição Federal, autodeterminação dos povos e solução pacífica dos conflitos são princípios da República Federativa do Brasil.\n\nMarque a alternativa CORRETA:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "As duas afirmativas são verdadeiras."
+          },
+          {
+            "letter": "B",
+            "text": "A afirmativa I é verdadeira, e a II é falsa."
+          },
+          {
+            "letter": "C",
+            "text": "A afirmativa II é verdadeira, e a I é falsa."
+          },
+          {
+            "letter": "D",
+            "text": "As duas afirmativas são falsas."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. A análise das afirmativas deve ser feita com base nos artigos 1º e 4º da Constituição Federal de 1988:\n\nI. A dignidade da pessoa humana e o pluralismo político são, de fato, fundamentos da República Federativa do Brasil, conforme o artigo 1º, incisos III e V.\n\nII. A autodeterminação dos povos e a solução pacífica dos conflitos são princípios que regem as relações internacionais da República Federativa do Brasil, conforme o artigo 4º, incisos III e VII.",
+        "page": 60
+      },
+      {
+        "id": "mat-dc-pf-062",
+        "number": 62,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. PALMEIRA DOS ÍNDIOS",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE PALMEIRA DOS ÍNDIOS – AL/TÉCNICO AGRÍCOLA) Analise as informações a seguir:\n\nI. Constituem objetivos fundamentais da República Federativa do Brasil garantir o desenvolvimento nacional, bem como erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.\n\nII. São objetivos fundamentais expressos na CF/88 a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa.\n\nMarque a alternativa CORRETA:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "As duas afirmativas são verdadeiras."
+          },
+          {
+            "letter": "B",
+            "text": "A afirmativa I é verdadeira, e a II é falsa."
+          },
+          {
+            "letter": "C",
+            "text": "A afirmativa II é verdadeira, e a I é falsa."
+          },
+          {
+            "letter": "D",
+            "text": "As duas afirmativas são falsas."
+          }
+        ],
+        "answer": "B",
+        "comment": "Gabarito: Letra B. A análise das afirmativas deve ser feita com base nos artigos 1º e 3º da Constituição Federal de 1988:\n\nI. A afirmativa é verdadeira. Os objetivos fundamentais da República Federativa do Brasil incluem garantir o desenvolvimento nacional, erradicar a pobreza e a marginalização, e reduzir as desigualdades sociais e regionais, conforme o artigo 3º, incisos II e III.\n\nII. A afirmativa é falsa. A soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa não são objetivos fundamentais, mas fundamentos da República Federativa do Brasil, conforme o artigo 1º, incisos I a IV.",
+        "page": 60
+      },
+      {
+        "id": "mat-dc-pf-063",
+        "number": 63,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. ÁGUAS DE LINDOIA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE ÁGUAS DE LINDOIA – SP/GUARDA MUNICIPAL) A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios, constitui-se em Estado Democrático de Direito e tem como fundamentos (art. 1º, CF), exceto:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a democracia."
+          },
+          {
+            "letter": "B",
+            "text": "a cidadania."
+          },
+          {
+            "letter": "C",
+            "text": "a dignidade da pessoa humana."
+          },
+          {
+            "letter": "D",
+            "text": "o pluralismo político."
+          },
+          {
+            "letter": "E",
+            "text": "os valores do trabalho e da livre iniciativa."
+          }
+        ],
+        "answer": "A",
+        "comment": "Gabarito: Letra A. A Constituição Federal de 1988, em seu artigo 1º, elenca os fundamentos da República Federativa do Brasil, que são: a soberania (inciso I), a cidadania (inciso II), a dignidade da pessoa humana (inciso III), os valores sociais do trabalho e da livre iniciativa (inciso IV) e o pluralismo político (inciso V). No entanto, a democracia não é listada como um fundamento no artigo 1º. Embora seja um conceito presente na Constituição Federal de 1988, especialmente no que se refere ao Estado Democrático de Direito, não é um dos fundamentos expressos no artigo 1º.",
+        "page": 61
+      },
+      {
+        "id": "mat-dc-pf-064",
+        "number": 64,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREFEITURA DE PEROLA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE PEROLA – PR/ASSISTENTE SOCIAL) A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como um dos fundamentos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          },
+          {
+            "letter": "B",
+            "text": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          },
+          {
+            "letter": "C",
+            "text": "Os valores sociais do trabalho e da livre iniciativa."
+          },
+          {
+            "letter": "D",
+            "text": "Promover o bem de todos, sem preconceitos apenas de origem."
+          },
+          {
+            "letter": "E",
+            "text": "Construir uma sociedade livre, justa e solidária."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A República Federativa do Brasil, conforme o artigo 1º da Constituição Federal de 1988, tem como um de seus fundamentos os valores sociais do trabalho e da livre iniciativa. As opções de “promover o bem de todos” e “erradicar a pobreza” estão relacionadas aos objetivos fundamentais da República, previstos no artigo 3º da Constituição, e não aos fundamentos.",
+        "page": 61
+      },
+      {
+        "id": "mat-dc-pf-065",
+        "number": 65,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "CÂMARA DE CACHOEIRINHA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/CÂMARA DE CACHOEIRINHA – RS/CONTADOR) Sobre os Princípios Fundamentais da República Federativa do Brasil, assinale a alternativa INCORRETA de acordo com a Constituição Federal de 1988.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição Federal."
+          },
+          {
+            "letter": "B",
+            "text": "Constitui fundamento da República Federativa a dignidade da pessoa humana."
+          },
+          {
+            "letter": "C",
+            "text": "Constitui objetivo fundamental da República Federativa do Brasil a independência nacional."
+          },
+          {
+            "letter": "D",
+            "text": "Constitui objetivo fundamental da República Federativa do Brasil promover o bem de todos, sem preconceito de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+          },
+          {
+            "letter": "E",
+            "text": "Constitui objetivo fundamental da República Federativa do Brasil garantir o desenvolvimento nacional."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A alternativa INCORRETA é C. A independência nacional não é um objetivo fundamental, mas sim um dos princípios que regem as relações internacionais do Brasil, conforme o artigo 4º da Constituição Federal. Os objetivos fundamentais da República estão elencados no artigo 3º e incluem: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização; reduzir as desigualdades sociais e regionais; e promover o bem de todos, sem preconceitos.",
+        "page": 61
+      },
+      {
+        "id": "mat-dc-pf-066",
+        "number": 66,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "DPE-PARANÁ",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/DEFENSORIA PÚBLICA DO ESTADO DO PARANÁ/TÉCNICO DA DEFENSORIA PÚBLICA – ÁREA: TÉCNICO ADMINISTRATIVO) A Constituição Federal (CF) de 1988, conhecida como Constituição Cidadã, é a que rege todo o ordenamento jurídico brasileiro. Desde a independência do Brasil em 1822, é a sétima Constituição que nosso país tem – e a sexta desde que nos tornamos uma República. (Disponível em: https://www.politize.com.br/ constituicao-federal-1988/. Acesso em: 07/10/2023.) Constituem objetivos fundamentais da República Federativa do Brasil, EXCETO:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Garantir o desenvolvimento nacional."
+          },
+          {
+            "letter": "B",
+            "text": "Construir uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "C",
+            "text": "Promover a conscientização que a desigualdade social é inerente às ações públicas."
+          },
+          {
+            "letter": "D",
+            "text": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+          }
+        ],
+        "answer": "C",
+        "comment": "Gabarito: Letra C. A alternativa INCORRETA é C. Essa afirmação não está em conformidade com os objetivos fundamentais da República Federativa do Brasil, conforme o artigo 3º, da Constituição Federal. Pelo contrário, um dos objetivos fundamentais é justamente erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais, não promover a aceitação da desigualdade como algo inerente.",
+        "page": 62
+      },
+      {
+        "id": "mat-dc-pf-067",
+        "number": 67,
+        "disciplineId": "mat-dc-principios-fundamentais",
+        "discipline": "Direito Constitucional",
+        "bloco": "Bloco III",
+        "topic": "Princípios Fundamentais",
+        "banca": "PREF. SÃO MARTINHO DA SERRA",
+        "year": 2024,
+        "type": "multipla_escolha",
+        "statement": "(2024/PREFEITURA DE SÃO MARTINHO DA SERRA – RS/MECÂNICO) Com base na Constituição Federal, em seu Art. 3º, constituem objetivos fundamentais da República Federativa do Brasil, EXCETO:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Construir uma sociedade livre, justa e solidária."
+          },
+          {
+            "letter": "B",
+            "text": "Garantir o desenvolvimento nacional."
+          },
+          {
+            "letter": "C",
+            "text": "Erradicar a pobreza e a marginalização."
+          },
+          {
+            "letter": "D",
+            "text": "Reduzir as desigualdades sociais e regionais."
+          },
+          {
+            "letter": "E",
+            "text": "Prestar assistência religiosa."
+          }
+        ],
+        "answer": "E",
+        "comment": "Gabarito: Letra E. A alternativa INCORRETA é E. A prestação de assistência religiosa não está prevista como um dos objetivos fundamentais da República Federativa do Brasil no artigo 3º da Constituição Federal. Os objetivos expressos nesse artigo são: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização; reduzir as desigualdades sociais e regionais; promover o bem de todos, sem preconceitos.",
+        "page": 62
+      }
+    ]
   }
 ]
