@@ -147,6 +147,12 @@ export function normalizeCanonicalTopic(topic: string): string {
   if (s === 'Princípios Fundamentais') {
     return 'Princípios Fundamentais e Teoria da Constituição';
   }
+  if (s === 'Lei Penal no Tempo e Espaço') {
+    return 'Princípios Penais e Aplicação da Lei Penal';
+  }
+  if (s === 'Rito Sumaríssimo: Juizados Especiais Criminais') {
+    return 'Juizados Especiais Criminais (Lei nº 9.099/1995)';
+  }
   return s;
 }
 
