@@ -13,6 +13,7 @@ import {
   X,
   Layers,
   FileText,
+  RotateCcw,
 } from 'lucide-react';
 import type { DisciplineSummary, Question, AnswerRecord, MateriaDeck } from '../types';
 
@@ -31,6 +32,7 @@ interface DisciplinesViewProps {
   onSelectBloco: (bloco: string | null) => void;
   onSelectDiscipline: (disciplineId: string, topic?: string) => void;
   onSelectMateria: (deck: MateriaDeck) => void;
+  onClearAnswers: (questionIds: string[]) => void;
   onStartWrongReview: () => void;
   onGoToSimulado: () => void;
 }
@@ -72,11 +74,72 @@ export function DisciplinesView({
   onSelectBloco,
   onSelectDiscipline,
   onSelectMateria,
+  onClearAnswers,
   onStartWrongReview,
   onGoToSimulado,
 }: DisciplinesViewProps) {
   const [searchTerm, setSearchTerm] = useState('');
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  const [confirmClear, setConfirmClear] = useState<{
+    label: string;
+    questionIds: string[];
+    answeredCount: number;
+  } | null>(null);
+
+  const handleConfirmClear = () => {
+    if (!confirmClear) return;
+    onClearAnswers(confirmClear.questionIds);
+    setConfirmClear(null);
+  };
+
+  const confirmModal = confirmClear ? (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs"
+      onClick={() => setConfirmClear(null)}
+    >
+      <div
+        onClick={(e) => e.stopPropagation()}
+        className="w-full max-w-sm rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl dark:border-neutral-800 dark:bg-neutral-950"
+      >
+        <div className="flex items-start gap-3">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-100 text-rose-700 dark:bg-rose-950/60 dark:text-rose-400">
+            <RotateCcw className="h-5 w-5" />
+          </div>
+          <div className="min-w-0 flex-1">
+            <h3 className="text-sm font-extrabold text-black dark:text-white">
+              Limpar respostas?
+            </h3>
+            <p className="mt-1 text-xs leading-relaxed text-neutral-600 dark:text-neutral-400">
+              Isso vai apagar{' '}
+              <strong className="text-black dark:text-white">
+                {confirmClear.answeredCount}{' '}
+                {confirmClear.answeredCount === 1 ? 'resposta' : 'respostas'}
+              </strong>{' '}
+              de <strong className="text-black dark:text-white">{confirmClear.label}</strong> para
+              você refazer do zero. Os outros cadernos, favoritos e anotações serão mantidos.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-5 flex gap-2">
+          <button
+            type="button"
+            onClick={() => setConfirmClear(null)}
+            className="flex-1 rounded-xl border border-neutral-300 py-2.5 text-xs font-bold text-neutral-700 transition hover:border-black dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-white"
+          >
+            Cancelar
+          </button>
+          <button
+            type="button"
+            onClick={handleConfirmClear}
+            className="flex-1 rounded-xl bg-rose-600 py-2.5 text-xs font-extrabold text-white transition hover:bg-rose-700 active:scale-[0.98]"
+          >
+            Limpar respostas
+          </button>
+        </div>
+      </div>
+    </div>
+  ) : null;
 
   const { blocoStats, discStats, topicStats } = useMemo(() => {
     const bMap: Record<string, { total: number; answered: number; correct: number }> = {};
@@ -331,51 +394,81 @@ export function DisciplinesView({
             const acc = answered > 0 ? Math.round((correct / answered) * 100) : null;
 
             return (
-              <button
+              <div
                 key={deck.id}
-                type="button"
-                onClick={() => onSelectMateria(deck)}
-                className="group flex w-full items-center gap-3.5 rounded-2xl border-2 border-neutral-200 bg-white p-4 text-left shadow-xs transition hover:border-black hover:shadow-md active:scale-[0.99] sm:p-5 dark:border-neutral-800 dark:bg-neutral-950 dark:hover:border-white"
+                className="group flex w-full items-center gap-2.5 rounded-2xl border-2 border-neutral-200 bg-white p-3.5 shadow-xs transition hover:border-black hover:shadow-md sm:gap-3.5 sm:p-5 dark:border-neutral-800 dark:bg-neutral-950 dark:hover:border-white"
               >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-black text-white transition group-hover:scale-105 dark:bg-white dark:text-black">
-                  <FileText className="h-5 w-5" />
-                </div>
-
-                <div className="min-w-0 flex-1">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="text-sm font-extrabold text-black sm:text-base dark:text-white">
-                      {deck.title}
-                    </h2>
-                    <span className="rounded-md bg-neutral-100 px-2 py-0.5 text-[11px] font-bold text-neutral-700 dark:bg-neutral-900 dark:text-neutral-300">
-                      {total} q.
-                    </span>
+                <button
+                  type="button"
+                  onClick={() => onSelectMateria(deck)}
+                  className="flex min-w-0 flex-1 items-center gap-3.5 text-left active:scale-[0.99]"
+                >
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-black text-white transition group-hover:scale-105 dark:bg-white dark:text-black">
+                    <FileText className="h-5 w-5" />
                   </div>
-                  <p className="mt-0.5 text-xs font-medium text-neutral-500 dark:text-neutral-400">
-                    {deck.subtitle}
-                  </p>
 
-                  <div className="mt-2.5 flex items-center gap-2.5">
-                    <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-neutral-100 dark:bg-neutral-800">
-                      <div
-                        className="h-full rounded-full bg-black transition-all dark:bg-white"
-                        style={{ width: `${pct}%` }}
-                      />
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <h2 className="text-sm font-extrabold text-black sm:text-base dark:text-white">
+                        {deck.title}
+                      </h2>
+                      <span className="rounded-md bg-neutral-100 px-2 py-0.5 text-[11px] font-bold text-neutral-700 dark:bg-neutral-900 dark:text-neutral-300">
+                        {total} q.
+                      </span>
                     </div>
-                    <span className="shrink-0 text-[11px] font-semibold text-neutral-500 dark:text-neutral-400">
-                      {answered}/{total}
-                      {acc !== null ? ` • ${acc}%` : ''}
-                    </span>
-                  </div>
-                </div>
+                    <p className="mt-0.5 text-xs font-medium text-neutral-500 dark:text-neutral-400">
+                      {deck.subtitle}
+                    </p>
 
-                <div className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-black px-3 py-2 text-xs font-bold text-white transition group-hover:bg-neutral-800 dark:bg-white dark:text-black dark:group-hover:bg-neutral-200">
-                  <Play className="h-3.5 w-3.5 fill-current" />
-                  <span className="hidden sm:inline">Estudar</span>
+                    <div className="mt-2.5 flex items-center gap-2.5">
+                      <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-neutral-100 dark:bg-neutral-800">
+                        <div
+                          className="h-full rounded-full bg-black transition-all dark:bg-white"
+                          style={{ width: `${pct}%` }}
+                        />
+                      </div>
+                      <span className="shrink-0 text-[11px] font-semibold text-neutral-500 dark:text-neutral-400">
+                        {answered}/{total}
+                        {acc !== null ? ` • ${acc}%` : ''}
+                      </span>
+                    </div>
+                  </div>
+                </button>
+
+                <div className="flex shrink-0 items-center gap-1.5">
+                  {answered > 0 && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setConfirmClear({
+                          label: deck.title,
+                          questionIds: deck.questions.map((q) => q.id),
+                          answeredCount: answered,
+                        })
+                      }
+                      className="inline-flex items-center gap-1 rounded-xl border border-neutral-300 bg-white px-2.5 py-2 text-xs font-bold text-neutral-700 transition hover:border-rose-600 hover:bg-rose-50 hover:text-rose-700 active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-rose-500 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+                      title={`Limpar ${answered} ${answered === 1 ? 'resposta' : 'respostas'} de ${deck.title}`}
+                      aria-label={`Limpar respostas de ${deck.title}`}
+                    >
+                      <RotateCcw className="h-3.5 w-3.5" />
+                      <span className="hidden sm:inline">Limpar</span>
+                    </button>
+                  )}
+
+                  <button
+                    type="button"
+                    onClick={() => onSelectMateria(deck)}
+                    className="inline-flex items-center gap-1 rounded-xl bg-black px-3 py-2 text-xs font-bold text-white transition hover:bg-neutral-800 active:scale-95 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+                  >
+                    <Play className="h-3.5 w-3.5 fill-current" />
+                    <span className="hidden sm:inline">Estudar</span>
+                  </button>
                 </div>
-              </button>
+              </div>
             );
           })}
         </div>
+        {confirmModal}
       </div>
     );
   }
@@ -518,15 +611,38 @@ export function DisciplinesView({
                     </div>
                   </button>
 
-                  <button
-                    type="button"
-                    onClick={() => onSelectDiscipline(disc.id)}
-                    className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-black px-3 py-2 text-xs font-bold text-white transition hover:bg-neutral-800 active:scale-95 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
-                    title={`Estudar todas as questões de ${disc.name}`}
-                  >
-                    <Play className="h-3.5 w-3.5 fill-current" />
-                    <span className="hidden sm:inline">Estudar</span>
-                  </button>
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    {st.answered > 0 && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setConfirmClear({
+                            label: disc.name,
+                            questionIds: questions
+                              .filter((q) => q.disciplineId === disc.id)
+                              .map((q) => q.id),
+                            answeredCount: st.answered,
+                          })
+                        }
+                        className="inline-flex items-center gap-1 rounded-xl border border-neutral-300 bg-white px-2.5 py-2 text-xs font-bold text-neutral-700 transition hover:border-rose-600 hover:bg-rose-50 hover:text-rose-700 active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-rose-500 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+                        title={`Limpar respostas de ${disc.name}`}
+                        aria-label={`Limpar respostas de ${disc.name}`}
+                      >
+                        <RotateCcw className="h-3.5 w-3.5" />
+                        <span className="hidden sm:inline">Limpar</span>
+                      </button>
+                    )}
+
+                    <button
+                      type="button"
+                      onClick={() => onSelectDiscipline(disc.id)}
+                      className="inline-flex items-center gap-1 rounded-xl bg-black px-3 py-2 text-xs font-bold text-white transition hover:bg-neutral-800 active:scale-95 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+                      title={`Estudar todas as questões de ${disc.name}`}
+                    >
+                      <Play className="h-3.5 w-3.5 fill-current" />
+                      <span className="hidden sm:inline">Estudar</span>
+                    </button>
+                  </div>
                 </div>
 
                 {isOpen && (
@@ -547,13 +663,15 @@ export function DisciplinesView({
                             : null;
 
                         return (
-                          <button
+                          <div
                             key={topic.name}
-                            type="button"
-                            onClick={() => onSelectDiscipline(disc.id, topic.name)}
-                            className="group flex items-center justify-between gap-2.5 rounded-xl border border-neutral-200 bg-white px-3 py-2.5 text-left transition hover:border-black hover:shadow-xs active:scale-[0.99] dark:border-neutral-800 dark:bg-neutral-950 dark:hover:border-white"
+                            className="group flex items-center justify-between gap-2 rounded-xl border border-neutral-200 bg-white px-3 py-2.5 transition hover:border-black hover:shadow-xs dark:border-neutral-800 dark:bg-neutral-950 dark:hover:border-white"
                           >
-                            <div className="min-w-0 flex-1">
+                            <button
+                              type="button"
+                              onClick={() => onSelectDiscipline(disc.id, topic.name)}
+                              className="min-w-0 flex-1 text-left active:scale-[0.99]"
+                            >
                               <p className="line-clamp-2 text-xs font-semibold text-neutral-800 group-hover:text-black dark:text-neutral-200 dark:group-hover:text-white">
                                 {topic.name}
                               </p>
@@ -569,11 +687,39 @@ export function DisciplinesView({
                                   {tAcc !== null ? ` • ${tAcc}%` : ''}
                                 </span>
                               </div>
+                            </button>
+                            <div className="flex shrink-0 items-center gap-1.5">
+                              {tSt.answered > 0 && (
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    setConfirmClear({
+                                      label: `${disc.name} — ${topic.name}`,
+                                      questionIds: questions
+                                        .filter(
+                                          (q) =>
+                                            q.disciplineId === disc.id && q.topic === topic.name
+                                        )
+                                        .map((q) => q.id),
+                                      answeredCount: tSt.answered,
+                                    })
+                                  }
+                                  className="flex h-7 w-7 items-center justify-center rounded-lg border border-neutral-200 bg-white text-neutral-500 transition hover:border-rose-600 hover:bg-rose-50 hover:text-rose-700 active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-rose-500 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+                                  title={`Limpar respostas de ${topic.name}`}
+                                  aria-label={`Limpar respostas de ${topic.name}`}
+                                >
+                                  <RotateCcw className="h-3.5 w-3.5" />
+                                </button>
+                              )}
+                              <button
+                                type="button"
+                                onClick={() => onSelectDiscipline(disc.id, topic.name)}
+                                className="rounded-lg bg-neutral-100 px-2 py-1 text-xs font-bold text-neutral-800 group-hover:bg-black group-hover:text-white dark:bg-neutral-900 dark:text-neutral-200 dark:group-hover:bg-white dark:group-hover:text-black"
+                              >
+                                {topic.count}
+                              </button>
                             </div>
-                            <span className="shrink-0 rounded-lg bg-neutral-100 px-2 py-1 text-xs font-bold text-neutral-800 group-hover:bg-black group-hover:text-white dark:bg-neutral-900 dark:text-neutral-200 dark:group-hover:bg-white dark:group-hover:text-black">
-                              {topic.count}
-                            </span>
-                          </button>
+                          </div>
                         );
                       })}
                     </div>
@@ -584,6 +730,7 @@ export function DisciplinesView({
           })}
         </div>
       )}
+      {confirmModal}
     </div>
   );
 }

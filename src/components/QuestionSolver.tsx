@@ -40,6 +40,7 @@ interface QuestionSolverProps {
   onSetFontSize: (size: FontSize) => void;
   onAnswer: (questionId: string, selected: string, isCorrect: boolean) => void;
   onClearAnswer: (questionId: string) => void;
+  onClearAnswers: (questionIds: string[]) => void;
   onToggleBookmark: (questionId: string) => void;
   onSaveNote: (questionId: string, text: string) => void;
   onZoomImage: (src: string) => void;
@@ -98,6 +99,7 @@ export function QuestionSolver({
   onSetFontSize,
   onAnswer,
   onClearAnswer,
+  onClearAnswers,
   onToggleBookmark,
   onSaveNote,
   onZoomImage,
@@ -114,6 +116,7 @@ export function QuestionSolver({
   const [noteDraft, setNoteDraft] = useState('');
   const [showFilterModal, setShowFilterModal] = useState(false);
   const [showJumpModal, setShowJumpModal] = useState(false);
+  const [showClearModal, setShowClearModal] = useState(false);
   const [jumpInput, setJumpInput] = useState('');
 
   const [statusSnapshot, setStatusSnapshot] = useState<Record<string, AnswerRecord>>(answers);
@@ -164,6 +167,31 @@ export function QuestionSolver({
   const currentQuestion = filteredQuestions[safeIndex] || null;
   const currentRecord = currentQuestion ? answers[currentQuestion.id] : undefined;
 
+  const answeredInScopeIds = useMemo(() => {
+    const scope = deckTitle ? questions : filteredQuestions;
+    return scope.filter((q) => Boolean(answers[q.id])).map((q) => q.id);
+  }, [deckTitle, questions, filteredQuestions, answers]);
+
+  const handleConfirmClearScope = () => {
+    if (!answeredInScopeIds.length) {
+      setShowClearModal(false);
+      return;
+    }
+    const clearedSet = new Set(answeredInScopeIds);
+    onClearAnswers(answeredInScopeIds);
+    if (currentQuestion && clearedSet.has(currentQuestion.id)) {
+      setSelectedChoice(null);
+    }
+    setStatusSnapshot((prev) => {
+      const next = { ...prev };
+      for (const id of answeredInScopeIds) {
+        delete next[id];
+      }
+      return next;
+    });
+    setShowClearModal(false);
+  };
+
   useEffect(() => {
     if (!currentQuestion) return;
     setSelectedChoice(answers[currentQuestion.id]?.selected || null);
@@ -202,7 +230,7 @@ export function QuestionSolver({
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (showFilterModal || showJumpModal) return;
+      if (showFilterModal || showJumpModal || showClearModal) return;
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       if (!currentQuestion) return;
@@ -234,7 +262,7 @@ export function QuestionSolver({
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [currentQuestion, currentRecord, selectedChoice, safeIndex, filteredQuestions.length, showFilterModal, showJumpModal]);
+  }, [currentQuestion, currentRecord, selectedChoice, safeIndex, filteredQuestions.length, showFilterModal, showJumpModal, showClearModal]);
 
   const toggleStrike = (letter: string) => {
     setStruckOptions((prev) => {
@@ -321,9 +349,22 @@ export function QuestionSolver({
               )}
             </div>
           </div>
-          <span className="rounded-lg bg-black px-2.5 py-1 text-[11px] font-bold text-white dark:bg-white dark:text-black">
-            {questions.length} questões
-          </span>
+          <div className="flex shrink-0 items-center gap-2">
+            {answeredInScopeIds.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setShowClearModal(true)}
+                className="inline-flex items-center gap-1 rounded-xl border border-neutral-300 bg-white px-2.5 py-1.5 text-[11px] font-bold text-neutral-700 transition hover:border-rose-600 hover:bg-rose-50 hover:text-rose-700 active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-rose-500 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+                title={`Limpar ${answeredInScopeIds.length} respostas deste caderno`}
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                <span>Limpar respostas</span>
+              </button>
+            )}
+            <span className="rounded-lg bg-black px-2.5 py-1 text-[11px] font-bold text-white dark:bg-white dark:text-black">
+              {questions.length} questões
+            </span>
+          </div>
         </div>
       )}
 
@@ -370,6 +411,18 @@ export function QuestionSolver({
           >
             {fontSize === 'sm' ? 'A-' : fontSize === 'md' ? 'A' : 'A+'}
           </button>
+
+          {!deckTitle && answeredInScopeIds.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowClearModal(true)}
+              className="inline-flex items-center gap-1 rounded-xl border border-neutral-200 bg-white px-2.5 py-1.5 text-xs font-bold text-neutral-700 transition hover:border-rose-600 hover:bg-rose-50 hover:text-rose-700 active:scale-95 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-rose-500 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+              title={`Limpar ${answeredInScopeIds.length} respostas desta seleção`}
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Limpar respostas</span>
+            </button>
+          )}
         </div>
 
         {filteredQuestions.length > 0 && (
@@ -1147,6 +1200,66 @@ export function QuestionSolver({
               </button>
             </div>
           </form>
+        </div>
+      )}
+      {/* Clear Scope Answers Confirmation Modal */}
+      {showClearModal && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs"
+          onClick={() => setShowClearModal(false)}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-sm rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl dark:border-neutral-800 dark:bg-neutral-950"
+          >
+            <div className="flex items-start gap-3">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-100 text-rose-700 dark:bg-rose-950/60 dark:text-rose-400">
+                <RotateCcw className="h-5 w-5" />
+              </div>
+              <div className="min-w-0 flex-1">
+                <h3 className="text-sm font-extrabold text-black dark:text-white">
+                  Limpar respostas?
+                </h3>
+                <p className="mt-1 text-xs leading-relaxed text-neutral-600 dark:text-neutral-400">
+                  Isso vai apagar{' '}
+                  <strong className="text-black dark:text-white">
+                    {answeredInScopeIds.length}{' '}
+                    {answeredInScopeIds.length === 1 ? 'resposta' : 'respostas'}
+                  </strong>{' '}
+                  de{' '}
+                  <strong className="text-black dark:text-white">
+                    {deckTitle
+                      ? deckTitle
+                      : selectedDisciplineObj
+                        ? filters.topic !== 'all'
+                          ? `${selectedDisciplineObj.name} — ${filters.topic}`
+                          : selectedDisciplineObj.name
+                        : filters.bloco !== 'all'
+                          ? filters.bloco
+                          : 'esta lista atual'}
+                  </strong>{' '}
+                  para você refazer do zero. Os outros cadernos, favoritos e anotações serão mantidos.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-5 flex gap-2">
+              <button
+                type="button"
+                onClick={() => setShowClearModal(false)}
+                className="flex-1 rounded-xl border border-neutral-300 py-2.5 text-xs font-bold text-neutral-700 transition hover:border-black dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-white"
+              >
+                Cancelar
+              </button>
+              <button
+                type="button"
+                onClick={handleConfirmClearScope}
+                className="flex-1 rounded-xl bg-rose-600 py-2.5 text-xs font-extrabold text-white transition hover:bg-rose-700 active:scale-[0.98]"
+              >
+                Limpar respostas
+              </button>
+            </div>
+          </div>
         </div>
       )}
     </div>

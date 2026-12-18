@@ -223,6 +223,21 @@ export function useStudyStore() {
     });
   }, []);
 
+  const clearAnswers = useCallback((questionIds: string[]) => {
+    if (!questionIds.length) return;
+    setData((prev) => {
+      let changed = false;
+      const next = { ...prev.answers };
+      for (const id of questionIds) {
+        if (id in next) {
+          delete next[id];
+          changed = true;
+        }
+      }
+      return changed ? { ...prev, answers: next } : prev;
+    });
+  }, []);
+
   const toggleBookmark = useCallback((questionId: string) => {
     setData((prev) => {
       const exists = prev.bookmarks.includes(questionId);
@@ -386,6 +401,7 @@ export function useStudyStore() {
     recordAnswer,
     recordBatchAnswers,
     clearAnswer,
+    clearAnswers,
     toggleBookmark,
     saveNote,
     toggleRevisionReviewed,

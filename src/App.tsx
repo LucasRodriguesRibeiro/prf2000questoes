@@ -58,6 +58,7 @@ export function App() {
     recordAnswer,
     recordBatchAnswers,
     clearAnswer,
+    clearAnswers,
     toggleBookmark,
     saveNote,
     saveRevisionNote,
@@ -329,6 +330,7 @@ export function App() {
             onSelectBloco={setSelectedBloco}
             onSelectDiscipline={openDisciplineInSolver}
             onSelectMateria={openMateriaInSolver}
+            onClearAnswers={clearAnswers}
             onStartWrongReview={() => openStatusQueue('wrong')}
             onGoToSimulado={() => setActiveTab('simulado')}
           />
@@ -353,6 +355,7 @@ export function App() {
             onSetFontSize={setFontSize}
             onAnswer={recordAnswer}
             onClearAnswer={clearAnswer}
+            onClearAnswers={clearAnswers}
             onToggleBookmark={toggleBookmark}
             onSaveNote={saveNote}
             onZoomImage={setZoomedImg}
