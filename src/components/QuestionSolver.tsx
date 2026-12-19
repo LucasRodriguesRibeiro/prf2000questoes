@@ -136,6 +136,15 @@ export function QuestionSolver({
     return [...s].sort((a, b) => b - a);
   }, [questions]);
 
+  const deckTopics = useMemo(() => {
+    if (!deckTitle) return [];
+    const counts = new Map<string, number>();
+    for (const q of questions) {
+      counts.set(q.topic, (counts.get(q.topic) || 0) + 1);
+    }
+    return [...counts.entries()].map(([name, count]) => ({ name, count }));
+  }, [deckTitle, questions]);
+
   const filteredQuestions = useMemo(() => {
     const query = filters.search.trim().toLowerCase();
     const list = questions.filter((q) => {
@@ -1003,6 +1012,26 @@ export function QuestionSolver({
                   />
                 </div>
               </div>
+
+              {deckTitle && deckTopics.length > 1 && (
+                <div>
+                  <label className="mb-1 block text-xs font-bold text-neutral-600 dark:text-neutral-300">
+                    Assunto ({deckTopics.length})
+                  </label>
+                  <select
+                    value={filters.topic}
+                    onChange={(e) => onChangeFilters({ ...filters, topic: e.target.value })}
+                    className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-black dark:border-neutral-800 dark:bg-neutral-900 dark:text-white"
+                  >
+                    <option value="all">Todos os assuntos ({questions.length})</option>
+                    {deckTopics.map((t) => (
+                      <option key={t.name} value={t.name}>
+                        {t.name} ({t.count})
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              )}
 
               {!deckTitle && (
                 <>

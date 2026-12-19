@@ -34,6 +34,13 @@ const disciplines = rawDisciplines as DisciplineSummary[];
 const questions = rawQuestions as Question[];
 const materias = rawMaterias as MateriaDeck[];
 const simuladoRaioX110 = rawSimuladoRaioX110 as Question[];
+const simuladoRaioXDeck: MateriaDeck = {
+  id: 'simulado-raiox-prf-110',
+  title: 'Simulado Raio-X Cebraspe — 11 Assuntos PRF',
+  subtitle: '110 questões inéditas Certo/Errado • 10 por assunto • Resolução imediata',
+  questions: simuladoRaioX110,
+};
+const materiasWithSimulado: MateriaDeck[] = [simuladoRaioXDeck, ...materias];
 const allPlatformQuestions: Question[] = [
   ...questions,
   ...materias.flatMap((m) => m.questions),
@@ -339,7 +346,7 @@ export function App() {
           <DisciplinesView
             disciplines={disciplines}
             questions={questions}
-            materias={materias}
+            materias={materiasWithSimulado}
             answers={data.answers}
             totalQuestions={totalPlatformQuestions}
             totalAnswered={platformStats.answered}

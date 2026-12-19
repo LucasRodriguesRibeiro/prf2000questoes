@@ -352,7 +352,7 @@ export function SimuladoView({
                 Simulado Direcionado — 11 Assuntos PRF
               </h2>
               <p className="mt-1 text-xs text-neutral-300 dark:text-neutral-700">
-                Questões inéditas no estilo CEBRASPE/PRF (situações hipotéticas, jurisprudência STF/STJ, CTB atualizado pela Lei 14.599/2023 e Novo Acordo Ortográfico).
+                Sem cronômetro e com resolução comentada na hora a cada questão — no estilo Raio-X CEBRASPE/PRF (situações hipotéticas, jurisprudência STF/STJ, CTB atualizado e Novo Acordo Ortográfico).
               </p>
             </div>
 
@@ -376,32 +376,16 @@ export function SimuladoView({
                 <button
                   type="button"
                   onClick={() =>
-                    launchSimulado(
-                      'Simulado Raio-X Cebraspe — 11 Assuntos PRF (110 q.)',
-                      raioxSimuladoQuestions,
-                      220 * 60,
-                      true
+                    onOpenRaioXInSolver(
+                      'Simulado Raio-X Cebraspe — 11 Assuntos PRF',
+                      '110 questões inéditas Certo/Errado • 10 por assunto • Resolução imediata',
+                      raioxSimuladoQuestions
                     )
                   }
                   className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-black px-4 py-3 text-xs font-extrabold text-white shadow-xs transition hover:bg-neutral-800 active:scale-[0.99] sm:text-sm dark:bg-white dark:text-black dark:hover:bg-neutral-200"
                 >
-                  <Play className="h-4 w-4 fill-current" />
-                  Iniciar Simulado (110 q. • 3h40)
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() =>
-                    onOpenRaioXInSolver(
-                      'Simulado Raio-X Cebraspe — 11 Assuntos PRF',
-                      '110 questões inéditas Certo/Errado • 10 por assunto • Comentário imediato',
-                      raioxSimuladoQuestions
-                    )
-                  }
-                  className="inline-flex items-center justify-center gap-1.5 rounded-xl border-2 border-neutral-300 bg-white px-4 py-2.5 text-xs font-bold text-black transition hover:border-black active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-white dark:hover:border-white"
-                >
                   <ClipboardList className="h-4 w-4" />
-                  Questão a Questão
+                  Resolver Todas (110 q. • Resolução na hora)
                 </button>
 
                 {raioxProgress.answered > 0 && (
@@ -430,7 +414,7 @@ export function SimuladoView({
                   onClick={() => setShowRaioXTopics((v) => !v)}
                   className="flex w-full items-center justify-between text-xs font-bold text-neutral-700 transition hover:text-black dark:text-neutral-300 dark:hover:text-white"
                 >
-                  <span>Ou fazer por assunto específico (10 questões • 20 min cada)</span>
+                  <span>Ou escolher 1 assunto específico (10 questões • resolução na hora)</span>
                   {showRaioXTopics ? (
                     <ChevronUp className="h-4 w-4" />
                   ) : (
@@ -454,11 +438,10 @@ export function SimuladoView({
                               <button
                                 type="button"
                                 onClick={() =>
-                                  launchSimulado(
-                                    `${grp.discipline} • ${t.topic}`,
-                                    t.items,
-                                    20 * 60,
-                                    true
+                                  onOpenRaioXInSolver(
+                                    `${grp.discipline} — ${t.topic}`,
+                                    '10 questões inéditas Certo/Errado • Raio-X Cebraspe • Resolução imediata',
+                                    t.items
                                   )
                                 }
                                 className="min-w-0 flex-1 text-left"
@@ -490,17 +473,16 @@ export function SimuladoView({
                                 <button
                                   type="button"
                                   onClick={() =>
-                                    launchSimulado(
-                                      `${grp.discipline} • ${t.topic}`,
-                                      t.items,
-                                      20 * 60,
-                                      true
+                                    onOpenRaioXInSolver(
+                                      `${grp.discipline} — ${t.topic}`,
+                                      '10 questões inéditas Certo/Errado • Raio-X Cebraspe • Resolução imediata',
+                                      t.items
                                     )
                                   }
                                   className="inline-flex h-7 items-center gap-1 rounded-lg bg-black px-2.5 text-[11px] font-bold text-white transition hover:bg-neutral-800 dark:bg-white dark:text-black"
                                 >
                                   <Play className="h-3 w-3 fill-current" />
-                                  Ir
+                                  Estudar
                                 </button>
                               </div>
                             </div>
