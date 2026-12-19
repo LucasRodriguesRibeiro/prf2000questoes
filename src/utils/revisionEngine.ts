@@ -153,6 +153,33 @@ export function normalizeCanonicalTopic(topic: string): string {
   if (s === 'Rito Sumaríssimo: Juizados Especiais Criminais') {
     return 'Juizados Especiais Criminais (Lei nº 9.099/1995)';
   }
+  if (
+    s === 'Organização Administrativa – Estudo dos Órgãos' ||
+    s === 'Organização Administrativa – Estudo da Adm. Indireta – Autarquias e Fundações'
+  ) {
+    return 'Organização Administrativa';
+  }
+  if (
+    s === '1 – Direitos e Garantias Fundamentais I' ||
+    s === '2 – Direitos e Garantias Fundamentais II'
+  ) {
+    return 'Direitos e Garantias Fundamentais';
+  }
+  if (
+    s === '3 – Princípios do Direito Penal – Legalidade' ||
+    s === '4 – Princípios do Direito Penal II'
+  ) {
+    return 'Princípios Penais e Aplicação da Lei Penal';
+  }
+  if (s === '3 – Ação Penal III') {
+    return 'Ação Penal';
+  }
+  if (s === '3 – CTB – Art. 5º ao 9º' || s === '4 – CTB – Art. 10 ao 12') {
+    return 'Disposições Preliminares e Sistema Nacional de Trânsito (SNT)';
+  }
+  if (s === '3 – Ortografia – Acentuação' || s === '4 – Ortografia – Hífen') {
+    return 'Ortografia Oficial e Acentuação Gráfica';
+  }
   return s;
 }
 

@@ -13,6 +13,7 @@ import {
 import rawDisciplines from './data/disciplines.json';
 import rawQuestions from './data/questions.json';
 import rawMaterias from './data/materias.json';
+import rawSimuladoRaioX110 from './data/simuladoRaioXPrf110.json';
 import type { DisciplineSummary, Question, MateriaDeck, ActiveTab, FilterState } from './types';
 import { useStudyStore } from './hooks/useStudyStore';
 import { DisciplinesView, MATERIAS_VIEW_ID } from './components/DisciplinesView';
@@ -32,9 +33,11 @@ const RaioXModule = lazy(() =>
 const disciplines = rawDisciplines as DisciplineSummary[];
 const questions = rawQuestions as Question[];
 const materias = rawMaterias as MateriaDeck[];
+const simuladoRaioX110 = rawSimuladoRaioX110 as Question[];
 const allPlatformQuestions: Question[] = [
   ...questions,
   ...materias.flatMap((m) => m.questions),
+  ...simuladoRaioX110,
 ];
 const totalPlatformQuestions = allPlatformQuestions.length;
 const formattedTotalQuestions = totalPlatformQuestions.toLocaleString('pt-BR');
@@ -72,6 +75,7 @@ export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>('disciplines');
   const [selectedBloco, setSelectedBloco] = useState<string | null>(null);
   const [activeMateria, setActiveMateria] = useState<MateriaDeck | null>(null);
+  const [deckReturnTab, setDeckReturnTab] = useState<'materias' | 'simulado'>('materias');
   const [useAllPoolInSolver, setUseAllPoolInSolver] = useState(false);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
   const [zoomedImg, setZoomedImg] = useState<string | null>(null);
@@ -106,6 +110,21 @@ export function App() {
 
   const openMateriaInSolver = (deck: MateriaDeck) => {
     setActiveMateria(deck);
+    setDeckReturnTab('materias');
+    setUseAllPoolInSolver(false);
+    setFilters(DEFAULT_FILTERS);
+    setActiveTab('solver');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const openRaioXSimuladoInSolver = (title: string, subtitle: string, items: Question[]) => {
+    setActiveMateria({
+      id: 'simulado-raiox-prf-110',
+      title,
+      subtitle,
+      questions: items,
+    });
+    setDeckReturnTab('simulado');
     setUseAllPoolInSolver(false);
     setFilters(DEFAULT_FILTERS);
     setActiveTab('solver');
@@ -365,8 +384,12 @@ export function App() {
               activeMateria
                 ? () => {
                     setActiveMateria(null);
-                    setSelectedBloco(MATERIAS_VIEW_ID);
-                    setActiveTab('disciplines');
+                    if (deckReturnTab === 'simulado') {
+                      setActiveTab('simulado');
+                    } else {
+                      setSelectedBloco(MATERIAS_VIEW_ID);
+                      setActiveTab('disciplines');
+                    }
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }
                 : undefined
@@ -396,10 +419,13 @@ export function App() {
         {activeTab === 'simulado' && (
           <SimuladoView
             questions={questions}
+            raioxSimuladoQuestions={simuladoRaioX110}
             disciplines={disciplines}
             answers={data.answers}
             fontSize={data.fontSize}
             onBatchRecord={recordBatchAnswers}
+            onClearAnswers={clearAnswers}
+            onOpenRaioXInSolver={openRaioXSimuladoInSolver}
             onZoomImage={setZoomedImg}
           />
         )}

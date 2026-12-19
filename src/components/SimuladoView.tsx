@@ -17,18 +17,23 @@ import {
   RotateCcw,
   X,
   ShieldAlert,
+  Radar,
+  ClipboardList,
 } from 'lucide-react';
 import type { Question, DisciplineSummary, AnswerRecord, FontSize } from '../types';
 import { QuestionSummaryCard } from './QuestionSummaryCard';
 
 interface SimuladoViewProps {
   questions: Question[];
+  raioxSimuladoQuestions: Question[];
   disciplines: DisciplineSummary[];
   answers: Record<string, AnswerRecord>;
   fontSize: FontSize;
   onBatchRecord: (
     entries: Array<{ questionId: string; selected: string; isCorrect: boolean }>
   ) => void;
+  onClearAnswers: (questionIds: string[]) => void;
+  onOpenRaioXInSolver: (title: string, subtitle: string, items: Question[]) => void;
   onZoomImage: (src: string) => void;
 }
 
@@ -64,10 +69,13 @@ function formatClock(sec: number): string {
 
 export function SimuladoView({
   questions,
+  raioxSimuladoQuestions,
   disciplines,
   answers,
   fontSize,
   onBatchRecord,
+  onClearAnswers,
+  onOpenRaioXInSolver,
   onZoomImage,
 }: SimuladoViewProps) {
   const [phase, setPhase] = useState<SimuladoPhase>('setup');
@@ -87,6 +95,58 @@ export function SimuladoView({
   const [customCebraspe, setCustomCebraspe] = useState(true);
   const [onlyUnanswered, setOnlyUnanswered] = useState(false);
   const [setupError, setSetupError] = useState('');
+  const [showRaioXTopics, setShowRaioXTopics] = useState(false);
+  const [confirmClearRaioX, setConfirmClearRaioX] = useState<{
+    label: string;
+    questionIds: string[];
+    answeredCount: number;
+  } | null>(null);
+
+  const raioxTopicsByDisc = useMemo(() => {
+    const groups: Array<{
+      discipline: string;
+      topics: Array<{ topic: string; items: Question[]; answered: number; correct: number }>;
+    }> = [];
+    const discMap = new Map<string, Map<string, Question[]>>();
+    for (const q of raioxSimuladoQuestions) {
+      if (!discMap.has(q.discipline)) discMap.set(q.discipline, new Map());
+      const tMap = discMap.get(q.discipline)!;
+      if (!tMap.has(q.topic)) tMap.set(q.topic, []);
+      tMap.get(q.topic)!.push(q);
+    }
+    for (const [discipline, tMap] of discMap.entries()) {
+      const topics = [...tMap.entries()].map(([topic, items]) => {
+        let answered = 0;
+        let correct = 0;
+        for (const item of items) {
+          const rec = answers[item.id];
+          if (rec) {
+            answered++;
+            if (rec.isCorrect) correct++;
+          }
+        }
+        return { topic, items, answered, correct };
+      });
+      groups.push({ discipline, topics });
+    }
+    return groups;
+  }, [raioxSimuladoQuestions, answers]);
+
+  const raioxProgress = useMemo(() => {
+    let answered = 0;
+    let correct = 0;
+    for (const q of raioxSimuladoQuestions) {
+      const rec = answers[q.id];
+      if (rec) {
+        answered++;
+        if (rec.isCorrect) correct++;
+      }
+    }
+    const total = raioxSimuladoQuestions.length;
+    const pct = total > 0 ? Math.round((answered / total) * 100) : 0;
+    const acc = answered > 0 ? Math.round((correct / answered) * 100) : null;
+    return { total, answered, correct, pct, acc };
+  }, [raioxSimuladoQuestions, answers]);
 
   useEffect(() => {
     if (phase !== 'running' || !simulado) return;
@@ -274,6 +334,238 @@ export function SimuladoView({
             </p>
           </div>
         </div>
+
+        {/* Featured Thematic Raio-X Cebraspe Simulado (110 questões — 11 assuntos) */}
+        {raioxSimuladoQuestions.length > 0 && (
+          <section className="overflow-hidden rounded-2xl border-2 border-black bg-white shadow-sm dark:border-white dark:bg-neutral-950">
+            <div className="border-b border-neutral-200 bg-neutral-950 px-5 py-4 text-white dark:border-neutral-800 dark:bg-white dark:text-black">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-white dark:bg-black/10 dark:text-black">
+                  <Radar className="h-3.5 w-3.5" />
+                  Raio-X Cebraspe • Nível PRF
+                </span>
+                <span className="rounded-lg bg-white/15 px-2.5 py-0.5 text-[11px] font-bold text-white dark:bg-black/10 dark:text-black">
+                  {raioxProgress.total} q. C/E • 11 assuntos (10 cada)
+                </span>
+              </div>
+              <h2 className="mt-2 text-lg font-extrabold tracking-tight">
+                Simulado Direcionado — 11 Assuntos PRF
+              </h2>
+              <p className="mt-1 text-xs text-neutral-300 dark:text-neutral-700">
+                Questões inéditas no estilo CEBRASPE/PRF (situações hipotéticas, jurisprudência STF/STJ, CTB atualizado pela Lei 14.599/2023 e Novo Acordo Ortográfico).
+              </p>
+            </div>
+
+            <div className="space-y-4 p-5">
+              {/* Progress Bar */}
+              <div className="flex items-center gap-3">
+                <div className="h-2 flex-1 overflow-hidden rounded-full bg-neutral-100 dark:bg-neutral-800">
+                  <div
+                    className="h-full rounded-full bg-black transition-all dark:bg-white"
+                    style={{ width: `${raioxProgress.pct}%` }}
+                  />
+                </div>
+                <span className="shrink-0 text-xs font-bold text-neutral-600 dark:text-neutral-300">
+                  {raioxProgress.answered}/{raioxProgress.total}
+                  {raioxProgress.acc !== null ? ` • ${raioxProgress.acc}% acertos` : ''}
+                </span>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() =>
+                    launchSimulado(
+                      'Simulado Raio-X Cebraspe — 11 Assuntos PRF (110 q.)',
+                      raioxSimuladoQuestions,
+                      220 * 60,
+                      true
+                    )
+                  }
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-black px-4 py-3 text-xs font-extrabold text-white shadow-xs transition hover:bg-neutral-800 active:scale-[0.99] sm:text-sm dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+                >
+                  <Play className="h-4 w-4 fill-current" />
+                  Iniciar Simulado (110 q. • 3h40)
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() =>
+                    onOpenRaioXInSolver(
+                      'Simulado Raio-X Cebraspe — 11 Assuntos PRF',
+                      '110 questões inéditas Certo/Errado • 10 por assunto • Comentário imediato',
+                      raioxSimuladoQuestions
+                    )
+                  }
+                  className="inline-flex items-center justify-center gap-1.5 rounded-xl border-2 border-neutral-300 bg-white px-4 py-2.5 text-xs font-bold text-black transition hover:border-black active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-white dark:hover:border-white"
+                >
+                  <ClipboardList className="h-4 w-4" />
+                  Questão a Questão
+                </button>
+
+                {raioxProgress.answered > 0 && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setConfirmClearRaioX({
+                        label: 'Simulado Raio-X Cebraspe (11 Assuntos PRF)',
+                        questionIds: raioxSimuladoQuestions.map((q) => q.id),
+                        answeredCount: raioxProgress.answered,
+                      })
+                    }
+                    className="inline-flex items-center justify-center gap-1 rounded-xl border border-neutral-300 bg-white px-3 py-2.5 text-xs font-bold text-neutral-700 transition hover:border-rose-600 hover:bg-rose-50 hover:text-rose-700 active:scale-95 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-rose-500 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+                    title="Limpar todas as respostas deste simulado"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    Limpar
+                  </button>
+                )}
+              </div>
+
+              {/* Expandable Per-Topic Launchers */}
+              <div className="border-t border-neutral-100 pt-3 dark:border-neutral-800">
+                <button
+                  type="button"
+                  onClick={() => setShowRaioXTopics((v) => !v)}
+                  className="flex w-full items-center justify-between text-xs font-bold text-neutral-700 transition hover:text-black dark:text-neutral-300 dark:hover:text-white"
+                >
+                  <span>Ou fazer por assunto específico (10 questões • 20 min cada)</span>
+                  {showRaioXTopics ? (
+                    <ChevronUp className="h-4 w-4" />
+                  ) : (
+                    <ChevronDown className="h-4 w-4" />
+                  )}
+                </button>
+
+                {showRaioXTopics && (
+                  <div className="mt-3 space-y-3">
+                    {raioxTopicsByDisc.map((grp) => (
+                      <div key={grp.discipline} className="space-y-1.5">
+                        <p className="text-[11px] font-extrabold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
+                          {grp.discipline}
+                        </p>
+                        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                          {grp.topics.map((t) => (
+                            <div
+                              key={t.topic}
+                              className="flex items-center justify-between gap-2 rounded-xl border border-neutral-200 bg-neutral-50/80 px-3 py-2.5 transition hover:border-black dark:border-neutral-800 dark:bg-neutral-900/60 dark:hover:border-white"
+                            >
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  launchSimulado(
+                                    `${grp.discipline} • ${t.topic}`,
+                                    t.items,
+                                    20 * 60,
+                                    true
+                                  )
+                                }
+                                className="min-w-0 flex-1 text-left"
+                              >
+                                <p className="line-clamp-2 text-xs font-bold text-black dark:text-white">
+                                  {t.topic}
+                                </p>
+                                <p className="mt-0.5 text-[11px] text-neutral-500 dark:text-neutral-400">
+                                  {t.items.length} q. C/E • {t.answered}/{t.items.length} feitas
+                                </p>
+                              </button>
+                              <div className="flex shrink-0 items-center gap-1">
+                                {t.answered > 0 && (
+                                  <button
+                                    type="button"
+                                    onClick={() =>
+                                      setConfirmClearRaioX({
+                                        label: `${grp.discipline} — ${t.topic}`,
+                                        questionIds: t.items.map((q) => q.id),
+                                        answeredCount: t.answered,
+                                      })
+                                    }
+                                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-neutral-200 bg-white text-neutral-500 transition hover:border-rose-600 hover:bg-rose-50 hover:text-rose-700 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-400"
+                                    title={`Limpar respostas de ${t.topic}`}
+                                  >
+                                    <RotateCcw className="h-3.5 w-3.5" />
+                                  </button>
+                                )}
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    launchSimulado(
+                                      `${grp.discipline} • ${t.topic}`,
+                                      t.items,
+                                      20 * 60,
+                                      true
+                                    )
+                                  }
+                                  className="inline-flex h-7 items-center gap-1 rounded-lg bg-black px-2.5 text-[11px] font-bold text-white transition hover:bg-neutral-800 dark:bg-white dark:text-black"
+                                >
+                                  <Play className="h-3 w-3 fill-current" />
+                                  Ir
+                                </button>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Confirm Clear Modal for Raio-X Simulado */}
+        {confirmClearRaioX && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs"
+            onClick={() => setConfirmClearRaioX(null)}
+          >
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="w-full max-w-sm rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl dark:border-neutral-800 dark:bg-neutral-950"
+            >
+              <div className="flex items-start gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-100 text-rose-700 dark:bg-rose-950/60 dark:text-rose-400">
+                  <RotateCcw className="h-5 w-5" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <h3 className="text-sm font-extrabold text-black dark:text-white">
+                    Limpar respostas?
+                  </h3>
+                  <p className="mt-1 text-xs leading-relaxed text-neutral-600 dark:text-neutral-400">
+                    Isso vai apagar{' '}
+                    <strong className="text-black dark:text-white">
+                      {confirmClearRaioX.answeredCount}{' '}
+                      {confirmClearRaioX.answeredCount === 1 ? 'resposta' : 'respostas'}
+                    </strong>{' '}
+                    de <strong className="text-black dark:text-white">{confirmClearRaioX.label}</strong>{' '}
+                    para você refazer do zero.
+                  </p>
+                </div>
+              </div>
+              <div className="mt-5 flex gap-2">
+                <button
+                  type="button"
+                  onClick={() => setConfirmClearRaioX(null)}
+                  className="flex-1 rounded-xl border border-neutral-300 py-2.5 text-xs font-bold text-neutral-700 dark:border-neutral-700 dark:text-neutral-300"
+                >
+                  Cancelar
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onClearAnswers(confirmClearRaioX.questionIds);
+                    setConfirmClearRaioX(null);
+                  }}
+                  className="flex-1 rounded-xl bg-rose-600 py-2.5 text-xs font-extrabold text-white transition hover:bg-rose-700"
+                >
+                  Limpar respostas
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* Presets */}
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
