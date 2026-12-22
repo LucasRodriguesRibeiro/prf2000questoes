@@ -161,7 +161,8 @@ export function normalizeCanonicalTopic(topic: string): string {
   }
   if (
     s === '1 – Direitos e Garantias Fundamentais I' ||
-    s === '2 – Direitos e Garantias Fundamentais II'
+    s === '2 – Direitos e Garantias Fundamentais II' ||
+    s === 'Teoria Geral dos Direitos e Garantias Fundamentais'
   ) {
     return 'Direitos e Garantias Fundamentais';
   }
@@ -179,6 +180,9 @@ export function normalizeCanonicalTopic(topic: string): string {
   }
   if (s === '3 – Ortografia – Acentuação' || s === '4 – Ortografia – Hífen') {
     return 'Ortografia Oficial e Acentuação Gráfica';
+  }
+  if (s === 'Agentes Públicos') {
+    return 'Agentes Públicos e Regime Jurídico (Lei nº 8.112/1990)';
   }
   return s;
 }
